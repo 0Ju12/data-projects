@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_check_at": "2026-11-29T09:23:08.672092+00:00",
+  "last_check_at": "2026-11-29T18:15:08.448362+00:00",
   "targets": [
     {
       "slug": "air-quality",
@@ -12,8 +12,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-11-29T09:23:08.588037+00:00",
-        "duration_ms": 475.64
+        "checked_at": "2026-11-29T18:15:08.229524+00:00",
+        "duration_ms": 511.24
       }
     },
     {
@@ -26,8 +26,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-11-29T09:23:08.591239+00:00",
-        "duration_ms": 126.21
+        "checked_at": "2026-11-29T18:15:08.366301+00:00",
+        "duration_ms": 105.35
       }
     },
     {
@@ -40,8 +40,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-11-29T09:23:08.593357+00:00",
-        "duration_ms": 265.61
+        "checked_at": "2026-11-29T18:15:08.368871+00:00",
+        "duration_ms": 642.19
       }
     },
     {
@@ -54,8 +54,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-11-29T09:23:08.595344+00:00",
-        "duration_ms": 331.89
+        "checked_at": "2026-11-29T18:15:08.370969+00:00",
+        "duration_ms": 555.12
       }
     },
     {
@@ -68,8 +68,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-11-29T09:23:08.615848+00:00",
-        "duration_ms": 420.34
+        "checked_at": "2026-11-29T18:15:08.372618+00:00",
+        "duration_ms": 408.18
       }
     },
     {
@@ -82,8 +82,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-11-29T09:23:08.617957+00:00",
-        "duration_ms": 346.03
+        "checked_at": "2026-11-29T18:15:08.374499+00:00",
+        "duration_ms": 380.23
       }
     },
     {
@@ -96,8 +96,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-11-29T09:23:08.619838+00:00",
-        "duration_ms": 1648.5
+        "checked_at": "2026-11-29T18:15:08.376387+00:00",
+        "duration_ms": 2067.41
       }
     },
     {
@@ -110,8 +110,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-11-29T09:23:08.621640+00:00",
-        "duration_ms": 231.82
+        "checked_at": "2026-11-29T18:15:08.378293+00:00",
+        "duration_ms": 213.25
       }
     },
     {
@@ -124,8 +124,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-11-29T09:23:08.623960+00:00",
-        "duration_ms": 122.17
+        "checked_at": "2026-11-29T18:15:08.380525+00:00",
+        "duration_ms": 160.77
       }
     },
     {
@@ -138,8 +138,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-11-29T09:23:08.626602+00:00",
-        "duration_ms": 87.87
+        "checked_at": "2026-11-29T18:15:08.383216+00:00",
+        "duration_ms": 107.74
       }
     },
     {
@@ -152,8 +152,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-11-29T09:23:08.628437+00:00",
-        "duration_ms": 501.77
+        "checked_at": "2026-11-29T18:15:08.385063+00:00",
+        "duration_ms": 488.95
       }
     },
     {
@@ -166,8 +166,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-11-29T09:23:08.630021+00:00",
-        "duration_ms": 352.64
+        "checked_at": "2026-11-29T18:15:08.386683+00:00",
+        "duration_ms": 346.25
       }
     },
     {
@@ -180,8 +180,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-11-29T09:23:08.631785+00:00",
-        "duration_ms": 944.96
+        "checked_at": "2026-11-29T18:15:08.388473+00:00",
+        "duration_ms": 196.99
       }
     },
     {
@@ -194,8 +194,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-11-29T09:23:08.633429+00:00",
-        "duration_ms": 119.39
+        "checked_at": "2026-11-29T18:15:08.409190+00:00",
+        "duration_ms": 139.88
       }
     },
     {
@@ -207,9 +207,9 @@
         "docs": "https://openlibrary.org/dev/docs/api/search"
       },
       "last_run": {
-        "status": "healthy",
-        "checked_at": "2026-11-29T09:23:08.635670+00:00",
-        "duration_ms": 348.54
+        "status": "warning",
+        "checked_at": "2026-11-29T18:15:08.411747+00:00",
+        "duration_ms": 3549.09
       }
     },
     {
@@ -222,8 +222,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-11-29T09:23:08.637205+00:00",
-        "duration_ms": 209.09
+        "checked_at": "2026-11-29T18:15:08.414198+00:00",
+        "duration_ms": 245.25
       }
     },
     {
@@ -236,8 +236,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-11-29T09:23:08.639176+00:00",
-        "duration_ms": 135.1
+        "checked_at": "2026-11-29T18:15:08.415914+00:00",
+        "duration_ms": 144.99
       }
     },
     {
@@ -250,8 +250,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-11-29T09:23:08.648235+00:00",
-        "duration_ms": 95.66
+        "checked_at": "2026-11-29T18:15:08.424767+00:00",
+        "duration_ms": 97.26
       }
     },
     {
@@ -264,8 +264,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-11-29T09:23:08.656838+00:00",
-        "duration_ms": 94.48
+        "checked_at": "2026-11-29T18:15:08.433375+00:00",
+        "duration_ms": 82.58
       }
     },
     {
@@ -278,8 +278,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-11-29T09:23:08.661105+00:00",
-        "duration_ms": 139.69
+        "checked_at": "2026-11-29T18:15:08.437612+00:00",
+        "duration_ms": 123.67
       }
     },
     {
@@ -292,8 +292,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-11-29T09:23:08.663927+00:00",
-        "duration_ms": 110.43
+        "checked_at": "2026-11-29T18:15:08.440146+00:00",
+        "duration_ms": 125.16
       }
     },
     {
@@ -306,12 +306,24 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-11-29T09:23:08.672092+00:00",
-        "duration_ms": 182.61
+        "checked_at": "2026-11-29T18:15:08.448362+00:00",
+        "duration_ms": 120.79
       }
     }
   ],
   "incidents": [
+    {
+      "id": 33,
+      "target": "open-library",
+      "key": "availability",
+      "kind": "availability",
+      "severity": "warning",
+      "message": "URLError · 응답을 읽지 못했습니다.",
+      "opened_at": "2026-11-29T18:15:08.411747+00:00",
+      "last_seen_at": "2026-11-29T18:15:08.411747+00:00",
+      "resolved_at": null,
+      "occurrences": 1
+    },
     {
       "id": 32,
       "target": "rest-countries",
@@ -320,57 +332,57 @@
       "severity": "error",
       "message": "기대 JSON array 형식과 다르거나 해석할 수 없습니다.",
       "opened_at": "2026-11-16T07:38:01.013721+00:00",
-      "last_seen_at": "2026-11-29T09:23:08.661105+00:00",
+      "last_seen_at": "2026-11-29T18:15:08.437612+00:00",
       "resolved_at": null,
-      "occurrences": 53
+      "occurrences": 54
     }
   ],
   "ai_latest": {
-    "date": "2026-11-29",
-    "item_id": "ollama/ollama:459061903",
-    "created_at": "2026-11-28T20:31:56.540503+00:00",
+    "date": "2026-11-30",
+    "item_id": "huggingface/transformers:444297898",
+    "created_at": "2026-11-29T18:15:08.451203+00:00",
     "kind": "release",
     "label": "관심 저장소의 공식 릴리스",
-    "title": "Ollama · v0.40.19",
-    "technology": "Ollama",
-    "official_published_at": "2026-11-26T17:52:02Z",
-    "collected_at": "2026-11-28T20:31:56.540503+00:00",
-    "what": "로컬 환경에서 모델을 내려받고 실행하며 API로 호출할 수 있게 돕는 도구입니다.",
-    "why_for_you": "개인 RAG 기능에서 외부 모델 API와 로컬 모델의 품질·비용·실행 환경을 비교할 수 있습니다.",
+    "title": "Transformers · Release v5.23.0",
+    "technology": "Transformers",
+    "official_published_at": "2026-11-13T14:10:57Z",
+    "collected_at": "2026-11-29T18:15:08.451203+00:00",
+    "what": "여러 모델의 토크나이저·모델 로딩·추론 인터페이스를 제공하는 라이브러리입니다.",
+    "why_for_you": "POSPEAK의 모델 실험과 VQA 작업에서 모델·토크나이저·버전 호환성을 확인하는 데 연결할 수 있습니다.",
     "flow": [
-      "모델 선택",
-      "로컬 실행",
-      "API 호출",
-      "RAG·서비스 연결"
+      "모델·토크나이저 선택",
+      "입력 전처리",
+      "모델 추론",
+      "출력·평가"
     ],
-    "release_excerpt": "## What's Changed * inkling2: faster short histories, draft proposals and conv snapshots by @dhiltgen in https://github.com/ollama/ollama/pull/19881 * mlxrunner: compact Engram history buffers by @pdevine in https://github.com/ollama/ollama/pull/19913 * bump llama-server by @pdevine in https://github.com/ollama/ollama/pull/19917 **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.18...v0.40.19-rc0",
+    "release_excerpt": "# Release v5.23.0 ## New Model additions ### Inkling2 Inkling 2 Small is a multimodal model from Thinking Machines Lab that accepts text and image inputs and generates text outputs, and it is intended for use in English and other languages and across multiple coding languages. Its language backbone has 48 mixture-of-experts decoder layers, each routing tokens to 8 of 384 experts, for 594B total and 17B active parameters. It keeps the Inkling decoder (learned relative attention, short causal convolutions, mixture-of",
     "facts": [
       {
         "label": "공식 발표일",
-        "value": "2026-11-26T17:52:02Z"
+        "value": "2026-11-13T14:10:57Z"
       },
       {
         "label": "버전",
-        "value": "v0.40.19"
+        "value": "v5.23.0"
       },
       {
         "label": "저장소",
-        "value": "ollama/ollama"
+        "value": "huggingface/transformers"
       }
     ],
     "limits": [
-      "모델 파일 크기와 하드웨어 요구 사항을 먼저 확인해야 합니다.",
-      "로컬에서 실행된다는 사실이 모델 품질이나 데이터 보안을 자동 보장하지는 않습니다."
+      "라이브러리 업데이트와 새 모델의 성능 개선은 같은 주장이 아닙니다.",
+      "지원 모델·설치 조건·라이선스는 해당 버전 문서에서 확인해야 합니다."
     ],
-    "question": "외부 API와 로컬 모델을 같은 질문 세트로 공정하게 비교하려면 무엇을 고정해야 할까요?",
+    "question": "라이브러리 버전을 바꿨을 때 동일 입력의 결과가 달라졌는지 어떻게 검증할까요?",
     "sources": [
       {
         "title": "공식 릴리스 또는 프로젝트 원문",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19"
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.23.0"
       },
       {
         "title": "공식 저장소",
-        "url": "https://github.com/ollama/ollama"
+        "url": "https://github.com/huggingface/transformers"
       }
     ],
     "exercise": {
@@ -387,6 +399,67 @@
     "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
   },
   "ai_archive": [
+    {
+      "date": "2026-11-30",
+      "item_id": "huggingface/transformers:444297898",
+      "created_at": "2026-11-29T18:15:08.451203+00:00",
+      "kind": "release",
+      "label": "관심 저장소의 공식 릴리스",
+      "title": "Transformers · Release v5.23.0",
+      "technology": "Transformers",
+      "official_published_at": "2026-11-13T14:10:57Z",
+      "collected_at": "2026-11-29T18:15:08.451203+00:00",
+      "what": "여러 모델의 토크나이저·모델 로딩·추론 인터페이스를 제공하는 라이브러리입니다.",
+      "why_for_you": "POSPEAK의 모델 실험과 VQA 작업에서 모델·토크나이저·버전 호환성을 확인하는 데 연결할 수 있습니다.",
+      "flow": [
+        "모델·토크나이저 선택",
+        "입력 전처리",
+        "모델 추론",
+        "출력·평가"
+      ],
+      "release_excerpt": "# Release v5.23.0 ## New Model additions ### Inkling2 Inkling 2 Small is a multimodal model from Thinking Machines Lab that accepts text and image inputs and generates text outputs, and it is intended for use in English and other languages and across multiple coding languages. Its language backbone has 48 mixture-of-experts decoder layers, each routing tokens to 8 of 384 experts, for 594B total and 17B active parameters. It keeps the Inkling decoder (learned relative attention, short causal convolutions, mixture-of",
+      "facts": [
+        {
+          "label": "공식 발표일",
+          "value": "2026-11-13T14:10:57Z"
+        },
+        {
+          "label": "버전",
+          "value": "v5.23.0"
+        },
+        {
+          "label": "저장소",
+          "value": "huggingface/transformers"
+        }
+      ],
+      "limits": [
+        "라이브러리 업데이트와 새 모델의 성능 개선은 같은 주장이 아닙니다.",
+        "지원 모델·설치 조건·라이선스는 해당 버전 문서에서 확인해야 합니다."
+      ],
+      "question": "라이브러리 버전을 바꿨을 때 동일 입력의 결과가 달라졌는지 어떻게 검증할까요?",
+      "sources": [
+        {
+          "title": "공식 릴리스 또는 프로젝트 원문",
+          "url": "https://github.com/huggingface/transformers/releases/tag/v5.23.0"
+        },
+        {
+          "title": "공식 저장소",
+          "url": "https://github.com/huggingface/transformers"
+        }
+      ],
+      "exercise": {
+        "title": "오늘의 10분 실습 · 모델 다운로드 없이 시작",
+        "steps": [
+          "공식 원문에서 지원 환경·호환성 변경 한 가지를 찾습니다.",
+          "내 프로젝트에 적용할 가설과 비교 기준을 한 문장씩 적습니다.",
+          "변경 전후에 같은 입력을 넣는 평가 항목 3개를 작성합니다."
+        ],
+        "output": "확인한 사실 1개 · 아직 확인하지 못한 점 1개 · 다음 실험 1개"
+      },
+      "composition": "공식 메타데이터 + 사전 작성한 한국어 기술 설명으로 자동 구성합니다. LLM이 릴리스를 검증하거나 모델 성능을 평가한 결과가 아닙니다.",
+      "fetch_errors": [],
+      "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
+    },
     {
       "date": "2026-11-29",
       "item_id": "ollama/ollama:459061903",
