@@ -43,8 +43,19 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: |
+          set -o pipefail
           pip install ${{ matrix.deps }}
-          if [ "${{ matrix.dir }}" = "api-watch" ]; then python manage.py test tests; else python -m pytest -q; fi
+          if [ "${{ matrix.dir }}" = "api-watch" ]; then python manage.py test tests 2>&1 | tee ../test.log; else python -m pytest -q | tee ../test.log; fi
+      - name: README 의 테스트 수와 실제 테스트 수 대조
+        run: python ../scripts/check_numbers.py tests ${{ matrix.dir }} ../test.log
+
+  numbers:               # README 의 결과 숫자·프로젝트 수가 결과 파일과 같은지 (scripts/check_numbers.py)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python scripts/check_numbers.py
 
   project-lab:           # 개인 개발·학습 기록 앱의 구현 소스(개인 데이터 없음) — Node 단위 테스트
     runs-on: ubuntu-latest

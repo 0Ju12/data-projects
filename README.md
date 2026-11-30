@@ -1,6 +1,6 @@
 # data-projects — 공개 데이터로 만든 데이터·AI 프로젝트 모음
 
-에너지·자원·제조·재난 분야의 **공개 데이터**로 수집 → 정제 → 웨어하우스 모델링 → 분석·예측 → 검증·관제까지 직접 만든 프로젝트 18개입니다.
+에너지·자원·제조·재난 분야의 **공개 데이터**로 수집 → 정제 → 웨어하우스 모델링 → 분석·예측 → 검증·관제까지 직접 만든 프로젝트 19개입니다.
 각 폴더가 독립된 프로젝트이고, 폴더마다 README·테스트·고정된 의존성(`requirements.lock`)이 있습니다.
 
 ```mermaid
@@ -22,8 +22,8 @@ flowchart LR
 | 폴더 | 내용 | 데이터 | 핵심 결과 |
 |---|---|---|---|
 | [warehouse](warehouse/) | 2025년 전력 수요·기온·일사량과 데이터 직무 채용 공고로 질문 8개를 세우고 dbt 분석 표로 답함 · [분석 대시보드](https://0ju12.github.io/data-projects/warehouse/) | 전력거래소 수요 · Open-Meteo 기온·일사량 · Remote OK·Arbeitnow 공고 (+ 부가: 지진·재해 경보·시세·패키지 통계) | 평일 기온 17.5℃ 위 1℃당 +1,636 MW · 13℃ 아래 +969 MW (R² 0.83) · 쉬는 날 −10.8~16.7% · 일사량 100 W/m²당 한낮 수요 −2,704 MW (해가 진 20~23시 대조군 +11 MW) · 직무별 기술 언급률 · 모델 44개(분석 표 12개) · dbt 테스트 129개 |
-| [geo-data-pipeline](geo-data-pipeline/) | 지진 목록 증분 수집·정제·b값 분석·[3D 지진 지도](https://0ju12.github.io/data-projects/) (진원을 실제 깊이에 표시), 매일 자동 갱신 | USGS FDSN (2,474건) | 동아시아 M4+ b = 1.11 ± 0.05 · 수정본 교체·격리 집계 |
-| [power-demand](power-demand/) | 하루 전 전국 시간별 전력 수요 예측 · [예측 탐색기](https://0ju12.github.io/data-projects/power/) | 전력거래소 2025 시간별 수요 + 기온 | 롤링 CV로 고른 앙상블 MAPE 3.23% · 기온 예보 없이 3.44% · 일 최대수요 2.64% |
+| [geo-data-pipeline](geo-data-pipeline/) | 지진 목록 증분 수집·정제·b값 분석·[3D 지진 지도](https://0ju12.github.io/data-projects/) (진원을 실제 깊이에 표시), 매일 자동 갱신 | USGS FDSN (2023-11부터 매일 추가) | 동아시아 M4+ b = 1.11 ± 0.05 · 수정본 교체·격리 집계 |
+| [power-demand](power-demand/) | 하루 전 전국 시간별 전력 수요 예측 · [예측 탐색기](https://0ju12.github.io/data-projects/power/) | 전력거래소 2025 시간별 수요 + 기온 | 롤링 CV로 고른 앙상블 MAPE 3.23% · 기온 예보 없이 3.44% · 일 최대수요 2.64% · 매일 실전 채점(예측을 먼저 기록하고 실제와 대조, 한국 PC에서 수집) |
 | [sensor-anomaly](sensor-anomaly/) | 유압 설비 부품별 이상 탐지·스트리밍 경보·지도학습 진단 | UCI 유압 설비 (2,205 사이클 × 17 센서) | 밸브 진단: 무작위 분할 0.99는 누수로 부풀려짐 → 시계열 CV 5겹에서 RF 0.81 ± 0.10, LDA 0.99 ± 0.02 |
 
 ## 운영 중인 대시보드·관제
@@ -31,7 +31,7 @@ flowchart LR
 | 폴더 | 내용 | 데이터 | 핵심 결과 |
 |---|---|---|---|
 | [api-watch](api-watch/) | API 응답·최신성·구조·품질 관제 + 하루 한 개 AI 기술 학습 · [관제판](https://0ju12.github.io/data-projects/api-watch/) | 22개 공개 엔드포인트 · 한국·글로벌 API/리소스 전체 탐색 · 공식 GitHub/Hugging Face 메타데이터 | 실제 검사와 합성 장애 10종을 분리 · Django/PostgreSQL 실행 구성 · 정기 검사 표본을 가동률로 일반화하지 않음 |
-| [wildfire-watch](wildfire-watch/) | 화재기상지수(FFWI)와 위성 화재 탐지를 매일 모아 비교 · [산불 위험 지도](https://0ju12.github.io/data-projects/fire/) | NASA FIRMS VIIRS + Open-Meteo | 탐지의 90%는 제철소 등 상시 열원 → 가려내는 규칙 · 지수 평가는 아직 표본 부족(AUC 0.57, 양성 10건) |
+| [wildfire-watch](wildfire-watch/) | 화재기상지수(FFWI)와 위성 화재 탐지를 매일 모아 비교 · [산불 위험 지도](https://0ju12.github.io/data-projects/fire/) | NASA FIRMS VIIRS + Open-Meteo | 탐지의 90%는 제철소 등 상시 열원 → 가려내는 규칙 · 지수는 아직 무작위와 구분되지 않음 → 부트스트랩 구간과 판정을 매일 README 에 갱신 |
 | [energy-transition](energy-transition/) | 한국 발전 구성 25년·석탄 감소 속도·태양광 계절성·탄소 집약도를 12개국과 비교 · [대시보드](https://0ju12.github.io/data-projects/energy/) | Ember 월별 발전량 · Our World in Data 연간 에너지 (CC BY, 키 없음) | 석탄 46.3%(2009) → 31.1%(2025) · 태양광 5월 7.6% vs 12월 3.4% · D3 연도 재생 산점도 · SQL 쿼리 7개 |
 
 - [pipeline-status](pipeline-status/): 워크플로 실행 기록·숨은 단계 실패·산출물 신선도 상태판과 실패 알림 이슈 · [파이프라인 상태](https://0ju12.github.io/data-projects/status/). `continue-on-error` 단계는 API 에서도 성공으로 보여 `steps.*.outcome` 과 실패 주석으로 찾음.
@@ -43,13 +43,13 @@ flowchart LR
 | 폴더 | 내용 | 데이터 | 핵심 결과 |
 |---|---|---|---|
 | [dart-analyzer](dart-analyzer/) | 전자공시 데이터 마트(SQL 뷰)와 사업보고서 근거 검색 | OpenDART | 피벗·LAG·RANK 뷰, 2-gram BM25 근거 검색 (인증키로 실행) |
-| [data-agent](data-agent/) | 위 결과들을 LLM이 SQL로 조회하는 MCP 서버 + 답 속 숫자 검증 | 이 저장소의 산출물 (SQLite) | 읽기 전용 SQL 안전장치 · 틀린 숫자·지어낸 계산을 막는 검사 (LLM 연결 평가는 미실시) |
+| [data-agent](data-agent/) | 위 결과들을 LLM이 SQL로 조회하는 MCP 서버 + 답 속 숫자 검증 | 이 저장소의 산출물 (SQLite) | 읽기 전용 SQL 안전장치 · 틀린 숫자·지어낸 계산을 막는 검사 · 실제 LLM(Claude·Codex·Gemini) 평가 도구: 질문 30개, SQL 정확도·검증이 막은 틀린 답 수 (Codespace에서 실행) |
 
 벡터 검색 구현과 한국어 근거 검색 평가는 [VectorLab](vector-search/)에서 실행할 수 있습니다.
 
 ## 진행 중
 
-공식 자료를 아직 넣지 못해 결과가 임시이거나, 엔진·테스트까지만 있는 프로젝트입니다.
+공식 자료를 아직 넣지 못해 결과가 임시이거나, 엔진·테스트까지만 있는 프로젝트입니다. 공공데이터포털이 해외 IP 를 막아 한국 PC 에서 한 번 실행해야 하며, 순서는 [KOREA.md](KOREA.md) 에 있습니다(`python scripts/korea_check.py` 로 준비 상태 확인).
 
 - [er-access](er-access/): 1 km 격자마다 가장 가까운 응급실까지의 차량 이동 시간을 OSM 도로망(HOT 한국 내보내기)으로 계산해 경북의 응급의료 취약 인구와 취약 시군(27% 기준)을 판정합니다. deck.gl 3D 지도(높이 = 인구, 색 = 이동 시간) · [응급실 접근성 3D 지도](https://0ju12.github.io/data-projects/er/). 임시 응급실 목록(권역센터 5곳 + OSM 등 13곳)으로 낸 첫 결과: 권역센터 60분 안 91.5%, 취약 8곳 / 22 (문경·봉화·상주·영덕·영양·울릉·울진·청송). 공식 목록·실시간 병상은 한국에서 `korea-fetch` 한 번.
 - [crash-hotspots](crash-hotspots/): 사망 교통사고 지점을 UTM-K 1 km 격자에 모아 Getis-Ord Gi\* 와 거짓 발견 비율 보정(BH)으로 우연보다 많이 몰린 구간을 찾고, 공식 사고 다발 지역과 겹침을 셉니다. 엔진·대조·3D 대시보드까지 완성, 사고 자료(공공데이터포털, 한국에서 받기)만 넣으면 됩니다.
@@ -80,8 +80,8 @@ pip install -r requirements.lock      # 또는 uv pip sync requirements.lock
 python -m pytest -q
 ```
 
-테스트 수: geo 11 · sensor 8 · power 6 · dart 17 · wildfire 8 · agent 16 · warehouse 42 · energy 5 · er-access 24 · crash 13 · public-data-mcp 12 · krgeo 8 · map-tiles 9 · pipeline-status 7 · er-finder 5 · job-calendar 7 · vector-search 4
+테스트 수: api-watch 34 · geo 11 · sensor 8 · power 10 · dart 17 · wildfire 11 · agent 20 · warehouse 42 · energy 5 · er-access 24 · crash 13 · public-data-mcp 12 · krgeo 8 · map-tiles 9 · pipeline-status 7 · er-finder 5 · job-calendar 7 · vector-search 4
 
-GitHub Actions: `tests`(폴더별 테스트 + Airflow DAG 1회 실행), `krgeo`(파이썬 3.10~3.13 + wheel), `pipeline status`(점검·알림 이슈), `geo daily update`(매일 수집 → 지진 대시보드·산불 위험 지도·분석 웨어하우스·전력 전환 대시보드를 갱신하고 전력 예측 탐색기·API 관제판과 함께 GitHub Pages로 배포), `dart build mart`(인증키가 있을 때 매월). `tests` 워크플로에는 `lint`(ruff·Prettier) 작업도 있습니다.
+GitHub Actions: `tests`(폴더별 테스트 + Airflow DAG 1회 실행), `krgeo`(파이썬 3.10~3.13 + wheel), `pipeline status`(점검·알림 이슈), `geo daily update`(매일 수집 → 지진 대시보드·산불 위험 지도·분석 웨어하우스·전력 전환 대시보드를 갱신하고 전력 예측 탐색기·API 관제판과 함께 GitHub Pages로 배포), `dart build mart`(인증키가 있을 때 매월). `tests` 워크플로에는 `lint`(ruff·Prettier) 작업과 `numbers`(README 숫자를 결과 파일·실제 테스트 수와 대조, [scripts/check_numbers.py](scripts/check_numbers.py)) 작업도 있습니다.
 
 데이터 출처·라이선스는 각 폴더 README에 적었습니다 (USGS 공공 데이터, UCI CC BY 4.0, 공공데이터포털, Open-Meteo CC BY 4.0, OpenDART).

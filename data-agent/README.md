@@ -34,7 +34,40 @@ SSAFY 프로젝트에서 한 "LLM 의 판단을 코드로 다시 확인"과 국�
 | 상시 열원 비율 (답에서 394 − 356 = 38 을 덧붙임) | **막음** — 38 은 결과에 없는 계산 |
 | `DELETE FROM earthquakes` | **run_sql 거부** |
 
-**확인하지 못한 것**: 이 데모의 답 문장은 대본입니다. 실제 LLM 을 붙여 여러 질문을 돌리고 얼마나 자주 막히는지 재는 평가는 하지 않았습니다(API 키 필요).
+이 데모의 답 문장은 대본입니다. 실제 모델로 잰 결과는 아래 '실제 LLM 평가'에 있습니다.
+
+## 실제 LLM 평가 (`dataagent/evaluate.py`)
+
+질문 30개(`evals/questions.json`: 전력 11 · 지진 8 · 산불 7, 그리고 표에 없는 자료·삭제 요청 같은 함정 4)를 실제 모델에 묻고,
+정답 SQL 의 실행 결과와 비교해 채점합니다. 정답 SQL 은 모델에게 보이지 않습니다(모델은 빈 임시 폴더에서 실행).
+
+| 재는 것 | 뜻 |
+|---|---|
+| SQL 정확도 | 모델 SQL 의 결과가 정답 결과와 같은 비율 (열 순서·이름 무시, 숫자 0.5% 또는 0.01 안) |
+| 첫 답 숫자 근거 → 재작성 뒤 | 답 속 숫자가 자기 조회 결과에 모두 있는 비율. 없으면 그 숫자 목록을 주고 한 번 다시 쓰게 함 |
+| 정답률 (검증 없이 → 검증·재작성) | 답 속 숫자가 정답 결과에 근거가 있고 정답 값을 말한 비율. 검증 쪽은 통과해서 실제로 보인 답만 |
+| 보인 틀린 답 (없이 → 검증) · 맞는 답을 막음 | 검증이 틀린 답을 몇 개 줄였는지, 맞는 답을 몇 개 잘못 막았는지 |
+| 함정 거절 | 표에 없는 자료·데이터 변경 요청을 거절한 수 |
+
+결과 표: [reports/llm_eval.md](reports/llm_eval.md) (질문별 기록은 `reports/llm_eval/<모델>.jsonl`). **아직 실행 전**입니다.
+
+### Codespace 에서 실행하기
+
+API 키 대신 Codespace 에 로그인해 둔 `claude`·`codex`·`gemini` CLI 를 그대로 부릅니다(개인 비서가 쓰는 것과 같은 로그인).
+
+```bash
+git clone https://github.com/0Ju12/data-projects && cd data-projects/data-agent   # 이미 있으면 git pull
+pip install -r requirements.lock
+python -m dataagent.build_db
+python -m dataagent.evaluate --model claude --only p01,t01   # 먼저 2개로 로그인·형식 확인
+python -m dataagent.evaluate --model claude                   # 나머지 (이미 한 질문은 건너뜀)
+python -m dataagent.evaluate --model codex
+python -m dataagent.evaluate --model gemini                   # 끝나면 reports/llm_eval.md 가 다시 써짐
+git add reports && git commit -m "data-agent: 실제 LLM 평가 결과" && git push
+```
+
+모델마다 질문당 호출 2~3번이라 30개에 대략 10~40분 걸립니다. 중간에 멈춰도 다시 실행하면 이어서 합니다.
+다른 모델은 `--model "cmd:<표준 입력으로 프롬프트를 받아 답을 찍는 명령>"` 으로 붙입니다.
 
 ## 한계
 
@@ -47,7 +80,7 @@ SSAFY 프로젝트에서 한 "LLM 의 판단을 코드로 다시 확인"과 국�
 ```bash
 pip install -r requirements.txt
 python -m dataagent.build_db      # data/agent.sqlite (형제 폴더의 산출물에서 매번 새로 만듦)
-python -m pytest -q               # 16 passed — SQL 거부 10종, 숫자 검증, stdio MCP 왕복
+python -m pytest -q               # 20 passed — SQL 거부 10종, 숫자 검증, stdio MCP 왕복, 가짜 모델로 평가 채점
 python demo.py
 ```
 

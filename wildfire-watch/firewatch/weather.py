@@ -11,6 +11,8 @@ from __future__ import annotations
 import csv
 import json
 import math
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -37,6 +39,23 @@ def ffwi(t_c: float, rh: float, wind_kmh: float) -> float:
     return max(0.0, eta * math.sqrt(1 + u * u) / 0.3002)
 
 
+def get_json(url: str, tries: int = 4, wait: float = 5.0, sleep=time.sleep, opener=urllib.request.urlopen):
+    """일시적인 실패(429·5xx·연결 끊김·시간 초과)는 5·10·20초 간격으로 다시 시도.
+    400 같은 요청 오류는 다시 해도 같으므로 바로 올림. 11-27 URLError·11-29 HTTPError 로 하루치를 놓친 뒤 넣음."""
+    for i in range(tries):
+        try:
+            with opener(urllib.request.Request(url, headers={"User-Agent": "firewatch"}), timeout=120) as f:
+                return json.load(f)
+        except urllib.error.HTTPError as e:
+            if e.code != 429 and e.code < 500 or i == tries - 1:
+                raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if i == tries - 1:
+                raise
+        sleep(wait * 2**i)
+    raise RuntimeError("unreachable")
+
+
 def fetch(cells: list[str], past_days: int = 10, forecast_days: int = 3, chunk: int = 50) -> list[dict]:
     rows = []
     for i in range(0, len(cells), chunk):
@@ -52,10 +71,7 @@ def fetch(cells: list[str], past_days: int = 10, forecast_days: int = 3, chunk: 
                 "timezone": "Asia/Seoul",
             }
         )
-        with urllib.request.urlopen(
-            urllib.request.Request(f"{API}?{q}", headers={"User-Agent": "firewatch"}), timeout=120
-        ) as f:
-            data = json.load(f)
+        data = get_json(f"{API}?{q}")
         rows += parse(data if isinstance(data, list) else [data], part, forecast_days)
     return rows
 

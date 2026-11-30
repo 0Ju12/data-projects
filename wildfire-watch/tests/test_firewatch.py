@@ -114,3 +114,74 @@ def test_evaluate_counts_and_top20():
     assert ev["days"] == 1 and ev["cell_days"] == 10 and ev["positive_cell_days"] == 2
     assert ev["top20_hit"] == 0.5  # 상위 20%(2칸)에 든 것은 한 칸
     assert 0.5 < ev["auc"] < 1.0
+
+
+def test_get_json_retries_transient_errors_only():
+    import io
+    import urllib.error
+
+    from firewatch import weather
+
+    calls, waits = [], []
+
+    def flaky(req, timeout):
+        calls.append(req.full_url)
+        if len(calls) < 3:
+            raise (
+                urllib.error.HTTPError(req.full_url, 503, "busy", {}, None)
+                if len(calls) == 1
+                else urllib.error.URLError("reset")
+            )
+        return io.BytesIO(b'{"ok": 1}')
+
+    assert weather.get_json("http://x", sleep=waits.append, opener=flaky) == {"ok": 1}
+    assert len(calls) == 3 and waits == [5.0, 10.0]
+
+    def bad(req, timeout):
+        calls.append(1)
+        raise urllib.error.HTTPError(req.full_url, 400, "bad", {}, None)
+
+    calls.clear()
+    try:
+        weather.get_json("http://x", sleep=waits.append, opener=bad)
+    except urllib.error.HTTPError as e:
+        assert e.code == 400 and len(calls) == 1  # 요청 오류는 다시 하지 않음
+    else:
+        raise AssertionError
+
+
+def test_auc_interval_and_verdict():
+    ci = evaluate.auc_interval([1, 2, 3, 9], [1, 2, 3, 4, 5, 6, 7, 8] * 5)
+    assert ci[0] <= 0.62 <= ci[1]
+    assert evaluate.auc_interval([1], [2]) is None
+    assert "구분되지" in evaluate.verdict({"auc": 0.5, "auc_ci95": [0.4, 0.6]})
+    assert "더 많았" in evaluate.verdict({"auc": 0.8, "auc_ci95": [0.7, 0.9]})
+
+
+def test_update_readme_rewrites_only_marked_block(tmp_path: Path):
+    from firewatch import cli
+
+    s = {
+        "updated": "2026-11-30",
+        "detections": 10,
+        "static_detections": 9,
+        "static_sources": 2,
+        "fire_detections_on_land": 1,
+        "detection_days": ["2026-11-03", "2026-11-29"],
+        "evaluation": {
+            "first": "2026-11-04",
+            "last": "2026-11-28",
+            "cell_days": 100,
+            "positive_cell_days": 1,
+            "auc": 0.5,
+            "auc_ci95": None,
+            "top20_counts": [0, 1],
+            "mean_ffwi_pos": 1.0,
+            "mean_ffwi_neg": 2.0,
+        },
+    }
+    p = tmp_path / "README.md"
+    p.write_text(f"앞\n{cli.START}\n옛 표\n{cli.END}\n뒤\n", encoding="utf-8")
+    assert cli.update_readme(s, p) and not cli.update_readme(s, p)  # 두 번째는 바뀌는 것 없음
+    t = p.read_text(encoding="utf-8")
+    assert t.startswith("앞\n") and t.endswith("뒤\n") and "옛 표" not in t and "**90%**" in t and "0 / 1" in t

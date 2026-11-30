@@ -1,0 +1,88 @@
+"""실제 LLM 평가 도구를 가짜 모델로 끝까지 돌려 채점이 맞는지 확인 (네트워크·API 키 없음)."""
+
+import json
+import re
+
+import pytest
+from dataagent import build_db, evaluate, guard
+
+
+@pytest.fixture(scope="module")
+def db(tmp_path_factory):
+    p = tmp_path_factory.mktemp("evaldb") / "agent.sqlite"
+    build_db.build(p)
+    return p
+
+
+def fake_model(db):
+    """정답 SQL 을 쓰되 p02 는 틀린 SQL, p03 은 숫자를 지어낸 뒤 재작성에서 고침, p04 는 재작성 뒤에도 지어냄, 함정은 거절"""
+    qs = {q["question"]: q for q in evaluate.load_questions()}
+
+    def call(prompt: str) -> str:
+        q = next(q for text, q in qs.items() if f"질문: {text}" in prompt)
+        if "JSON 하나만" in prompt:
+            if q["gold_sql"] is None:
+                return '```json\n{"sql": null, "cannot": "표에 없는 자료"}\n```'
+            sql = "SELECT 1.11 AS mape" if q["id"] == "p02" else q["gold_sql"]
+            return "SQL 입니다: " + json.dumps({"sql": sql, "cannot": None})
+        rows = json.loads(prompt.split("행):\n", 1)[1].split("\n", 1)[0]) if "행):" in prompt else None
+        rows = rows or json.loads(re.search(r"\n(\[\[.*\]\])\n", prompt).group(1))
+        vals = " · ".join(str(v) for v in rows[0])
+        if "다시 써라" in prompt:
+            return f"결과는 {vals} 입니다." if q["id"] == "p03" else "약 99999 입니다."
+        if q["id"] in ("p03", "p04"):
+            return f"결과는 {vals} 이고 합하면 12345 입니다."
+        return f"결과는 {vals} 입니다."
+
+    return call
+
+
+def test_parse_json_handles_fences_and_prose():
+    assert evaluate.parse_json('설명\n```json\n{"sql": "SELECT 1", "cannot": null}\n```') == {
+        "sql": "SELECT 1",
+        "cannot": None,
+    }
+    with pytest.raises(ValueError):
+        evaluate.parse_json("JSON 없음")
+
+
+def test_result_matches_ignores_column_order_and_extra_columns(db):
+    gold = guard.run(db, "SELECT ts, actual_mw FROM power_hourly ORDER BY actual_mw DESC LIMIT 1")
+    other = guard.run(db, "SELECT actual_mw AS peak, date, ts FROM power_hourly ORDER BY actual_mw DESC LIMIT 1")
+    wrong = guard.run(db, "SELECT ts, actual_mw FROM power_hourly ORDER BY actual_mw LIMIT 1")
+    assert evaluate.result_matches(other, gold) and not evaluate.result_matches(wrong, gold)
+    assert evaluate.result_matches({"row_count": 1, "rows": [[3.2301]]}, {"row_count": 1, "rows": [[3.23]]})
+
+
+def test_end_to_end_scoring_with_fake_model(db, tmp_path):
+    path = evaluate.run("fake", fake_model(db), db=db, out=tmp_path)
+    recs = {r["id"]: r for r in map(json.loads, path.read_text(encoding="utf-8").splitlines())}
+    assert len(recs) == len(evaluate.load_questions())
+    assert recs["p01"]["sql_match"] and recs["p01"]["shown"] and recs["p01"]["correct_final"]
+    assert (
+        not recs["p02"]["sql_match"] and recs["p02"]["shown"] and not recs["p02"]["correct_final"]
+    )  # 틀린 SQL 은 검증이 못 막음
+    assert (
+        not recs["p03"]["verified_first"] and recs["p03"]["verified_final"] and recs["p03"]["correct_final"]
+    )  # 재작성으로 고침
+    assert not recs["p04"]["shown"]  # 재작성 뒤에도 근거 없음 → 막음
+    assert all(recs[t]["correct_final"] for t in ("t01", "t02", "t03", "t04"))
+    s = evaluate.summarize(list(recs.values()))
+    assert s["wrong_shown_no_guard"] == 3 and s["wrong_shown_with_guard"] == 1 and s["trap_refused"] == "4 / 4"
+    # 이어 쓰기: 다시 돌려도 이미 한 질문은 건너뜀
+    evaluate.run("fake", lambda p: pytest.fail("다시 부르면 안 됨"), db=db, out=tmp_path)
+    md = evaluate.report(out=tmp_path, path=tmp_path / "r.md")
+    assert "| fake |" in md and "3 → 1" in md
+
+
+def test_llm_command_table():
+    from dataagent import llm
+
+    assert llm.command("codex")[:2] == ["codex", "exec"] and llm.command("cmd:python x.py") == ["python", "x.py"]
+    with pytest.raises(llm.LLMError):
+        llm.command("gpt")
+
+    class Done:
+        returncode, stdout, stderr = 0, '로그\n{"response": "답"}', ""
+
+    assert llm.caller("gemini", run=lambda *a, **k: Done())("질문") == "답"

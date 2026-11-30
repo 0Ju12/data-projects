@@ -7,6 +7,7 @@
 
 from __future__ import annotations
 
+import random
 from collections import defaultdict
 from datetime import datetime, timedelta
 
@@ -45,6 +46,29 @@ def auc(pos: list[float], neg: list[float]) -> float | None:
     return (rank_sum - len(pos) * (len(pos) + 1) / 2) / (len(pos) * len(neg))
 
 
+def auc_interval(pos: list[float], neg: list[float], n: int = 1000, seed: int = 0) -> list[float] | None:
+    """부트스트랩 95% 구간. 양성이 적으면 구간이 넓어 0.5(무작위)를 포함하는지로 판단을 미룸."""
+    if len(pos) < 2 or not neg:
+        return None
+    rng = random.Random(seed)
+    vals = sorted(auc([rng.choice(pos) for _ in pos], [rng.choice(neg) for _ in neg]) or 0.0 for _ in range(n))
+    return [round(vals[int(n * 0.025)], 3), round(vals[int(n * 0.975) - 1], 3)]
+
+
+def verdict(ev: dict | None) -> str:
+    """README·지도에 그대로 쓰는 한 줄 판정"""
+    if not ev or ev.get("auc") is None:
+        return "평가할 자료가 아직 없습니다."
+    ci = ev.get("auc_ci95")
+    if not ci:
+        return "양성이 너무 적어 구간을 낼 수 없습니다."
+    if ci[0] > 0.5:
+        return "지수가 높은 칸에서 화재가 더 많았습니다 (구간이 0.5 위)."
+    if ci[1] < 0.5:
+        return "지수가 오히려 낮은 칸에서 화재가 더 많았습니다 (구간이 0.5 아래)."
+    return "무작위(0.5)와 구분되지 않습니다. 아직 지수가 맞는다고 말할 수 없습니다."
+
+
 def evaluate(weather: list[dict], detections: list[dict], first: str, last: str) -> dict:
     """first~last(한국 날짜, 탐지 자료가 온전히 있는 구간)의 지난 날 자료로 평가"""
     pos_cells = positives(detections)
@@ -69,7 +93,9 @@ def evaluate(weather: list[dict], detections: list[dict], first: str, last: str)
         "cell_days": len(pos) + len(neg),
         "positive_cell_days": len(pos),
         "auc": None if a is None else round(a, 3),
+        "auc_ci95": auc_interval(pos, neg),
         "top20_hit": None if not tot else round(hit / tot, 3),
+        "top20_counts": [hit, tot],
         "mean_ffwi_pos": None if not pos else round(sum(pos) / len(pos), 1),
         "mean_ffwi_neg": None if not neg else round(sum(neg) / len(neg), 1),
     }
