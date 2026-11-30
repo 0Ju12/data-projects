@@ -10,11 +10,15 @@ from __future__ import annotations
 
 import argparse
 import json
+import logging
 import sys
 from datetime import date
 
 from . import pipeline as P
 from .report import build_report
+from .runlog import event, get_logger
+
+log = get_logger("wh")
 
 
 def main(argv=None) -> int:
@@ -45,17 +49,14 @@ def main(argv=None) -> int:
         from .sources import market
 
         st = market.collect()
-        print(
-            "끝난 날",
-            st["end"],
-            "· 새 봉",
-            st["candles_new"],
-            "· 고쳐진 봉",
-            st["candles_changed"],
-            "· 새 환율",
-            st["fx_new"],
-            "· 오류",
-            st["errors"] or "없음",
+        event(
+            log,
+            "collect_market",
+            end=st["end"],
+            candles_new=st["candles_new"],
+            candles_changed=st["candles_changed"],
+            fx_new=st["fx_new"],
+            errors=st["errors"],
         )
         return 1 if len(st["errors"]) >= 9 else 0
     if a.cmd == "collect-jobs":
@@ -63,18 +64,15 @@ def main(argv=None) -> int:
 
         res = jobs.collect()
         for e in res:
-            print(
-                e["source"],
-                "받음",
-                e["fetched"],
-                "새 공고",
-                e["new"],
-                "바뀜",
-                e["changed"],
-                "쪽",
-                e["pages"],
-                "이어짐",
-                e["overlap"],
+            event(
+                log,
+                "collect_jobs",
+                source=e["source"],
+                fetched=e["fetched"],
+                new=e["new"],
+                changed=e["changed"],
+                pages=e["pages"],
+                overlap=e["overlap"],
             )
         return 1 if all(str(e["overlap"]).startswith("error") for e in res) else 0
 
@@ -87,18 +85,18 @@ def main(argv=None) -> int:
         P.check_sources()
         p = P.dbt(["build"], db=db)
         if p.returncode != 0:
-            print(p.stdout[-2000:])
+            event(log, "dbt_build", logging.ERROR, ok=False, output=p.stdout[-2000:])
             return 1
         tot = 0
         for d in P.daterange(a.start, a.end):
             e = P.export_day(d, db, P.ROOT / "exports")
             tot += e["rows"]
-            print(d, e["rows"], e["sha"])
-        print("합계 행", tot)
+            event(log, "export", day=str(d), rows=e["rows"], sha=e["sha"])
+        event(log, "backfill", start=a.start, end=a.end, rows=tot)
         return 0
     if a.cmd == "report":
         out = build_report()
-        print("보고서:", out)
+        event(log, "report", file=str(out))
         return 0
     return 2
 

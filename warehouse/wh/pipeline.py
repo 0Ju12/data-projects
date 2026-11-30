@@ -9,6 +9,7 @@ from __future__ import annotations
 import csv
 import hashlib
 import json
+import logging
 import os
 import shutil
 import subprocess
@@ -17,6 +18,9 @@ import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
+from .runlog import event, get_logger, step
+
+log = get_logger("wh")
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = {
     "quakes_csv": ("../geo-data-pipeline/data/events.csv", ["id", "time_utc", "updated", "mag", "place"]),
@@ -281,10 +285,14 @@ def run(
         "status": "failed",
     }
     try:
-        src = check_sources(vars_, root)
+        with step(log, "check_sources", day=day) as s:
+            src = check_sources(vars_, root)
+            s["sources"] = len(src)
         row["sources_sha"] = "-".join(v["sha"][:6] for v in src.values())
         restore_state(db, state)
-        p = dbt(["build"], vars_, db, root)
+        with step(log, "dbt_build", day=day) as s:
+            p = dbt(["build"], vars_, db, root)
+            s["ok"] = p.returncode == 0
         target = root / "target"
         if (target / "run_results.json").exists():
             row.update({k: v for k, v in run_results(target).items() if k in RUN_FIELDS})
@@ -293,7 +301,10 @@ def run(
             return row
         save_state(db, state)
         row.update(table_counts(db))
-        row["exported_rows"] = export_day(export_day_override or map_to_data_year(day), db, out_dir)["rows"]
+        with step(log, "export", day=day) as s:
+            row["exported_rows"] = s["rows"] = export_day(export_day_override or map_to_data_year(day), db, out_dir)[
+                "rows"
+            ]
         row["status"] = "success"
         return row
     except SourceError as e:
@@ -302,6 +313,16 @@ def run(
     finally:
         row["seconds"] = round(time.time() - t0, 2)
         record_run(history, row)
+        event(
+            log,
+            "run",
+            logging.INFO if row["status"] == "success" else logging.ERROR,
+            **{
+                k: row.get(k)
+                for k in ("logical_date", "status", "seconds", "exported_rows", "error")
+                if row.get(k) is not None
+            },
+        )
 
 
 if __name__ == "__main__":  # python -m wh.pipeline 2025-03-01

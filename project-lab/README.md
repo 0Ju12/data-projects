@@ -20,7 +20,7 @@
 ## 검증
 
 ```sh
-cd api-watch/personal-workspace
+cd project-lab
 node --test lab.test.mjs client.test.mjs
 ```
 

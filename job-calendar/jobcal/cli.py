@@ -2,9 +2,13 @@
 
 import argparse
 import datetime as dt
+import logging
 import sys
 
 from . import feed, sources
+from .runlog import event, get_logger
+
+log_ = get_logger("jobcal")
 
 
 def main(argv=None):
@@ -24,10 +28,13 @@ def main(argv=None):
         dropped = feed.prune(store, today, ok)
         feed.save(store)
         for x in log:
-            print(f"{x['src']:<18} {'받음 ' + str(x['n']) if x['ok'] else '실패 ' + x['error']}")
-        print(f"새 공고 {new} · 바뀜 {changed} · 정리 {dropped} · 전체 {len(store)}")
+            if x["ok"]:
+                event(log_, "source", source=x["src"], ok=True, rows=x["n"])
+            else:
+                event(log_, "source", logging.WARNING, source=x["src"], ok=False, error=x["error"])
+        event(log_, "merge", new=new, changed=changed, pruned=dropped, total=len(store))
     data = feed.export(store, log, today)
-    print("docs/jobs.json 공고", data["count"])
+    event(log_, "export", file="docs/jobs.json", postings=data["count"])
     return 1 if log and not any(x["ok"] for x in log) else 0
 
 
