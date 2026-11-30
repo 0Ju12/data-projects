@@ -1,0 +1,62 @@
+"""평가에서 부를 LLM. API 키 대신 Codespace 에 로그인해 둔 CLI 를 그대로 씁니다.
+
+    claude   Claude Code CLI   (claude -p)
+    codex    OpenAI Codex CLI  (codex exec, 읽기 전용 샌드박스)
+    gemini   Gemini CLI        (gemini -p, plan 모드)
+    cmd:...  표준 입력으로 프롬프트를 받아 답을 찍는 아무 명령 (예: "cmd:python my_model.py")
+
+각 호출은 빈 임시 폴더에서 돌아, 모델이 저장소 파일(정답 SQL 이 든 evals/)을 읽을 수 없게 합니다.
+"""
+
+from __future__ import annotations
+
+import json
+import shlex
+import shutil
+import subprocess
+import tempfile
+from collections.abc import Callable
+
+TIMEOUT = 300
+
+COMMANDS = {
+    "claude": ["claude", "-p", "--output-format", "text"],
+    "codex": ["codex", "exec", "--skip-git-repo-check", "--sandbox", "read-only", "-c", 'web_search="disabled"', "-"],
+    "gemini": ["gemini", "-p", " ", "--output-format", "json", "--approval-mode", "plan", "--skip-trust"],
+}
+
+
+class LLMError(RuntimeError):
+    pass
+
+
+def command(name: str) -> list[str]:
+    if name.startswith("cmd:"):
+        return shlex.split(name[4:])
+    if name not in COMMANDS:
+        raise LLMError(f"모델은 {', '.join(COMMANDS)} 또는 cmd:<명령> 중 하나: {name}")
+    return COMMANDS[name]
+
+
+def caller(name: str, run=subprocess.run) -> Callable[[str], str]:
+    cmd = command(name)
+    if run is subprocess.run and not shutil.which(cmd[0]):
+        raise LLMError(f"{cmd[0]} CLI 가 없습니다. Codespace 에서 설치·로그인한 뒤 다시 실행하세요.")
+
+    def call(prompt: str) -> str:
+        with tempfile.TemporaryDirectory(prefix="eval-") as empty:
+            done = run(cmd, input=prompt, capture_output=True, text=True, cwd=empty, timeout=TIMEOUT)
+        out = done.stdout
+        if name == "gemini":
+            try:
+                data = json.loads(out[out.find("{") :])
+            except ValueError:
+                raise LLMError("Gemini 응답을 읽지 못함: " + done.stderr[-500:]) from None
+            if data.get("error"):
+                raise LLMError("Gemini 오류: " + json.dumps(data["error"], ensure_ascii=False)[:300])
+            out = data.get("response") or ""
+        if done.returncode or not out.strip():
+            raise LLMError(f"{name} 실패 (종료 코드 {done.returncode}): {done.stderr[-500:]}")
+        return out.strip()
+
+    return call
