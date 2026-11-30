@@ -50,7 +50,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data docs ../wildfire-watch/data ../wildfire-watch/docs/data.json ../warehouse/runs ../warehouse/state ../warehouse/data ../warehouse/docs ../energy-transition/data ../energy-transition/docs ../job-calendar/data ../job-calendar/docs
+          git add data docs ../wildfire-watch/data ../wildfire-watch/docs/data.json ../wildfire-watch/README.md ../warehouse/runs ../warehouse/state ../warehouse/data ../warehouse/docs ../energy-transition/data ../energy-transition/docs ../job-calendar/data ../job-calendar/docs
           git diff --cached --quiet || git commit -m "geo: daily update $(date -u +%F)"
           git pull --rebase origin main   # 그 사이 다른 커밋이 올라왔어도 밀리지 않게
           git push

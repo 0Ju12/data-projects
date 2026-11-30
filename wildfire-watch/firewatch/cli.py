@@ -67,6 +67,47 @@ def build(status: dict | None = None) -> dict:
     return summary
 
 
+START, END = "<!-- eval:start -->", "<!-- eval:end -->"
+
+
+def readme_block(s: dict) -> str:
+    """README 의 평가 표. 매일 build 가 다시 써서 README 숫자가 낡지 않게 함."""
+    ev = s.get("evaluation") or {}
+    d0, d1 = s.get("detection_days") or ["-", "-"]
+    pct = round(100 * s["static_detections"] / s["detections"]) if s["detections"] else 0
+    rows = [
+        ("모은 탐지", f"{d0[5:]} ~ {d1[5:]} · {s['detections']:,}건"),
+        ("상시 열원으로 걸러낸 것", f"{s['static_detections']:,}건 (**{pct}%**) · 상시 열원 {s['static_sources']}곳"),
+        ("육지 칸 안의 화재 의심", f"{s['fire_detections_on_land']}건 → 칸·날로 {ev.get('positive_cell_days', 0)}건"),
+    ]
+    if ev.get("auc") is not None:
+        ci = ev.get("auc_ci95")
+        hit, tot = ev.get("top20_counts") or [0, 0]
+        rows.append(
+            (
+                f"평가 ({ev['first'][5:]} ~ {ev['last'][5:]}, {ev['cell_days']:,} 칸·날)",
+                f"AUC **{ev['auc']}**"
+                + (f" (95% 구간 {ci[0]}~{ci[1]})" if ci else "")
+                + f", 지수 상위 20% 칸 적중 **{hit} / {tot}**",
+            )
+        )
+        rows.append(("양성·음성 칸의 평균 지수", f"{ev['mean_ffwi_pos']} / {ev['mean_ffwi_neg']}"))
+    lines = [f"{s['updated']} 기준 · 판정: **{evaluate.verdict(ev)}**", "", "| 항목 | 값 |", "|---|---|"]
+    lines += [f"| {a} | {b} |" for a, b in rows]
+    return "\n".join(lines)
+
+
+def update_readme(s: dict, path: Path = ROOT / "README.md") -> bool:
+    text = path.read_text(encoding="utf-8")
+    if START not in text or END not in text:
+        return False
+    head, rest = text.split(START, 1)
+    new = f"{head}{START}\n{readme_block(s)}\n{END}{rest.split(END, 1)[1]}"
+    if new != text:
+        path.write_text(new, encoding="utf-8")
+    return new != text
+
+
 def run() -> dict:
     rows, status = firms.fetch()
     status["new"] = firms.merge(DATA / "detections.csv", rows)
@@ -81,6 +122,7 @@ def run() -> dict:
 def main(argv=None) -> int:
     cmd = (argv or sys.argv[1:] or ["run"])[0]
     s = run() if cmd == "run" else build()
+    update_readme(s)
     print(json.dumps(s, ensure_ascii=False, indent=1))
     return 0
 
