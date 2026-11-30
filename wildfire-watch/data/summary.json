@@ -1,30 +1,38 @@
 {
- "updated": "2026-11-29",
- "detections": 1146,
- "static_detections": 1069,
- "fire_detections": 77,
- "fire_detections_on_land": 27,
+ "updated": "2026-11-30",
+ "detections": 1205,
+ "static_detections": 1125,
+ "fire_detections": 80,
+ "fire_detections_on_land": 28,
  "static_sources": 58,
  "detection_days": [
   "2026-11-03",
-  "2026-11-29"
+  "2026-11-30"
  ],
  "evaluation": {
   "first": "2026-11-04",
-  "last": "2026-11-28",
-  "days": 25,
-  "cell_days": 3825,
-  "positive_cell_days": 19,
-  "auc": 0.458,
-  "top20_hit": 0.053,
-  "mean_ffwi_pos": 12.7,
-  "mean_ffwi_neg": 14.9
+  "last": "2026-11-29",
+  "days": 26,
+  "cell_days": 3978,
+  "positive_cell_days": 21,
+  "auc": 0.492,
+  "auc_ci95": [
+   0.417,
+   0.58
+  ],
+  "top20_hit": 0.143,
+  "top20_counts": [
+   3,
+   21
+  ],
+  "mean_ffwi_pos": 14.5,
+  "mean_ffwi_neg": 15.2
  },
  "fetch": {
-  "N20": 232,
-  "N21": 220,
+  "N20": 240,
+  "N21": 235,
   "SNPP": 0,
-  "new": 65,
-  "weather": "실패: HTTPError"
+  "new": 59,
+  "weather": "ok"
  }
 }
