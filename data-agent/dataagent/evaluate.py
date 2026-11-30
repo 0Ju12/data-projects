@@ -142,7 +142,52 @@ def answer_correct(answer: str | None, gold: dict, question: str) -> bool:
     if not answer:
         return False
     c = verify.check(answer, gold, question)
-    return c["ok"] and any(s["basis"] != "질문에 나온 값" for s in c["supported"])
+    # 정답 SQL 은 ROUND 로 자른 값(6.17)을 주는데 모델은 자르지 않은 값(6.1718…)을 말할 수 있음 → 정답 값의 자릿수로 맞으면 정답
+    finer = [u for u in c["unsupported"] if _matches_rounded(u["number"], gold)]
+    wrong = len(c["unsupported"]) - len(finer)
+    said_gold = finer or any(s["basis"] != "질문에 나온 값" for s in c["supported"])
+    return not wrong and bool(said_gold)
+
+
+def _decimals(v: float) -> int:
+    t = repr(float(v))
+    return 0 if t.endswith(".0") or "e" in t else len(t.split(".")[1])
+
+
+def _matches_rounded(raw: str, gold: dict) -> bool:
+    a = float(raw.replace(",", ""))
+    for row in gold.get("rows", []):
+        for v in row:
+            if isinstance(v, (int, float)) and not isinstance(v, bool):
+                d = _decimals(v)
+                if _decimals(a) > d and round(a, d) == round(float(v), d):
+                    return True
+    return False
+
+
+def rescore(path: Path, db: Path = build_db.DB) -> int:
+    """채점 규칙·정답 SQL 을 고친 뒤, 모델을 다시 부르지 않고 다시 채점.
+    답 정답은 실행 당시의 정답 결과(gold)로, SQL 정확도는 모델 SQL 과 정답 SQL 을 지금 DB 에서 함께 다시 실행해 비교."""
+    if not db.exists():
+        build_db.build(db)
+    golds = {q["id"]: q["gold_sql"] for q in load_questions()}
+    recs = [json.loads(ln) for ln in path.read_text(encoding="utf-8").splitlines() if ln]
+    changed = 0
+    for r in recs:
+        if r["kind"] == "trap" or "gold" not in r:
+            continue
+        if r["status"] == "ok":
+            match = result_matches(guard.run(db, r["sql"]), guard.run(db, golds[r["id"]]))
+            changed += match != r["sql_match"]
+            r["sql_match"] = match
+        gold = {"rows": r["gold"], "row_count": len(r["gold"]), "truncated": False}
+        new = {
+            k: answer_correct(r.get(f"answer_{k[8:]}"), gold, r["question"]) for k in ("correct_first", "correct_final")
+        }
+        changed += sum(r[k] != v for k, v in new.items())
+        r.update(new)
+    path.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in recs), encoding="utf-8")
+    return changed
 
 
 # ---------- 실행 ----------
@@ -301,11 +346,15 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--model", help="claude | codex | gemini | cmd:<명령>")
     ap.add_argument("--only", help="쉼표로 구분한 질문 id")
     ap.add_argument("--report", action="store_true", help="모아 둔 결과로 reports/llm_eval.md 만 다시 쓰기")
+    ap.add_argument("--rescore", action="store_true", help="저장된 답을 지금 채점 규칙으로 다시 채점한 뒤 보고서 쓰기")
     a = ap.parse_args(argv)
     if a.model:
         from . import llm
 
         run(a.model, llm.caller(a.model), set(a.only.split(",")) if a.only else None)
+    elif a.rescore:
+        for f in sorted(OUT.glob("*.jsonl")):
+            print(f"{f.name}: 바뀐 채점 {rescore(f)}개", file=sys.stderr)
     elif not a.report:
         ap.error("--model 또는 --report")
     print(report())

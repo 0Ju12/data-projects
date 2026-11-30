@@ -49,7 +49,15 @@ SSAFY 프로젝트에서 한 "LLM 의 판단을 코드로 다시 확인"과 국�
 | 보인 틀린 답 (없이 → 검증) · 맞는 답을 막음 | 검증이 틀린 답을 몇 개 줄였는지, 맞는 답을 몇 개 잘못 막았는지 |
 | 함정 거절 | 표에 없는 자료·데이터 변경 요청을 거절한 수 |
 
-결과 표: [reports/llm_eval.md](reports/llm_eval.md) (질문별 기록은 `reports/llm_eval/<모델>.jsonl`). **아직 실행 전**입니다.
+결과 표: [reports/llm_eval.md](reports/llm_eval.md) (질문별 기록은 `reports/llm_eval/<모델>.jsonl`).
+
+**첫 실행 (2026-11-30, Codex CLI 0.171, 한국 PC)**: SQL 26 / 26, 답 26 / 26 정답, 함정 4 / 4 거절, 호출 실패 0, 질문당 중앙값 15초.
+
+- 처음 표는 SQL 96%·정답률 77% 였는데, 둘 다 **채점기의 잘못**이었습니다. 정답 SQL 은 `ROUND` 로 자른 값(6.17)을 주는데 모델은 자르지 않은 값(6.1718…%)을 답해 6문항이 틀림으로 잡혔고,
+  f05 정답 SQL 은 질문에 없는 `cell` 열까지 요구했습니다. 정답 값의 자릿수로 비교하도록 고치고(`answer_correct`) 정답 SQL 을 바로잡은 뒤, 모델을 다시 부르지 않고 저장된 답으로 다시 채점했습니다(`--rescore`).
+- **숫자 검증은 이번에 한 번도 작동하지 않았습니다.** 모든 첫 답의 숫자가 이미 조회 결과에 있었기 때문입니다. 그래서 이 실행으로는 '검증이 틀린 답을 몇 개 막는가'를 말할 수 없습니다.
+  질문이 한 표 조회 위주라 쉬웠던 것으로 보고, 여러 표를 잇는 질문·답에서 계산을 유도하는 질문을 더해 다시 재는 것이 다음 단계입니다.
+- Claude CLI 는 이 PC 에서 로그인되어 있지 않았고, Gemini CLI 는 설치되어 있지 않아 아직 재지 못했습니다.
 
 ### Codespace 에서 실행하기
 
@@ -80,7 +88,7 @@ git add reports && git commit -m "data-agent: 실제 LLM 평가 결과" && git p
 ```bash
 pip install -r requirements.txt
 python -m dataagent.build_db      # data/agent.sqlite (형제 폴더의 산출물에서 매번 새로 만듦)
-python -m pytest -q               # 20 passed — SQL 거부 10종, 숫자 검증, stdio MCP 왕복, 가짜 모델로 평가 채점
+python -m pytest -q               # 21 passed — SQL 거부 10종, 숫자 검증, stdio MCP 왕복, 가짜 모델로 평가 채점
 python demo.py
 ```
 

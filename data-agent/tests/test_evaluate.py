@@ -86,3 +86,11 @@ def test_llm_command_table():
         returncode, stdout, stderr = 0, '로그\n{"response": "답"}', ""
 
     assert llm.caller("gemini", run=lambda *a, **k: Done())("질문") == "답"
+
+
+def test_unrounded_answer_matches_rounded_gold():
+    gold = {"rows": [[0, 3.05], [1, 5.38]], "row_count": 2, "truncated": False}
+    q = "휴일과 휴일이 아닌 날의 앙상블 MAPE(%)를 각각 알려줘."
+    assert evaluate.answer_correct("휴일 5.377420079228949%, 평일 3.048038240094802%", gold, q)
+    assert not evaluate.answer_correct("휴일 5.47%, 평일 3.05%", gold, q)  # 자릿수를 맞춰도 다른 값은 틀림
+    assert evaluate.answer_correct("평균 73280.54 MW", {"rows": [["2025-12-23", 73281.0]], "row_count": 1}, "평균은?")
