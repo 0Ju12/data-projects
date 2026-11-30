@@ -43,7 +43,7 @@ flowchart LR
 | 폴더 | 내용 | 데이터 | 핵심 결과 |
 |---|---|---|---|
 | [dart-analyzer](dart-analyzer/) | 전자공시 데이터 마트(SQL 뷰)와 사업보고서 근거 검색 | OpenDART | 피벗·LAG·RANK 뷰, 2-gram BM25 근거 검색 (인증키로 실행) |
-| [data-agent](data-agent/) | 위 결과들을 LLM이 SQL로 조회하는 MCP 서버 + 답 속 숫자 검증 | 이 저장소의 산출물 (SQLite) | 읽기 전용 SQL 안전장치 · 틀린 숫자·지어낸 계산을 막는 검사 · 실제 LLM(Claude·Codex·Gemini) 평가 도구: 질문 30개, SQL 정확도·검증이 막은 틀린 답 수 (Codespace에서 실행) |
+| [data-agent](data-agent/) | 위 결과들을 LLM이 SQL로 조회하는 MCP 서버 + 답 속 숫자 검증 | 이 저장소의 산출물 (SQLite) | 읽기 전용 SQL 안전장치 · 틀린 숫자·지어낸 계산을 막는 검사 · 실제 LLM 평가 30문항: Codex SQL 26/26 · 함정 4/4 (검증이 막을 일은 없었음 → 더 어려운 질문으로 재측정 예정) |
 
 벡터 검색 구현과 한국어 근거 검색 평가는 [VectorLab](vector-search/)에서 실행할 수 있습니다.
 
@@ -80,7 +80,7 @@ pip install -r requirements.lock      # 또는 uv pip sync requirements.lock
 python -m pytest -q
 ```
 
-테스트 수: api-watch 34 · geo 11 · sensor 8 · power 10 · dart 17 · wildfire 11 · agent 20 · warehouse 42 · energy 5 · er-access 24 · crash 13 · public-data-mcp 12 · krgeo 8 · map-tiles 9 · pipeline-status 7 · er-finder 5 · job-calendar 7 · vector-search 4
+테스트 수: api-watch 34 · geo 11 · sensor 8 · power 10 · dart 17 · wildfire 11 · agent 21 · warehouse 42 · energy 5 · er-access 24 · crash 13 · public-data-mcp 12 · krgeo 8 · map-tiles 9 · pipeline-status 7 · er-finder 5 · job-calendar 7 · vector-search 4
 
 GitHub Actions: `tests`(폴더별 테스트 + Airflow DAG 1회 실행), `krgeo`(파이썬 3.10~3.13 + wheel), `pipeline status`(점검·알림 이슈), `geo daily update`(매일 수집 → 지진 대시보드·산불 위험 지도·분석 웨어하우스·전력 전환 대시보드를 갱신하고 전력 예측 탐색기·API 관제판과 함께 GitHub Pages로 배포), `dart build mart`(인증키가 있을 때 매월). `tests` 워크플로에는 `lint`(ruff·Prettier) 작업과 `numbers`(README 숫자를 결과 파일·실제 테스트 수와 대조, [scripts/check_numbers.py](scripts/check_numbers.py)) 작업도 있습니다.
 

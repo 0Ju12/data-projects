@@ -40,8 +40,11 @@ def command(name: str) -> list[str]:
 
 def caller(name: str, run=subprocess.run) -> Callable[[str], str]:
     cmd = command(name)
-    if run is subprocess.run and not shutil.which(cmd[0]):
-        raise LLMError(f"{cmd[0]} CLI 가 없습니다. Codespace 에서 설치·로그인한 뒤 다시 실행하세요.")
+    if run is subprocess.run:
+        found = shutil.which(cmd[0])  # Windows 의 claude.cmd·gemini.cmd 같은 npm 실행 파일도 찾도록 전체 경로로 바꿈
+        if not found:
+            raise LLMError(f"{cmd[0]} CLI 가 없습니다. 설치·로그인한 뒤 다시 실행하세요.")
+        cmd = [found, *cmd[1:]]
 
     def call(prompt: str) -> str:
         with tempfile.TemporaryDirectory(prefix="eval-") as empty:
