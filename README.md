@@ -23,7 +23,7 @@ flowchart LR
 |---|---|---|---|
 | [warehouse](warehouse/) | 2025년 전력 수요·기온·일사량과 데이터 직무 채용 공고로 질문 8개를 세우고 dbt 분석 표로 답함 · [분석 대시보드](https://0ju12.github.io/data-projects/warehouse/) | 전력거래소 수요 · Open-Meteo 기온·일사량 · Remote OK·Arbeitnow 공고 (+ 부가: 지진·재해 경보·시세·패키지 통계) | 평일 기온 17.5℃ 위 1℃당 +1,636 MW · 13℃ 아래 +969 MW (R² 0.83) · 쉬는 날 −10.8~16.7% · 일사량 100 W/m²당 한낮 수요 −2,704 MW (해가 진 20~23시 대조군 +11 MW) · 직무별 기술 언급률 · 모델 44개(분석 표 12개) · dbt 테스트 129개 |
 | [geo-data-pipeline](geo-data-pipeline/) | 지진 목록 증분 수집·정제·b값 분석·[3D 지진 지도](https://0ju12.github.io/data-projects/) (진원을 실제 깊이에 표시), 매일 자동 갱신 | USGS FDSN (2023-11부터 매일 추가) | 동아시아 M4+ b = 1.11 ± 0.05 · 수정본 교체·격리 집계 |
-| [power-demand](power-demand/) | 하루 전 전국 시간별 전력 수요 예측 · [예측 탐색기](https://0ju12.github.io/data-projects/power/) | 전력거래소 2025 시간별 수요 + 기온 | 롤링 CV로 고른 앙상블 MAPE 3.23% · 기온 예보 없이 3.44% · 일 최대수요 2.64% |
+| [power-demand](power-demand/) | 하루 전 전국 시간별 전력 수요 예측 · [예측 탐색기](https://0ju12.github.io/data-projects/power/) | 전력거래소 2025 시간별 수요 + 기온 | 롤링 CV로 고른 앙상블 MAPE 3.23% · 기온 예보 없이 3.44% · 일 최대수요 2.64% · 매일 실전 채점(예측을 먼저 기록하고 실제와 대조, 한국 PC에서 수집) |
 | [sensor-anomaly](sensor-anomaly/) | 유압 설비 부품별 이상 탐지·스트리밍 경보·지도학습 진단 | UCI 유압 설비 (2,205 사이클 × 17 센서) | 밸브 진단: 무작위 분할 0.99는 누수로 부풀려짐 → 시계열 CV 5겹에서 RF 0.81 ± 0.10, LDA 0.99 ± 0.02 |
 
 ## 운영 중인 대시보드·관제
@@ -80,7 +80,7 @@ pip install -r requirements.lock      # 또는 uv pip sync requirements.lock
 python -m pytest -q
 ```
 
-테스트 수: api-watch 34 · geo 11 · sensor 8 · power 6 · dart 17 · wildfire 11 · agent 20 · warehouse 42 · energy 5 · er-access 24 · crash 13 · public-data-mcp 12 · krgeo 8 · map-tiles 9 · pipeline-status 7 · er-finder 5 · job-calendar 7 · vector-search 4
+테스트 수: api-watch 34 · geo 11 · sensor 8 · power 10 · dart 17 · wildfire 11 · agent 20 · warehouse 42 · energy 5 · er-access 24 · crash 13 · public-data-mcp 12 · krgeo 8 · map-tiles 9 · pipeline-status 7 · er-finder 5 · job-calendar 7 · vector-search 4
 
 GitHub Actions: `tests`(폴더별 테스트 + Airflow DAG 1회 실행), `krgeo`(파이썬 3.10~3.13 + wheel), `pipeline status`(점검·알림 이슈), `geo daily update`(매일 수집 → 지진 대시보드·산불 위험 지도·분석 웨어하우스·전력 전환 대시보드를 갱신하고 전력 예측 탐색기·API 관제판과 함께 GitHub Pages로 배포), `dart build mart`(인증키가 있을 때 매월). `tests` 워크플로에는 `lint`(ruff·Prettier) 작업과 `numbers`(README 숫자를 결과 파일·실제 테스트 수와 대조, [scripts/check_numbers.py](scripts/check_numbers.py)) 작업도 있습니다.
 

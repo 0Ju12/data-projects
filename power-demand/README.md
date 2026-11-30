@@ -39,6 +39,40 @@ CV 오차가 시험 오차보다 큰 것은 4~6월 검증 겹이 학습 데이�
 
 ![forecast](reports/forecast.png)
 
+## 매일 실전 채점 (`powerfc/live.py`)
+
+백테스트(2025 시험 구간)는 한 번 잰 숫자라, 운영하면 어떻게 되는지는 말해 주지 않습니다. 그래서 매일 0시 직후 그날 24시간을 예측해
+`data/live/forecasts.csv` 에 기록하고(한 번 쓴 예측은 고치지 않음), 실제 수요가 모이면 오차를 채점해 아래 표와 `reports/live.json` 에 쌓습니다.
+
+- 모델: 기온 없는 후보 중 롤링 CV 최선인 선형 + GBM 평균(백테스트 3.44%). 매일 그날까지의 실제 수요 전체로 다시 학습합니다.
+- 경고: 최근 7일 MAPE 가 같은 7일의 '지난주 같은 시각' 기준선보다 나쁘면 drift 로 표시합니다.
+- 공휴일: 2026-12 ~ 2027-12 공휴일을 `powerfc/data.py` 에 넣었습니다(월력요항 기준, 새 공휴일 지정은 시행이 확정된 뒤 추가).
+
+<!-- live:start -->
+아직 채점한 날이 없습니다. 한국 PC 에서 수집을 시작하면 8일 뒤부터 예측하고, 그다음 날부터 채점합니다.
+<!-- live:end -->
+
+### 한국 PC 에서 시작하기 (한 번만)
+
+전력거래소 자료가 있는 공공데이터포털은 해외 IP 를 막아 GitHub Actions·Codespace 에서는 받지 못합니다. 그래서 받기는 한국 PC 에서 하고, 결과 파일만 커밋합니다.
+
+1. 공공데이터포털에서 '전력수급'으로 검색해 **한국전력거래소의 5분 단위 전력수급 현황 API** 를 활용 신청합니다. 승인되면 '미리보기'의 요청 주소(인증키 포함)를 복사합니다.
+2. 명령 프롬프트에서 주소를 저장하고 한 번 받아 봅니다. 시각·수요 항목을 못 찾으면 `data/live/last_response.txt` 를 보고 `setx KPX_FIELD 항목이름` 으로 수요 항목을 지정합니다.
+   ```bat
+   setx KPX_URL "복사한 요청 주소"
+   cd %USERPROFILE%\data-projects\power-demand
+   pip install -r requirements.lock
+   python -m powerfc.live fetch
+   ```
+3. 작업 스케줄러에 등록합니다. 응답이 하루치 5분 자료를 다 주면 첫 줄만, 지금 값 하나만 주면 두 줄 다 등록합니다.
+   ```bat
+   schtasks /Create /SC DAILY /ST 00:20 /TN power-live /TR "%USERPROFILE%\data-projects\power-demand\live_daily.cmd"
+   schtasks /Create /SC MINUTE /MO 5 /TN power-live-fetch /TR "%USERPROFILE%\data-projects\power-demand\live_daily.cmd fetch"
+   ```
+
+PC 가 꺼져 있던 시간은 비어 그날은 채점하지 않고 '대기'로 남깁니다(5분 자료 12개 중 10개 이상 있는 시간만 씀).
+
+
 **직접 보기 → [전력 수요 예측 탐색기](https://0ju12.github.io/data-projects/power/)** — 시험 구간(10~12월) 날짜를 골라 실제 수요와 모델 4종의 시간별 예측을 비교하고, 날짜별 오차 달력·가장 많이 틀린 날을 볼 수 있습니다 (`python -m powerfc.run` 이 `explorer/predictions.json` 을 만듦).
 
 ## 읽은 것
@@ -54,5 +88,5 @@ CV 오차가 시험 오차보다 큰 것은 4~6월 검증 겹이 학습 데이�
 ```bash
 pip install numpy scikit-learn matplotlib pytest
 python -m powerfc.run     # 기온 파일이 없으면 Open-Meteo 에서 한 번 받음
-python -m pytest -q       # 테스트 6개 (지연값 누수, 모델 선택이 시험 구간을 보지 않는지 포함)
+python -m pytest -q       # 10 passed (지연값 누수, 모델 선택이 시험 구간을 보지 않는지, 매일 채점의 수집·기록·채점 포함)
 ```
