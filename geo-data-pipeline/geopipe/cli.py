@@ -13,6 +13,9 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from . import analyze, dashboard, fetch, store, transform
+from .runlog import event, get_logger, step
+
+log = get_logger("geopipe")
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -52,9 +55,14 @@ def run(
                 start = datetime.fromisoformat(last[region["name"]]) - timedelta(days=cfg.get("overlap_days", 3))
             else:
                 start = datetime.fromisoformat(backfill_from or region.get("backfill_from") or cfg["backfill_from"])
-            for a, b in windows(start, now):
-                features += fetch.fetch(region, a, b)
-    events, q = transform.clean(features, existing)
+            with step(log, "fetch", region=region["name"], since=start.date().isoformat()) as s:
+                before = len(features)
+                for a, b in windows(start, now):
+                    features += fetch.fetch(region, a, b)
+                s["rows"] = len(features) - before
+    with step(log, "clean") as s:
+        events, q = transform.clean(features, existing)
+        s.update(received=q.received, kept=q.kept, total=len(events))
     store.save_csv(data_dir / "events.csv", events)
     store.to_sqlite(data_dir / "events.sqlite", events)
     evs = list(events.values())
@@ -84,7 +92,9 @@ def run(
                 "events": len(events),
             },
         )
-    return {"received": q.received, "kept": q.kept, "regions": {s["region"]: s["n"] for s in summaries}}
+    out = {"received": q.received, "kept": q.kept, "regions": {s["region"]: s["n"] for s in summaries}}
+    event(log, "run", offline=bool(offline), **out)
+    return out
 
 
 def main(argv=None):

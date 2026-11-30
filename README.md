@@ -61,6 +61,7 @@ flowchart LR
 - [public-data-mcp](public-data-mcp/): 공공데이터포털 API 를 AI 가 안전하게 부르는 MCP 서버. 등록된 API·인자만 허용, 인증키는 환경변수로만 받고 결과·오류·캐시 어디에도 남기지 않음, 포털 오류 코드 17개를 원인·해결로 풀어 줌, 페이지 넘김·캐시. 실제 MCP(stdio) 왕복까지 테스트.
 - [krgeo](krgeo/): 한국 공간 데이터 파이썬 패키지. UTM-K 변환(pyproj 와 0.01 m 안), HOT OSM 도로 → 이동 시간 그래프, 행정구역 표시 보정(울진·군위·달성), 격자 접근성, Gi\* 핫스팟. 핵심은 표준 라이브러리만, wheel 빌드·태그 시 PyPI 게시 CI.
 - [map-tiles](map-tiles/): 지진·산불·응급실 자료를 벡터 타일 파일 하나(PMTiles)로 굽기. MVT 인코더와 PMTiles v3 작성기를 직접 구현하고 공식 구현으로 거꾸로 읽어 검증 · [타일 지도](https://0ju12.github.io/data-projects/tiles/) (처음 화면에서 전체 2.5 MB 중 3% 만 받음).
+- [project-lab](project-lab/): 개인 개발·학습 기록 앱(관찰 → 실험 → 주간 회고 → 면접 답변)의 구현 소스와 Node 단위 테스트. 개인 기록은 별도 서버에 계정별로 보관하고 이 저장소에는 데이터 없이 코드만 둡니다. API 관제(api-watch)에서 분리.
 
 ## 공통 원칙
 
@@ -69,6 +70,7 @@ flowchart LR
 - **비밀값 관리**: 인증키는 환경변수·GitHub Secrets로만 받습니다.
 - **재현 가능한 환경**: 폴더마다 `requirements.lock`(uv로 고정, Python 3.12)을 두고 CI도 같은 파일로 설치합니다.
 - **읽히는 코드**: 저장소 전체에 `ruff`(서식·린트)와 Prettier를 적용하고 CI에서 검사합니다.
+- **추적 가능한 실행 로그**: 매일 도는 수집 파이프라인(warehouse·geo-data-pipeline·job-calendar)은 `print` 대신 한 줄짜리 JSON 로그(실행 ID·단계·건수·소요 시간)를 남겨, Actions 로그를 `jq`로 바로 걸러 볼 수 있습니다.
 
 ## 실행
 

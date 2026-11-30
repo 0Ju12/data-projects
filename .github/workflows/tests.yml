@@ -46,6 +46,15 @@ jobs:
           pip install ${{ matrix.deps }}
           if [ "${{ matrix.dir }}" = "api-watch" ]; then python manage.py test tests; else python -m pytest -q; fi
 
+  project-lab:           # 개인 개발·학습 기록 앱의 구현 소스(개인 데이터 없음) — Node 단위 테스트
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: project-lab } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: npm test
+
   warehouse-airflow:     # DAG 가 실제 Airflow 에서 끝까지 도는지 (Docker 없이, dbt 는 별도 가상환경)
     runs-on: ubuntu-latest
     defaults: { run: { working-directory: warehouse } }

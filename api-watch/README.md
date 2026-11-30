@@ -112,7 +112,7 @@ python manage.py accept_schema usgs --confirm
 
 ## Project Lab 개인 기록 연결
 
-관제판에서 [개인 프로젝트·학습 공간](https://career-workspace-0ju12.affectionateimage.chatgpt.site/lab)으로 이어집니다. 프로젝트별 관제 링크는 공개 API slug만 전달하며 개인 프로젝트 이름·메모는 URL이나 공개 보고서에 넣지 않습니다. 기존 브라우저 학습 메모를 JSON으로 내보낸 후 개인 공간에서 가져올 수 있습니다. 구현·검증 설명은 [personal-workspace](personal-workspace/)를 참고하세요.
+관제판에서 [개인 프로젝트·학습 공간](https://career-workspace-0ju12.affectionateimage.chatgpt.site/lab)으로 이어집니다. 프로젝트별 관제 링크는 공개 API slug만 전달하며 개인 프로젝트 이름·메모는 URL이나 공개 보고서에 넣지 않습니다. 기존 브라우저 학습 메모를 JSON으로 내보낸 후 개인 공간에서 가져올 수 있습니다. 이 학습 공간의 구현 소스는 API 관제와 성격이 달라 저장소 루트의 [project-lab](../project-lab/)으로 분리했습니다.
 
 ## 공개 포트폴리오 메타데이터 동기화
 
