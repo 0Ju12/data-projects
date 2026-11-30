@@ -90,7 +90,7 @@ python -m eraccess.cli fetch-pop       # WorldPop
 python -m eraccess.cli fetch-roads     # HOT 한국 도로 (약 380 MB → raw/, 저장소엔 넣지 않음)
 python -m eraccess.cli fetch-places    # 시·읍·면 이름
 python -m eraccess.cli build           # → data/summary.json, docs/data.json (약 35초)
-python -m pytest -q                    # 23 passed
+python -m pytest -q                    # 24 passed
 ```
 
 계산은 표준 라이브러리만 씁니다(테스트는 pytest). 큰 원본(`raw/`)은 저장소에 넣지 않습니다.

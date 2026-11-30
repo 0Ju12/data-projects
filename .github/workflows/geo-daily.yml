@@ -50,7 +50,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data docs ../wildfire-watch/data ../wildfire-watch/docs/data.json ../wildfire-watch/README.md ../warehouse/runs ../warehouse/state ../warehouse/data ../warehouse/docs ../energy-transition/data ../energy-transition/docs ../job-calendar/data ../job-calendar/docs
+          python ../scripts/check_numbers.py facts   # 매일 바뀌는 결과(b값·발전 비중)를 facts.json 에 반영 — 포트폴리오가 이 파일과 대조
+          git add ../facts.json data docs ../wildfire-watch/data ../wildfire-watch/docs/data.json ../wildfire-watch/README.md ../warehouse/runs ../warehouse/state ../warehouse/data ../warehouse/docs ../energy-transition/data ../energy-transition/docs ../job-calendar/data ../job-calendar/docs
           git diff --cached --quiet || git commit -m "geo: daily update $(date -u +%F)"
           git pull --rebase origin main   # 그 사이 다른 커밋이 올라왔어도 밀리지 않게
           git push
