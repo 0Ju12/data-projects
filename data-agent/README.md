@@ -72,10 +72,11 @@ cd ~ && { [ -d data-projects ] || git clone https://github.com/0Ju12/data-projec
 
 1. 데이터베이스를 만들고(표준 라이브러리만 써서 pip 설치 없음),
 2. 모델마다 2문항으로 로그인부터 확인한 뒤 30문항을 돌리고(기본 `claude gemini`, 바꾸려면 `... codespace_eval.sh claude codex gemini`),
-3. `reports/llm_eval.md` 를 다시 써서 `llm-eval/<날짜>` 브랜치로 올리고 비교 링크를 찍습니다. 로그인이 안 된 모델은 건너뛰고 마지막에 알려 줍니다.
+3. `reports/llm_eval.md` 와 결과 파일만 담아 `llm-eval/<날짜>` 브랜치로 올립니다. Codespace 토큰에 data-projects 쓰기 권한이 없으면(보통 그렇습니다) 그 Codespace 의 저장소(네오는 personal-assistant)로 올립니다. 로그인이 안 된 모델은 건너뛰고 마지막에 알려 줍니다.
 
 모델마다 질문당 호출 2~3번이라 30개에 대략 10~40분 걸립니다. 중간에 멈춰도 다시 실행하면 이어서 하고, 호출 실패로 남은 질문은 다시 묻습니다.
-같은 모델이 잇달아 2번 실패하면(로그인 만료·사용 한도) 30개를 다 돌지 않고 멈춥니다.
+같은 모델이 잇달아 2번 실패하면(로그인 만료·하루 한도) 30개를 다 돌지 않고 멈춥니다.
+Gemini 무료 등급은 분당 5회라 호출 사이를 13초씩 띄우고, 분당 한도에 걸리면 안내된 시간(보통 1분 안)을 기다렸다 다시 묻습니다.
 모델 CLI 에는 GitHub 토큰을 넘기지 않고, Claude 는 도구를 모두 끈 채(`--tools ""`) 부릅니다.
 다른 모델은 `python -m dataagent.evaluate --model "cmd:<표준 입력으로 프롬프트를 받아 답을 찍는 명령>"` 으로 붙입니다.
 
@@ -90,7 +91,7 @@ cd ~ && { [ -d data-projects ] || git clone https://github.com/0Ju12/data-projec
 ```bash
 pip install -r requirements.txt
 python -m dataagent.build_db      # data/agent.sqlite (형제 폴더의 산출물에서 매번 새로 만듦)
-python -m pytest -q               # 23 passed — SQL 거부 10종, 숫자 검증, stdio MCP 왕복, 가짜 모델로 평가 채점
+python -m pytest -q               # 24 passed — SQL 거부 10종, 숫자 검증, stdio MCP 왕복, 가짜 모델로 평가 채점
 python demo.py
 ```
 

@@ -7,19 +7,27 @@
 
 각 호출은 빈 임시 폴더에서 돌아, 모델이 저장소 파일(정답 SQL 이 든 evals/)을 읽을 수 없게 합니다.
 Claude 는 도구를 모두 끄고(--tools ""), 모델에게는 GitHub 토큰을 넘기지 않습니다(Codespace 의 GITHUB_TOKEN 은 쓰기 권한이 있음).
+Gemini 무료 등급은 분당 5회라 호출 사이를 띄우고, 한도에 걸리면 안내된 시간만큼 기다렸다 다시 묻습니다.
 """
 
 from __future__ import annotations
 
 import json
 import os
+import re
 import shlex
 import shutil
 import subprocess
+import sys
 import tempfile
+import time
 from collections.abc import Callable
 
 TIMEOUT = 300
+MIN_GAP = {"gemini": 13.0}  # 호출 사이 최소 간격(초). Gemini 무료 등급 분당 5회 → 13초
+RETRY_IN = re.compile(r"retry in ([\d.]+)\s*s", re.I)
+MAX_WAIT = 150  # 이보다 오래 기다리라면(하루 한도 등) 기다리지 않고 실패로 둠
+RETRIES = 3
 
 COMMANDS = {
     "claude": ["claude", "-p", "--tools", "", "--output-format", "text"],
@@ -51,7 +59,16 @@ def command(name: str) -> list[str]:
     return COMMANDS[name]
 
 
-def caller(name: str, run=subprocess.run) -> Callable[[str], str]:
+def rate_limit_wait(text: str) -> float | None:
+    """'한도 초과, N초 뒤 다시' 오류면 기다릴 초, 아니면 None."""
+    low = text.lower()
+    if not ("quota" in low or "rate limit" in low or "429" in low or "resource_exhausted" in low):
+        return None
+    m = RETRY_IN.search(text)
+    return float(m.group(1)) + 2 if m else 60.0
+
+
+def caller(name: str, run=subprocess.run, sleep=time.sleep) -> Callable[[str], str]:
     cmd = command(name)
     if run is subprocess.run:
         found = shutil.which(cmd[0])  # Windows 의 claude.cmd·gemini.cmd 같은 npm 실행 파일도 찾도록 전체 경로로 바꿈
@@ -60,10 +77,25 @@ def caller(name: str, run=subprocess.run) -> Callable[[str], str]:
         cmd = [found, *cmd[1:]]
 
     env = model_env(name)
+    gap = MIN_GAP.get(name, 0.0)
+    last = [-gap]
+
+    def once(prompt: str):
+        wait = gap - (time.monotonic() - last[0])
+        if wait > 0:
+            sleep(wait)
+        last[0] = time.monotonic()
+        with tempfile.TemporaryDirectory(prefix="eval-") as empty:
+            return run(cmd, input=prompt, capture_output=True, text=True, cwd=empty, timeout=TIMEOUT, env=env)
 
     def call(prompt: str) -> str:
-        with tempfile.TemporaryDirectory(prefix="eval-") as empty:
-            done = run(cmd, input=prompt, capture_output=True, text=True, cwd=empty, timeout=TIMEOUT, env=env)
+        for attempt in range(RETRIES + 1):
+            done = once(prompt)
+            wait = rate_limit_wait((done.stdout or "") + (done.stderr or ""))
+            if wait is None or attempt == RETRIES or wait > MAX_WAIT:
+                break
+            print(f"  {name} 사용 한도 — {wait:.0f}초 기다렸다 다시 묻습니다", file=sys.stderr)
+            sleep(wait)
         out = done.stdout
         if name == "gemini":
             try:
