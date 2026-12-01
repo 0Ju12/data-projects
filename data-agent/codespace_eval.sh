@@ -3,7 +3,7 @@
 # 로그인은 네오가 이미 쓰는 claude·codex·gemini CLI 를 그대로 씁니다(API 키·새 로그인 불필요).
 #
 #   네오 Codespace 터미널에서 한 줄:
-#   cd /workspaces && (git -C data-projects pull -q --ff-only || git clone -q https://github.com/0Ju12/data-projects || true) && bash data-projects/data-agent/codespace_eval.sh
+#   cd ~ && { [ -d data-projects ] || git clone https://github.com/0Ju12/data-projects; } && { git -C data-projects pull --ff-only || echo "(최신으로 받지 못해 지금 있는 그대로 진행)"; } && bash data-projects/data-agent/codespace_eval.sh
 #
 #   모델을 고르려면 뒤에 이름을 붙입니다 (기본: claude gemini — codex 는 2026-11-30 에 이미 잼):
 #   bash data-projects/data-agent/codespace_eval.sh claude codex gemini

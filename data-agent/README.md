@@ -65,7 +65,7 @@ API 키나 새 로그인 없이, **네오(개인 비서) Codespace 에 이미 �
 네오 Codespace 터미널에 아래 한 줄을 붙여 넣으면 됩니다.
 
 ```bash
-cd /workspaces && (git -C data-projects pull -q --ff-only || git clone -q https://github.com/0Ju12/data-projects || true) && bash data-projects/data-agent/codespace_eval.sh
+cd ~ && { [ -d data-projects ] || git clone https://github.com/0Ju12/data-projects; } && { git -C data-projects pull --ff-only || echo "(최신으로 받지 못해 지금 있는 그대로 진행)"; } && bash data-projects/data-agent/codespace_eval.sh
 ```
 
 [`codespace_eval.sh`](codespace_eval.sh) 가 하는 일:
