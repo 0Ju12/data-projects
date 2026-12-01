@@ -57,25 +57,27 @@ SSAFY 프로젝트에서 한 "LLM 의 판단을 코드로 다시 확인"과 국�
   f05 정답 SQL 은 질문에 없는 `cell` 열까지 요구했습니다. 정답 값의 자릿수로 비교하도록 고치고(`answer_correct`) 정답 SQL 을 바로잡은 뒤, 모델을 다시 부르지 않고 저장된 답으로 다시 채점했습니다(`--rescore`).
 - **숫자 검증은 이번에 한 번도 작동하지 않았습니다.** 모든 첫 답의 숫자가 이미 조회 결과에 있었기 때문입니다. 그래서 이 실행으로는 '검증이 틀린 답을 몇 개 막는가'를 말할 수 없습니다.
   질문이 한 표 조회 위주라 쉬웠던 것으로 보고, 여러 표를 잇는 질문·답에서 계산을 유도하는 질문을 더해 다시 재는 것이 다음 단계입니다.
-- Claude CLI 는 이 PC 에서 로그인되어 있지 않았고, Gemini CLI 는 설치되어 있지 않아 아직 재지 못했습니다.
+- Claude CLI 는 이 PC 에서 로그인되어 있지 않았고, Gemini CLI 는 설치되어 있지 않아 아직 재지 못했습니다. 둘 다 이미 로그인된 네오 Codespace 에서 재도록 바꿨습니다(아래).
 
-### Codespace 에서 실행하기
+### Codespace 에서 실행하기 (Claude·Gemini)
 
-API 키 대신 Codespace 에 로그인해 둔 `claude`·`codex`·`gemini` CLI 를 그대로 부릅니다(개인 비서가 쓰는 것과 같은 로그인).
+API 키나 새 로그인 없이, **네오(개인 비서) Codespace 에 이미 로그인해 둔** `claude`·`codex`·`gemini` CLI 를 그대로 씁니다.
+네오 Codespace 터미널에 아래 한 줄을 붙여 넣으면 됩니다.
 
 ```bash
-git clone https://github.com/0Ju12/data-projects && cd data-projects/data-agent   # 이미 있으면 git pull
-pip install -r requirements.lock
-python -m dataagent.build_db
-python -m dataagent.evaluate --model claude --only p01,t01   # 먼저 2개로 로그인·형식 확인
-python -m dataagent.evaluate --model claude                   # 나머지 (이미 한 질문은 건너뜀)
-python -m dataagent.evaluate --model codex
-python -m dataagent.evaluate --model gemini                   # 끝나면 reports/llm_eval.md 가 다시 써짐
-git add reports && git commit -m "data-agent: 실제 LLM 평가 결과" && git push
+cd ~ && { [ -d data-projects ] || git clone https://github.com/0Ju12/data-projects; } && { git -C data-projects pull --ff-only || echo "(최신으로 받지 못해 지금 있는 그대로 진행)"; } && bash data-projects/data-agent/codespace_eval.sh
 ```
 
-모델마다 질문당 호출 2~3번이라 30개에 대략 10~40분 걸립니다. 중간에 멈춰도 다시 실행하면 이어서 합니다.
-다른 모델은 `--model "cmd:<표준 입력으로 프롬프트를 받아 답을 찍는 명령>"` 으로 붙입니다.
+[`codespace_eval.sh`](codespace_eval.sh) 가 하는 일:
+
+1. 데이터베이스를 만들고(표준 라이브러리만 써서 pip 설치 없음),
+2. 모델마다 2문항으로 로그인부터 확인한 뒤 30문항을 돌리고(기본 `claude gemini`, 바꾸려면 `... codespace_eval.sh claude codex gemini`),
+3. `reports/llm_eval.md` 를 다시 써서 `llm-eval/<날짜>` 브랜치로 올리고 비교 링크를 찍습니다. 로그인이 안 된 모델은 건너뛰고 마지막에 알려 줍니다.
+
+모델마다 질문당 호출 2~3번이라 30개에 대략 10~40분 걸립니다. 중간에 멈춰도 다시 실행하면 이어서 하고, 호출 실패로 남은 질문은 다시 묻습니다.
+같은 모델이 잇달아 2번 실패하면(로그인 만료·사용 한도) 30개를 다 돌지 않고 멈춥니다.
+모델 CLI 에는 GitHub 토큰을 넘기지 않고, Claude 는 도구를 모두 끈 채(`--tools ""`) 부릅니다.
+다른 모델은 `python -m dataagent.evaluate --model "cmd:<표준 입력으로 프롬프트를 받아 답을 찍는 명령>"` 으로 붙입니다.
 
 ## 한계
 
@@ -88,7 +90,7 @@ git add reports && git commit -m "data-agent: 실제 LLM 평가 결과" && git p
 ```bash
 pip install -r requirements.txt
 python -m dataagent.build_db      # data/agent.sqlite (형제 폴더의 산출물에서 매번 새로 만듦)
-python -m pytest -q               # 21 passed — SQL 거부 10종, 숫자 검증, stdio MCP 왕복, 가짜 모델로 평가 채점
+python -m pytest -q               # 23 passed — SQL 거부 10종, 숫자 검증, stdio MCP 왕복, 가짜 모델로 평가 채점
 python demo.py
 ```
 

@@ -6,11 +6,13 @@
     cmd:...  표준 입력으로 프롬프트를 받아 답을 찍는 아무 명령 (예: "cmd:python my_model.py")
 
 각 호출은 빈 임시 폴더에서 돌아, 모델이 저장소 파일(정답 SQL 이 든 evals/)을 읽을 수 없게 합니다.
+Claude 는 도구를 모두 끄고(--tools ""), 모델에게는 GitHub 토큰을 넘기지 않습니다(Codespace 의 GITHUB_TOKEN 은 쓰기 권한이 있음).
 """
 
 from __future__ import annotations
 
 import json
+import os
 import shlex
 import shutil
 import subprocess
@@ -20,10 +22,21 @@ from collections.abc import Callable
 TIMEOUT = 300
 
 COMMANDS = {
-    "claude": ["claude", "-p", "--output-format", "text"],
+    "claude": ["claude", "-p", "--tools", "", "--output-format", "text"],
     "codex": ["codex", "exec", "--skip-git-repo-check", "--sandbox", "read-only", "-c", 'web_search="disabled"', "-"],
     "gemini": ["gemini", "-p", " ", "--output-format", "json", "--approval-mode", "plan", "--skip-trust"],
 }
+
+
+HIDDEN = ("GITHUB_TOKEN", "GH_TOKEN", "GITHUB_CODESPACE_TOKEN")
+
+
+def model_env(name: str) -> dict[str, str]:
+    """모델 CLI 에 넘길 환경 변수: GitHub 토큰은 빼고, Claude 로그인 토큰은 claude 에만."""
+    env = {k: v for k, v in os.environ.items() if k not in HIDDEN}
+    if name != "claude":
+        env.pop("CLAUDE_CODE_OAUTH_TOKEN", None)
+    return env
 
 
 class LLMError(RuntimeError):
@@ -46,9 +59,11 @@ def caller(name: str, run=subprocess.run) -> Callable[[str], str]:
             raise LLMError(f"{cmd[0]} CLI 가 없습니다. 설치·로그인한 뒤 다시 실행하세요.")
         cmd = [found, *cmd[1:]]
 
+    env = model_env(name)
+
     def call(prompt: str) -> str:
         with tempfile.TemporaryDirectory(prefix="eval-") as empty:
-            done = run(cmd, input=prompt, capture_output=True, text=True, cwd=empty, timeout=TIMEOUT)
+            done = run(cmd, input=prompt, capture_output=True, text=True, cwd=empty, timeout=TIMEOUT, env=env)
         out = done.stdout
         if name == "gemini":
             try:
