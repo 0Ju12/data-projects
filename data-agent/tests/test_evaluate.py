@@ -156,3 +156,13 @@ def test_gemini_waits_out_rate_limit():
         llm.rate_limit_wait("Quota exceeded per day. Please retry in 41000s.") > llm.MAX_WAIT
     )  # 하루 한도는 기다리지 않음
     assert llm.rate_limit_wait("syntax error") is None
+
+
+def test_extra_true_numbers_from_matching_sql_are_not_wrong():
+    gold = {"rows": [[0, 3.05], [1, 5.38]], "row_count": 2, "truncated": False}
+    own = {"rows": [[0, 2040, 3.048], [1, 168, 5.377]], "row_count": 2, "truncated": False}
+    q = "휴일과 휴일이 아닌 날의 앙상블 MAPE(%)를 각각 알려줘."
+    a = "휴일(168시간)은 5.377%, 평일(2040시간)은 3.048%입니다."
+    assert not evaluate.answer_correct(a, gold, q)  # 정답 결과만 보면 168·2040 이 근거 없음
+    assert evaluate.answer_correct(a, gold, q, own)  # 정답과 같은 SQL 이 고른 열의 사실이면 정답
+    assert not evaluate.answer_correct("휴일(170시간)은 5.377%", gold, q, own)  # 결과에 없는 숫자는 여전히 틀림
