@@ -94,3 +94,45 @@ def test_unrounded_answer_matches_rounded_gold():
     assert evaluate.answer_correct("휴일 5.377420079228949%, 평일 3.048038240094802%", gold, q)
     assert not evaluate.answer_correct("휴일 5.47%, 평일 3.05%", gold, q)  # 자릿수를 맞춰도 다른 값은 틀림
     assert evaluate.answer_correct("평균 73280.54 MW", {"rows": [["2025-12-23", 73281.0]], "row_count": 1}, "평균은?")
+
+
+def test_failed_calls_are_retried_and_repeated_failures_stop(db, tmp_path, monkeypatch):
+    calls = []
+
+    def down(prompt):
+        calls.append(prompt)
+        raise RuntimeError("로그인 필요")
+
+    with pytest.raises(evaluate.LLMUnavailable):  # 로그인 문제면 30개를 다 돌지 않고 두 번째에서 멈춤
+        evaluate.run("flaky", down, db=db, out=tmp_path)
+    assert len(calls) == 2
+    path = tmp_path / "flaky.jsonl"
+    assert [json.loads(ln)["status"] for ln in path.read_text(encoding="utf-8").splitlines()] == ["llm_error"]
+    # 다시 돌리면 실패한 질문부터 다시 묻고, 실패 기록은 남기지 않음
+    evaluate.run("flaky", fake_model(db), db=db, out=tmp_path)
+    recs = [json.loads(ln) for ln in path.read_text(encoding="utf-8").splitlines()]
+    assert len(recs) == len(evaluate.load_questions()) and all(r["status"] != "llm_error" for r in recs)
+    (tmp_path / "down.jsonl").write_text(json.dumps({"status": "llm_error", "at": "x"}) + "\n", encoding="utf-8")
+    md = evaluate.report(out=tmp_path, path=tmp_path / "r.md")
+    assert "| flaky |" in md and "| down |" not in md  # 실패만 한 모델은 표에 없음
+
+
+def test_model_cli_gets_no_github_token(monkeypatch):
+    from dataagent import llm
+
+    monkeypatch.setenv("GITHUB_TOKEN", "ghs_secret")
+    monkeypatch.setenv("CLAUDE_CODE_OAUTH_TOKEN", "oauth")
+    seen = {}
+
+    class Done:
+        returncode, stdout, stderr = 0, "답", ""
+
+    def run(cmd, **kw):
+        seen[cmd[0]] = kw["env"]
+        return Done()
+
+    llm.caller("cmd:claude -p", run=run)("질문")
+    llm.caller("cmd:codex exec", run=run)("질문")
+    assert "GITHUB_TOKEN" not in seen["claude"] and seen["claude"].get("CLAUDE_CODE_OAUTH_TOKEN") is None
+    assert llm.model_env("claude")["CLAUDE_CODE_OAUTH_TOKEN"] == "oauth" and "GITHUB_TOKEN" not in seen["codex"]
+    assert llm.command("claude")[2:4] == ["--tools", ""]  # Claude 는 도구 없이(파일 읽기·웹 검색 불가)

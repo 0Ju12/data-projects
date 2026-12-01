@@ -36,6 +36,12 @@ QUESTIONS = ROOT / "evals" / "questions.json"
 OUT = ROOT / "reports" / "llm_eval"
 REPORT = ROOT / "reports" / "llm_eval.md"
 MAX_RESULT_ROWS = 30
+STOP_AFTER_FAILURES = 2  # 잇달아 실패하면 로그인·한도 문제로 보고 30개를 다 돌지 않는다
+
+
+class LLMUnavailable(RuntimeError):
+    pass
+
 
 SQL_PROMPT = """너는 SQLite 데이터베이스에 질문하는 데이터 분석가다. 아래 표만 쓸 수 있다.
 
@@ -262,14 +268,22 @@ def run(
         build_db.build(db)
     out.mkdir(parents=True, exist_ok=True)
     path = out / f"{re.sub(r'[^A-Za-z0-9_.-]', '_', model)}.jsonl"
-    done = (
-        {json.loads(ln)["id"] for ln in path.read_text(encoding="utf-8").splitlines() if ln} if path.exists() else set()
-    )
+    kept = [json.loads(ln) for ln in path.read_text(encoding="utf-8").splitlines() if ln] if path.exists() else []
+    retry = [r for r in kept if r["status"] == "llm_error"]
+    if retry:  # 호출 실패(로그인 만료·시간 초과)는 결과가 아니므로 지우고 다시 묻는다
+        kept = [r for r in kept if r["status"] != "llm_error"]
+        path.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in kept), encoding="utf-8")
+        print(f"지난번 호출 실패 {len(retry)}개를 다시 묻습니다.", file=sys.stderr)
+    done = {r["id"] for r in kept}
     schema = schema_text(db)
+    failed_in_row = 0
     for q in load_questions():
         if (only and q["id"] not in only) or q["id"] in done:
             continue
         rec = run_one(q, call, db, schema)
+        failed_in_row = failed_in_row + 1 if rec["status"] == "llm_error" else 0
+        if failed_in_row >= STOP_AFTER_FAILURES:
+            raise LLMUnavailable(f"{model} 호출이 {failed_in_row}번 잇달아 실패해 멈춥니다: {rec['error']}")
         rec["model"], rec["at"] = model, datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
         with path.open("a", encoding="utf-8") as f:
             f.write(json.dumps(rec, ensure_ascii=False) + "\n")
@@ -306,7 +320,7 @@ def report(out: Path = OUT, path: Path = REPORT) -> str:
     rows = []
     for f in sorted(out.glob("*.jsonl")):
         recs = [json.loads(ln) for ln in f.read_text(encoding="utf-8").splitlines() if ln]
-        if recs:
+        if any(r["status"] != "llm_error" for r in recs):  # 로그인 확인에서 실패만 한 모델은 표에 넣지 않음
             rows.append((f.stem, max(r["at"] for r in recs), summarize(recs)))
     pct = lambda x: f"{100 * x:.0f}%"  # noqa: E731
     lines = [
@@ -351,7 +365,14 @@ def main(argv: list[str] | None = None) -> int:
     if a.model:
         from . import llm
 
-        run(a.model, llm.caller(a.model), set(a.only.split(",")) if a.only else None)
+        try:
+            run(a.model, llm.caller(a.model), set(a.only.split(",")) if a.only else None)
+        except (llm.LLMError, LLMUnavailable) as e:
+            print(
+                f"{e}\n로그인을 확인하세요: 터미널에서 '{a.model}' 을 한 번 실행해 보면 원인이 보입니다.",
+                file=sys.stderr,
+            )
+            return 2
     elif a.rescore:
         for f in sorted(OUT.glob("*.jsonl")):
             print(f"{f.name}: 바뀐 채점 {rescore(f)}개", file=sys.stderr)
