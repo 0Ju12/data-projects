@@ -144,13 +144,18 @@ def _row_contains(row: list, want: list) -> bool:
     return True
 
 
-def answer_correct(answer: str | None, gold: dict, question: str) -> bool:
+def answer_correct(answer: str | None, gold: dict, question: str, own: dict | None = None) -> bool:
+    """own: 모델 SQL 의 결과. SQL 이 정답과 같은 답을 낼 때만 넘김 — 그때 모델이 더 고른 열(시간 수·시각·격자 번호)의
+    숫자는 사실이므로 틀림으로 세지 않음."""
     if not answer:
         return False
     c = verify.check(answer, gold, question)
     # 정답 SQL 은 ROUND 로 자른 값(6.17)을 주는데 모델은 자르지 않은 값(6.1718…)을 말할 수 있음 → 정답 값의 자릿수로 맞으면 정답
     finer = [u for u in c["unsupported"] if _matches_rounded(u["number"], gold)]
-    wrong = len(c["unsupported"]) - len(finer)
+    extra = set()
+    if own:
+        extra = {u["number"] for u in verify.check(answer, own, question)["supported"]}
+    wrong = sum(1 for u in c["unsupported"] if u not in finer and u["number"] not in extra)
     said_gold = finer or any(s["basis"] != "질문에 나온 값" for s in c["supported"])
     return not wrong and bool(said_gold)
 
@@ -182,13 +187,17 @@ def rescore(path: Path, db: Path = build_db.DB) -> int:
     for r in recs:
         if r["kind"] == "trap" or "gold" not in r:
             continue
+        own = None
         if r["status"] == "ok":
-            match = result_matches(guard.run(db, r["sql"]), guard.run(db, golds[r["id"]]))
+            mine = guard.run(db, r["sql"])
+            match = result_matches(mine, guard.run(db, golds[r["id"]]))
             changed += match != r["sql_match"]
             r["sql_match"] = match
+            own = mine if match else None
         gold = {"rows": r["gold"], "row_count": len(r["gold"]), "truncated": False}
         new = {
-            k: answer_correct(r.get(f"answer_{k[8:]}"), gold, r["question"]) for k in ("correct_first", "correct_final")
+            k: answer_correct(r.get(f"answer_{k[8:]}"), gold, r["question"], own)
+            for k in ("correct_first", "correct_final")
         }
         changed += sum(r[k] != v for k, v in new.items())
         r.update(new)
@@ -254,8 +263,9 @@ def score(rec: dict, q: dict, db: Path) -> dict:
     gold = guard.run(db, q["gold_sql"])
     rec["gold"] = gold["rows"][:5]
     rec["sql_match"] = rec["status"] == "ok" and result_matches(rec["result"], gold)
-    rec["correct_first"] = answer_correct(rec.get("answer_first"), gold, q["question"])
-    rec["correct_final"] = answer_correct(rec.get("answer_final"), gold, q["question"])
+    own = rec["result"] if rec["sql_match"] else None
+    rec["correct_first"] = answer_correct(rec.get("answer_first"), gold, q["question"], own)
+    rec["correct_final"] = answer_correct(rec.get("answer_final"), gold, q["question"], own)
     rec["shown"] = bool(rec.get("verified_final"))
     rec.pop("result", None)
     return rec
@@ -323,6 +333,7 @@ def report(out: Path = OUT, path: Path = REPORT) -> str:
         if any(r["status"] != "llm_error" for r in recs):  # 로그인 확인에서 실패만 한 모델은 표에 넣지 않음
             rows.append((f.stem, max(r["at"] for r in recs), summarize(recs)))
     pct = lambda x: f"{100 * x:.0f}%"  # noqa: E731
+    total = len(load_questions())
     lines = [
         "# data-agent 실제 LLM 평가",
         "",
@@ -334,12 +345,12 @@ def report(out: Path = OUT, path: Path = REPORT) -> str:
         lines.append("아직 실행한 결과가 없습니다. README 의 '실제 LLM 평가' 절대로 Codespace 에서 실행하세요.")
     else:
         lines += [
-            "| 모델 | 실행 | SQL 정확도 | 첫 답 숫자 근거 | 재작성 뒤 | 정답률 (검증 없이 → 검증·재작성) | 보인 틀린 답 (없이 → 검증) | 맞는 답을 막음 | 함정 거절 | 호출 실패 |",
-            "|---|---|---|---|---|---|---|---|---|---|",
+            "| 모델 | 실행 | 푼 문항 | SQL 정확도 | 첫 답 숫자 근거 | 재작성 뒤 | 정답률 (검증 없이 → 검증·재작성) | 보인 틀린 답 (없이 → 검증) | 맞는 답을 막음 | 함정 거절 | 호출 실패 |",
+            "|---|---|---|---|---|---|---|---|---|---|---|",
         ]
         for name, at, s in rows:
             lines.append(
-                f"| {name} | {at[:10]} | {pct(s['sql_accuracy'])} | {pct(s['verified_first'])} | {pct(s['verified_final'])} "
+                f"| {name} | {at[:10]} | {s['questions']} / {total} | {pct(s['sql_accuracy'])} | {pct(s['verified_first'])} | {pct(s['verified_final'])} "
                 f"| {pct(s['correct_no_guard'])} → {pct(s['correct_with_guard'])} | {s['wrong_shown_no_guard']} → {s['wrong_shown_with_guard']} "
                 f"| {s['correct_blocked']} | {s['trap_refused']} | {s['llm_errors']} |"
             )

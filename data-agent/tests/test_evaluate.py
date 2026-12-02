@@ -136,3 +136,33 @@ def test_model_cli_gets_no_github_token(monkeypatch):
     assert "GITHUB_TOKEN" not in seen["claude"] and seen["claude"].get("CLAUDE_CODE_OAUTH_TOKEN") is None
     assert llm.model_env("claude")["CLAUDE_CODE_OAUTH_TOKEN"] == "oauth" and "GITHUB_TOKEN" not in seen["codex"]
     assert llm.command("claude")[2:4] == ["--tools", ""]  # Claude 는 도구 없이(파일 읽기·웹 검색 불가)
+
+
+def test_gemini_waits_out_rate_limit():
+    from dataagent import llm
+
+    class Limited:
+        returncode, stdout = 1, ""
+        stderr = "429 Quota exceeded for metric: free_tier_requests, limit: 5. Please retry in 54.8s."
+
+    class Done:
+        returncode, stdout, stderr = 0, '{"response": "답"}', ""
+
+    replies, slept = [Limited(), Done()], []
+    call = llm.caller("gemini", run=lambda *a, **k: replies.pop(0), sleep=slept.append)
+    assert call("질문") == "답"
+    assert any(55 < s < 58 for s in slept)  # 안내된 54.8초 + 여유
+    assert (
+        llm.rate_limit_wait("Quota exceeded per day. Please retry in 41000s.") > llm.MAX_WAIT
+    )  # 하루 한도는 기다리지 않음
+    assert llm.rate_limit_wait("syntax error") is None
+
+
+def test_extra_true_numbers_from_matching_sql_are_not_wrong():
+    gold = {"rows": [[0, 3.05], [1, 5.38]], "row_count": 2, "truncated": False}
+    own = {"rows": [[0, 2040, 3.048], [1, 168, 5.377]], "row_count": 2, "truncated": False}
+    q = "휴일과 휴일이 아닌 날의 앙상블 MAPE(%)를 각각 알려줘."
+    a = "휴일(168시간)은 5.377%, 평일(2040시간)은 3.048%입니다."
+    assert not evaluate.answer_correct(a, gold, q)  # 정답 결과만 보면 168·2040 이 근거 없음
+    assert evaluate.answer_correct(a, gold, q, own)  # 정답과 같은 SQL 이 고른 열의 사실이면 정답
+    assert not evaluate.answer_correct("휴일(170시간)은 5.377%", gold, q, own)  # 결과에 없는 숫자는 여전히 틀림
