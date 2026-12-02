@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_check_at": "2026-12-01T12:11:01.555864+00:00",
+  "last_check_at": "2026-12-02T11:17:23.818644+00:00",
   "targets": [
     {
       "slug": "air-quality",
@@ -12,8 +12,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-01T12:11:01.458585+00:00",
-        "duration_ms": 608.69
+        "checked_at": "2026-12-02T11:17:23.701957+00:00",
+        "duration_ms": 434.86
       }
     },
     {
@@ -26,8 +26,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-01T12:11:01.465500+00:00",
-        "duration_ms": 111.45
+        "checked_at": "2026-12-02T11:17:23.706263+00:00",
+        "duration_ms": 61.19
       }
     },
     {
@@ -40,8 +40,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-01T12:11:01.467758+00:00",
-        "duration_ms": 1063.28
+        "checked_at": "2026-12-02T11:17:23.710041+00:00",
+        "duration_ms": 1452.62
       }
     },
     {
@@ -54,8 +54,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-01T12:11:01.469909+00:00",
-        "duration_ms": 484.88
+        "checked_at": "2026-12-02T11:17:23.713667+00:00",
+        "duration_ms": 512.8
       }
     },
     {
@@ -68,8 +68,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-01T12:11:01.471782+00:00",
-        "duration_ms": 498.84
+        "checked_at": "2026-12-02T11:17:23.716414+00:00",
+        "duration_ms": 331.17
       }
     },
     {
@@ -82,8 +82,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-01T12:11:01.473872+00:00",
-        "duration_ms": 480.13
+        "checked_at": "2026-12-02T11:17:23.719893+00:00",
+        "duration_ms": 292.58
       }
     },
     {
@@ -96,8 +96,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-01T12:11:01.489863+00:00",
-        "duration_ms": 2296.59
+        "checked_at": "2026-12-02T11:17:23.722997+00:00",
+        "duration_ms": 1779.05
       }
     },
     {
@@ -110,8 +110,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-01T12:11:01.500219+00:00",
-        "duration_ms": 375.6
+        "checked_at": "2026-12-02T11:17:23.736449+00:00",
+        "duration_ms": 213.73
       }
     },
     {
@@ -124,8 +124,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-01T12:11:01.503060+00:00",
-        "duration_ms": 181.13
+        "checked_at": "2026-12-02T11:17:23.740403+00:00",
+        "duration_ms": 96.3
       }
     },
     {
@@ -138,8 +138,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-01T12:11:01.505962+00:00",
-        "duration_ms": 132.74
+        "checked_at": "2026-12-02T11:17:23.744163+00:00",
+        "duration_ms": 42.31
       }
     },
     {
@@ -152,8 +152,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-01T12:11:01.507897+00:00",
-        "duration_ms": 595.09
+        "checked_at": "2026-12-02T11:17:23.747142+00:00",
+        "duration_ms": 423.94
       }
     },
     {
@@ -166,8 +166,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-01T12:11:01.509720+00:00",
-        "duration_ms": 396.54
+        "checked_at": "2026-12-02T11:17:23.749776+00:00",
+        "duration_ms": 530.22
       }
     },
     {
@@ -180,8 +180,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-01T12:11:01.512359+00:00",
-        "duration_ms": 190.08
+        "checked_at": "2026-12-02T11:17:23.752639+00:00",
+        "duration_ms": 153.86
       }
     },
     {
@@ -194,8 +194,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-01T12:11:01.514034+00:00",
-        "duration_ms": 40.16
+        "checked_at": "2026-12-02T11:17:23.755265+00:00",
+        "duration_ms": 21.54
       }
     },
     {
@@ -208,8 +208,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-01T12:11:01.516397+00:00",
-        "duration_ms": 221.84
+        "checked_at": "2026-12-02T11:17:23.758853+00:00",
+        "duration_ms": 675.36
       }
     },
     {
@@ -222,8 +222,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-01T12:11:01.519053+00:00",
-        "duration_ms": 284.27
+        "checked_at": "2026-12-02T11:17:23.761629+00:00",
+        "duration_ms": 123.13
       }
     },
     {
@@ -236,8 +236,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-01T12:11:01.521378+00:00",
-        "duration_ms": 186.79
+        "checked_at": "2026-12-02T11:17:23.764630+00:00",
+        "duration_ms": 90.35
       }
     },
     {
@@ -250,8 +250,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-01T12:11:01.530724+00:00",
-        "duration_ms": 79.09
+        "checked_at": "2026-12-02T11:17:23.784249+00:00",
+        "duration_ms": 77.45
       }
     },
     {
@@ -264,8 +264,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-01T12:11:01.540274+00:00",
-        "duration_ms": 106.61
+        "checked_at": "2026-12-02T11:17:23.798673+00:00",
+        "duration_ms": 12.19
       }
     },
     {
@@ -278,8 +278,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-01T12:11:01.544681+00:00",
-        "duration_ms": 170.79
+        "checked_at": "2026-12-02T11:17:23.804683+00:00",
+        "duration_ms": 108.04
       }
     },
     {
@@ -292,8 +292,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-01T12:11:01.547600+00:00",
-        "duration_ms": 105.45
+        "checked_at": "2026-12-02T11:17:23.809081+00:00",
+        "duration_ms": 62.87
       }
     },
     {
@@ -305,84 +305,84 @@
         "docs": "https://open-meteo.com/en/docs"
       },
       "last_run": {
-        "status": "warning",
-        "checked_at": "2026-12-01T12:11:01.555864+00:00",
-        "duration_ms": 12100.02
+        "status": "healthy",
+        "checked_at": "2026-12-02T11:17:23.818644+00:00",
+        "duration_ms": 92.09
       }
     }
   ],
   "incidents": [
     {
       "id": 35,
-      "target": "weather",
-      "key": "availability",
-      "kind": "availability",
-      "severity": "warning",
-      "message": "URLError · 응답을 읽지 못했습니다.",
-      "opened_at": "2026-12-01T12:11:01.555864+00:00",
-      "last_seen_at": "2026-12-01T12:11:01.555864+00:00",
-      "resolved_at": null,
-      "occurrences": 1
-    },
-    {
-      "id": 34,
       "target": "rest-countries",
       "key": "json",
       "kind": "format",
       "severity": "error",
       "message": "기대 JSON array 형식과 다르거나 해석할 수 없습니다.",
       "opened_at": "2026-11-16T07:38:01.013721+00:00",
-      "last_seen_at": "2026-12-01T12:11:01.544681+00:00",
+      "last_seen_at": "2026-12-02T11:17:23.804683+00:00",
       "resolved_at": null,
-      "occurrences": 59
+      "occurrences": 60
     }
   ],
   "ai_latest": {
-    "date": "2026-12-01",
-    "item_id": "ollama/ollama:440983764",
-    "created_at": "2026-11-30T23:39:35.995785+00:00",
-    "kind": "release",
-    "label": "관심 저장소의 공식 릴리스",
-    "title": "Ollama · v0.40.17",
-    "technology": "Ollama",
-    "official_published_at": "2026-11-10T22:25:00Z",
-    "collected_at": "2026-11-30T23:39:35.995785+00:00",
-    "what": "로컬 환경에서 모델을 내려받고 실행하며 API로 호출할 수 있게 돕는 도구입니다.",
-    "why_for_you": "개인 RAG 기능에서 외부 모델 API와 로컬 모델의 품질·비용·실행 환경을 비교할 수 있습니다.",
+    "date": "2026-12-02",
+    "item_id": "model:mistralai/Mistral-Multimodal-Embed-1B",
+    "created_at": "2026-12-02T11:17:23.823370+00:00",
+    "kind": "model",
+    "label": "공개 모델 저장소 업데이트 · 최초 발표일과 구분",
+    "title": "mistralai/Mistral-Multimodal-Embed-1B",
+    "technology": "mistralai/Mistral-Multimodal-Embed-1B",
+    "official_published_at": null,
+    "collected_at": "2026-12-02T11:17:23.823370+00:00",
+    "what": "Hugging Face에 공개된 모델 저장소입니다. 메타데이터의 작업 유형은 feature-extraction이며, 실제 지원 입력·출력과 사용 조건은 모델 카드에서 확인해야 합니다.",
+    "why_for_you": "본인의 VQA·교정 모델·RAG 실험에서 같은 평가 입력과 기준선을 고정해 비교하는 후보로 검토할 수 있습니다. 최근 수정이나 다운로드 수만으로 더 우수하다고 판단하지 않습니다.",
     "flow": [
-      "모델 선택",
-      "로컬 실행",
-      "API 호출",
-      "RAG·서비스 연결"
+      "모델 카드·라이선스 확인",
+      "작업·입출력 확인",
+      "기준선과 평가 설계",
+      "자원·오류 유형 비교"
     ],
-    "release_excerpt": "## Inkling 2 Mini Inkling 2 Mini from Thinking Machines is a 26B parameter model with 5.4B active. Its looped layers give it more computation per token than its size suggests, and it still fits on a Mac at about 20GB. It handles text and images, tool calls, and thinking, and scores 79.2% on SWE-Bench Verified). Note: inkling-2-mini is supported on Apple silicon only in this release. PC support will follow in an upcoming release. ## What's Changed - `ollama launch claude` supports Claude Code's deferred tool loading",
+    "release_excerpt": "모델을 다운로드하거나 실행하지 않고 공개 메타데이터를 읽어 구성한 학습 노트입니다.",
     "facts": [
       {
-        "label": "공식 발표일",
-        "value": "2026-11-10T22:25:00Z"
+        "label": "모델 ID",
+        "value": "mistralai/Mistral-Multimodal-Embed-1B"
       },
       {
-        "label": "버전",
-        "value": "v0.40.17"
+        "label": "작업 유형",
+        "value": "feature-extraction"
       },
       {
-        "label": "저장소",
-        "value": "ollama/ollama"
+        "label": "저장소 최근 수정일",
+        "value": "2026-12-01T16:42:58.000Z"
+      },
+      {
+        "label": "라이브러리",
+        "value": "transformers"
+      },
+      {
+        "label": "라이선스",
+        "value": "모델 카드 원문 확인 필요"
+      },
+      {
+        "label": "접근 제한",
+        "value": "False"
       }
     ],
     "limits": [
-      "모델 파일 크기와 하드웨어 요구 사항을 먼저 확인해야 합니다.",
-      "로컬에서 실행된다는 사실이 모델 품질이나 데이터 보안을 자동 보장하지는 않습니다."
+      "저장소 수정일은 신규 모델의 최초 발표일과 다를 수 있습니다.",
+      "메타데이터만으로 성능·메모리·라이선스 적합성을 검증하지 않았습니다."
     ],
-    "question": "외부 API와 로컬 모델을 같은 질문 세트로 공정하게 비교하려면 무엇을 고정해야 할까요?",
+    "question": "이 모델을 내 프로젝트의 기준선과 비교할 때 데이터·프롬프트·평가 조건을 어떻게 고정할까요?",
     "sources": [
       {
-        "title": "공식 릴리스 또는 프로젝트 원문",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.17"
+        "title": "모델 카드",
+        "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
       },
       {
-        "title": "공식 저장소",
-        "url": "https://github.com/ollama/ollama"
+        "title": "모델 메타데이터 원문",
+        "url": "https://huggingface.co/api/models/mistralai/Mistral-Multimodal-Embed-1B"
       }
     ],
     "exercise": {
@@ -399,6 +399,79 @@
     "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
   },
   "ai_archive": [
+    {
+      "date": "2026-12-02",
+      "item_id": "model:mistralai/Mistral-Multimodal-Embed-1B",
+      "created_at": "2026-12-02T11:17:23.823370+00:00",
+      "kind": "model",
+      "label": "공개 모델 저장소 업데이트 · 최초 발표일과 구분",
+      "title": "mistralai/Mistral-Multimodal-Embed-1B",
+      "technology": "mistralai/Mistral-Multimodal-Embed-1B",
+      "official_published_at": null,
+      "collected_at": "2026-12-02T11:17:23.823370+00:00",
+      "what": "Hugging Face에 공개된 모델 저장소입니다. 메타데이터의 작업 유형은 feature-extraction이며, 실제 지원 입력·출력과 사용 조건은 모델 카드에서 확인해야 합니다.",
+      "why_for_you": "본인의 VQA·교정 모델·RAG 실험에서 같은 평가 입력과 기준선을 고정해 비교하는 후보로 검토할 수 있습니다. 최근 수정이나 다운로드 수만으로 더 우수하다고 판단하지 않습니다.",
+      "flow": [
+        "모델 카드·라이선스 확인",
+        "작업·입출력 확인",
+        "기준선과 평가 설계",
+        "자원·오류 유형 비교"
+      ],
+      "release_excerpt": "모델을 다운로드하거나 실행하지 않고 공개 메타데이터를 읽어 구성한 학습 노트입니다.",
+      "facts": [
+        {
+          "label": "모델 ID",
+          "value": "mistralai/Mistral-Multimodal-Embed-1B"
+        },
+        {
+          "label": "작업 유형",
+          "value": "feature-extraction"
+        },
+        {
+          "label": "저장소 최근 수정일",
+          "value": "2026-12-01T16:42:58.000Z"
+        },
+        {
+          "label": "라이브러리",
+          "value": "transformers"
+        },
+        {
+          "label": "라이선스",
+          "value": "모델 카드 원문 확인 필요"
+        },
+        {
+          "label": "접근 제한",
+          "value": "False"
+        }
+      ],
+      "limits": [
+        "저장소 수정일은 신규 모델의 최초 발표일과 다를 수 있습니다.",
+        "메타데이터만으로 성능·메모리·라이선스 적합성을 검증하지 않았습니다."
+      ],
+      "question": "이 모델을 내 프로젝트의 기준선과 비교할 때 데이터·프롬프트·평가 조건을 어떻게 고정할까요?",
+      "sources": [
+        {
+          "title": "모델 카드",
+          "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
+        },
+        {
+          "title": "모델 메타데이터 원문",
+          "url": "https://huggingface.co/api/models/mistralai/Mistral-Multimodal-Embed-1B"
+        }
+      ],
+      "exercise": {
+        "title": "오늘의 10분 실습 · 모델 다운로드 없이 시작",
+        "steps": [
+          "공식 원문에서 지원 환경·호환성 변경 한 가지를 찾습니다.",
+          "내 프로젝트에 적용할 가설과 비교 기준을 한 문장씩 적습니다.",
+          "변경 전후에 같은 입력을 넣는 평가 항목 3개를 작성합니다."
+        ],
+        "output": "확인한 사실 1개 · 아직 확인하지 못한 점 1개 · 다음 실험 1개"
+      },
+      "composition": "공식 메타데이터 + 사전 작성한 한국어 기술 설명으로 자동 구성합니다. LLM이 릴리스를 검증하거나 모델 성능을 평가한 결과가 아닙니다.",
+      "fetch_errors": [],
+      "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
+    },
     {
       "date": "2026-12-01",
       "item_id": "ollama/ollama:440983764",
@@ -1403,9 +1476,9 @@
   "portfolio": {
     "schema_version": 1,
     "source_repository": "0Ju12/0Ju12.github.io",
-    "source_sha": "eb27f93e61e06bb759a801b81589b80d1debf1d8",
-    "source_updated_at": "2026-12-01T06:13:42Z",
-    "synced_at": "2026-12-01T12:10:47.523949+00:00",
+    "source_sha": "62a808ccc47d24446b502e33803ef8f2663f3491",
+    "source_updated_at": "2026-12-02T00:31:01Z",
+    "synced_at": "2026-12-02T11:17:21.143820+00:00",
     "links": {
       "preparation": "https://0ju12.github.io/study/index.html",
       "study": "https://0ju12.github.io/study/index.html#/notes",
