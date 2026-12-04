@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_check_at": "2026-12-04T08:41:15.945703+00:00",
+  "last_check_at": "2026-12-04T17:25:04.170616+00:00",
   "targets": [
     {
       "slug": "air-quality",
@@ -12,8 +12,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-04T08:41:15.869397+00:00",
-        "duration_ms": 575.13
+        "checked_at": "2026-12-04T17:25:04.051803+00:00",
+        "duration_ms": 433.09
       }
     },
     {
@@ -26,8 +26,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-04T08:41:15.872695+00:00",
-        "duration_ms": 200.13
+        "checked_at": "2026-12-04T17:25:04.054734+00:00",
+        "duration_ms": 102.47
       }
     },
     {
@@ -40,8 +40,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-04T08:41:15.874925+00:00",
-        "duration_ms": 2547.02
+        "checked_at": "2026-12-04T17:25:04.057043+00:00",
+        "duration_ms": 984.76
       }
     },
     {
@@ -54,8 +54,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-04T08:41:15.877305+00:00",
-        "duration_ms": 542.88
+        "checked_at": "2026-12-04T17:25:04.059116+00:00",
+        "duration_ms": 311.54
       }
     },
     {
@@ -68,8 +68,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-04T08:41:15.879153+00:00",
-        "duration_ms": 428.44
+        "checked_at": "2026-12-04T17:25:04.060764+00:00",
+        "duration_ms": 306.62
       }
     },
     {
@@ -82,8 +82,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-04T08:41:15.881249+00:00",
-        "duration_ms": 414.87
+        "checked_at": "2026-12-04T17:25:04.062765+00:00",
+        "duration_ms": 358.56
       }
     },
     {
@@ -96,8 +96,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-04T08:41:15.883345+00:00",
-        "duration_ms": 1636.73
+        "checked_at": "2026-12-04T17:25:04.064744+00:00",
+        "duration_ms": 553.49
       }
     },
     {
@@ -110,8 +110,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-04T08:41:15.885549+00:00",
-        "duration_ms": 318.9
+        "checked_at": "2026-12-04T17:25:04.066639+00:00",
+        "duration_ms": 220.85
       }
     },
     {
@@ -124,8 +124,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-04T08:41:15.888121+00:00",
-        "duration_ms": 883.95
+        "checked_at": "2026-12-04T17:25:04.069145+00:00",
+        "duration_ms": 122.19
       }
     },
     {
@@ -138,8 +138,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-04T08:41:15.891422+00:00",
-        "duration_ms": 122.97
+        "checked_at": "2026-12-04T17:25:04.072230+00:00",
+        "duration_ms": 52.16
       }
     },
     {
@@ -152,8 +152,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-04T08:41:15.893543+00:00",
-        "duration_ms": 685.55
+        "checked_at": "2026-12-04T17:25:04.074072+00:00",
+        "duration_ms": 399.14
       }
     },
     {
@@ -166,8 +166,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-04T08:41:15.895454+00:00",
-        "duration_ms": 745.95
+        "checked_at": "2026-12-04T17:25:04.075905+00:00",
+        "duration_ms": 411.4
       }
     },
     {
@@ -180,8 +180,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-04T08:41:15.897557+00:00",
-        "duration_ms": 266.89
+        "checked_at": "2026-12-04T17:25:04.077755+00:00",
+        "duration_ms": 187.17
       }
     },
     {
@@ -194,8 +194,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-04T08:41:15.899465+00:00",
-        "duration_ms": 203.55
+        "checked_at": "2026-12-04T17:25:04.079508+00:00",
+        "duration_ms": 49.39
       }
     },
     {
@@ -207,9 +207,9 @@
         "docs": "https://openlibrary.org/dev/docs/api/search"
       },
       "last_run": {
-        "status": "healthy",
-        "checked_at": "2026-12-04T08:41:15.902028+00:00",
-        "duration_ms": 321.07
+        "status": "warning",
+        "checked_at": "2026-12-04T17:25:04.081815+00:00",
+        "duration_ms": 12265.37
       }
     },
     {
@@ -222,8 +222,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-04T08:41:15.903894+00:00",
-        "duration_ms": 359.86
+        "checked_at": "2026-12-04T17:25:04.084310+00:00",
+        "duration_ms": 145.28
       }
     },
     {
@@ -236,8 +236,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-04T08:41:15.905869+00:00",
-        "duration_ms": 150.06
+        "checked_at": "2026-12-04T17:25:04.085941+00:00",
+        "duration_ms": 145.47
       }
     },
     {
@@ -250,8 +250,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-04T08:41:15.916989+00:00",
-        "duration_ms": 160.08
+        "checked_at": "2026-12-04T17:25:04.104946+00:00",
+        "duration_ms": 124.51
       }
     },
     {
@@ -264,8 +264,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-04T08:41:15.931362+00:00",
-        "duration_ms": 117.8
+        "checked_at": "2026-12-04T17:25:04.114049+00:00",
+        "duration_ms": 91.92
       }
     },
     {
@@ -278,8 +278,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-04T08:41:15.936671+00:00",
-        "duration_ms": 439.06
+        "checked_at": "2026-12-04T17:25:04.159690+00:00",
+        "duration_ms": 260.48
       }
     },
     {
@@ -292,8 +292,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-04T08:41:15.939988+00:00",
-        "duration_ms": 159.14
+        "checked_at": "2026-12-04T17:25:04.165199+00:00",
+        "duration_ms": 180.6
       }
     },
     {
@@ -306,12 +306,24 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-04T08:41:15.945703+00:00",
-        "duration_ms": 298.15
+        "checked_at": "2026-12-04T17:25:04.170616+00:00",
+        "duration_ms": 117.32
       }
     }
   ],
   "incidents": [
+    {
+      "id": 37,
+      "target": "open-library",
+      "key": "availability",
+      "kind": "availability",
+      "severity": "warning",
+      "message": "URLError · 응답을 읽지 못했습니다.",
+      "opened_at": "2026-12-04T17:25:04.081815+00:00",
+      "last_seen_at": "2026-12-04T17:25:04.081815+00:00",
+      "resolved_at": null,
+      "occurrences": 1
+    },
     {
       "id": 36,
       "target": "rest-countries",
@@ -320,69 +332,57 @@
       "severity": "error",
       "message": "기대 JSON array 형식과 다르거나 해석할 수 없습니다.",
       "opened_at": "2026-11-16T07:38:01.013721+00:00",
-      "last_seen_at": "2026-12-04T08:41:15.936671+00:00",
+      "last_seen_at": "2026-12-04T17:25:04.159690+00:00",
       "resolved_at": null,
-      "occurrences": 62
+      "occurrences": 63
     }
   ],
   "ai_latest": {
-    "date": "2026-12-04",
-    "item_id": "model:Qwen/Qwen4-35B-A3B",
-    "created_at": "2026-12-04T08:41:15.948746+00:00",
-    "kind": "model",
-    "label": "공개 모델 저장소 업데이트 · 최초 발표일과 구분",
-    "title": "Qwen/Qwen4-35B-A3B",
-    "technology": "Qwen/Qwen4-35B-A3B",
-    "official_published_at": null,
-    "collected_at": "2026-12-04T08:41:15.948746+00:00",
-    "what": "Hugging Face에 공개된 모델 저장소입니다. 메타데이터의 작업 유형은 image-text-to-text이며, 실제 지원 입력·출력과 사용 조건은 모델 카드에서 확인해야 합니다.",
-    "why_for_you": "본인의 VQA·교정 모델·RAG 실험에서 같은 평가 입력과 기준선을 고정해 비교하는 후보로 검토할 수 있습니다. 최근 수정이나 다운로드 수만으로 더 우수하다고 판단하지 않습니다.",
+    "date": "2026-12-05",
+    "item_id": "ggml-org/llama.cpp:468867750",
+    "created_at": "2026-12-04T17:25:04.173680+00:00",
+    "kind": "release",
+    "label": "관심 저장소의 공식 릴리스",
+    "title": "llama.cpp · v1.1.1",
+    "technology": "llama.cpp",
+    "official_published_at": "2026-12-04T08:21:49Z",
+    "collected_at": "2026-12-04T17:25:04.173680+00:00",
+    "what": "여러 하드웨어 환경에서 언어 모델 추론을 실행하는 C/C++ 기반 프로젝트입니다.",
+    "why_for_you": "양자화·모델 크기·실행 환경이 지연과 품질에 미치는 영향을 직접 비교하는 학습에 적합합니다.",
     "flow": [
-      "모델 카드·라이선스 확인",
-      "작업·입출력 확인",
-      "기준선과 평가 설계",
-      "자원·오류 유형 비교"
+      "모델 형식 확인",
+      "양자화 조건 선택",
+      "추론 실행",
+      "품질·자원 비교"
     ],
-    "release_excerpt": "모델을 다운로드하거나 실행하지 않고 공개 메타데이터를 읽어 구성한 학습 노트입니다.",
+    "release_excerpt": "## Overview llama.cpp v1.1.1 adds Qwen4-35B-A3B, Amazon-FMR/Ergo (1.1T MoE), clef-omni, Apertus v1.5 text support and MiniCPM5 MoE, reworks the decision-model batch API into pool spans and attention scopes, and brings background tasks for the built-in shell tool in `llama-server` together with the matching task list in Llama Chat. It also fixes a long list of core and server issues (shared SWA cell reuse, the KV cache rotation node budget, checkpoint replay at temp 0, CORS with multiple origins), extends chat/Jinja",
     "facts": [
       {
-        "label": "모델 ID",
-        "value": "Qwen/Qwen4-35B-A3B"
+        "label": "공식 발표일",
+        "value": "2026-12-04T08:21:49Z"
       },
       {
-        "label": "작업 유형",
-        "value": "image-text-to-text"
+        "label": "버전",
+        "value": "v1.1.1"
       },
       {
-        "label": "저장소 최근 수정일",
-        "value": "2026-12-04T04:11:15.000Z"
-      },
-      {
-        "label": "라이브러리",
-        "value": "transformers"
-      },
-      {
-        "label": "라이선스",
-        "value": "모델 카드 원문 확인 필요"
-      },
-      {
-        "label": "접근 제한",
-        "value": "False"
+        "label": "저장소",
+        "value": "ggml-org/llama.cpp"
       }
     ],
     "limits": [
-      "저장소 수정일은 신규 모델의 최초 발표일과 다를 수 있습니다.",
-      "메타데이터만으로 성능·메모리·라이선스 적합성을 검증하지 않았습니다."
+      "양자화 비트 수만으로 품질이나 속도를 예측할 수 없습니다.",
+      "지원 하드웨어와 모델 형식은 릴리스 원문에서 확인해야 합니다."
     ],
-    "question": "이 모델을 내 프로젝트의 기준선과 비교할 때 데이터·프롬프트·평가 조건을 어떻게 고정할까요?",
+    "question": "메모리 사용량을 줄였을 때 어떤 질문 유형에서 품질 회귀가 생겼는지 어떻게 찾을까요?",
     "sources": [
       {
-        "title": "모델 카드",
-        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+        "title": "공식 릴리스 또는 프로젝트 원문",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1"
       },
       {
-        "title": "모델 메타데이터 원문",
-        "url": "https://huggingface.co/api/models/Qwen/Qwen4-35B-A3B"
+        "title": "공식 저장소",
+        "url": "https://github.com/ggml-org/llama.cpp"
       }
     ],
     "exercise": {
@@ -399,6 +399,67 @@
     "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
   },
   "ai_archive": [
+    {
+      "date": "2026-12-05",
+      "item_id": "ggml-org/llama.cpp:468867750",
+      "created_at": "2026-12-04T17:25:04.173680+00:00",
+      "kind": "release",
+      "label": "관심 저장소의 공식 릴리스",
+      "title": "llama.cpp · v1.1.1",
+      "technology": "llama.cpp",
+      "official_published_at": "2026-12-04T08:21:49Z",
+      "collected_at": "2026-12-04T17:25:04.173680+00:00",
+      "what": "여러 하드웨어 환경에서 언어 모델 추론을 실행하는 C/C++ 기반 프로젝트입니다.",
+      "why_for_you": "양자화·모델 크기·실행 환경이 지연과 품질에 미치는 영향을 직접 비교하는 학습에 적합합니다.",
+      "flow": [
+        "모델 형식 확인",
+        "양자화 조건 선택",
+        "추론 실행",
+        "품질·자원 비교"
+      ],
+      "release_excerpt": "## Overview llama.cpp v1.1.1 adds Qwen4-35B-A3B, Amazon-FMR/Ergo (1.1T MoE), clef-omni, Apertus v1.5 text support and MiniCPM5 MoE, reworks the decision-model batch API into pool spans and attention scopes, and brings background tasks for the built-in shell tool in `llama-server` together with the matching task list in Llama Chat. It also fixes a long list of core and server issues (shared SWA cell reuse, the KV cache rotation node budget, checkpoint replay at temp 0, CORS with multiple origins), extends chat/Jinja",
+      "facts": [
+        {
+          "label": "공식 발표일",
+          "value": "2026-12-04T08:21:49Z"
+        },
+        {
+          "label": "버전",
+          "value": "v1.1.1"
+        },
+        {
+          "label": "저장소",
+          "value": "ggml-org/llama.cpp"
+        }
+      ],
+      "limits": [
+        "양자화 비트 수만으로 품질이나 속도를 예측할 수 없습니다.",
+        "지원 하드웨어와 모델 형식은 릴리스 원문에서 확인해야 합니다."
+      ],
+      "question": "메모리 사용량을 줄였을 때 어떤 질문 유형에서 품질 회귀가 생겼는지 어떻게 찾을까요?",
+      "sources": [
+        {
+          "title": "공식 릴리스 또는 프로젝트 원문",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1"
+        },
+        {
+          "title": "공식 저장소",
+          "url": "https://github.com/ggml-org/llama.cpp"
+        }
+      ],
+      "exercise": {
+        "title": "오늘의 10분 실습 · 모델 다운로드 없이 시작",
+        "steps": [
+          "공식 원문에서 지원 환경·호환성 변경 한 가지를 찾습니다.",
+          "내 프로젝트에 적용할 가설과 비교 기준을 한 문장씩 적습니다.",
+          "변경 전후에 같은 입력을 넣는 평가 항목 3개를 작성합니다."
+        ],
+        "output": "확인한 사실 1개 · 아직 확인하지 못한 점 1개 · 다음 실험 1개"
+      },
+      "composition": "공식 메타데이터 + 사전 작성한 한국어 기술 설명으로 자동 구성합니다. LLM이 릴리스를 검증하거나 모델 성능을 평가한 결과가 아닙니다.",
+      "fetch_errors": [],
+      "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
+    },
     {
       "date": "2026-12-04",
       "item_id": "model:Qwen/Qwen4-35B-A3B",
