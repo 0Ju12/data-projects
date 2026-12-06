@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_check_at": "2026-12-06T13:54:28.497999+00:00",
+  "last_check_at": "2026-12-06T22:03:11.714817+00:00",
   "targets": [
     {
       "slug": "air-quality",
@@ -12,8 +12,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-06T13:54:28.440604+00:00",
-        "duration_ms": 588.31
+        "checked_at": "2026-12-06T22:03:11.615764+00:00",
+        "duration_ms": 424.08
       }
     },
     {
@@ -26,8 +26,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-06T13:54:28.443681+00:00",
-        "duration_ms": 115.85
+        "checked_at": "2026-12-06T22:03:11.620346+00:00",
+        "duration_ms": 98.27
       }
     },
     {
@@ -40,8 +40,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-06T13:54:28.445599+00:00",
-        "duration_ms": 928.85
+        "checked_at": "2026-12-06T22:03:11.623051+00:00",
+        "duration_ms": 290.41
       }
     },
     {
@@ -54,8 +54,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-06T13:54:28.447467+00:00",
-        "duration_ms": 505.89
+        "checked_at": "2026-12-06T22:03:11.625764+00:00",
+        "duration_ms": 255.63
       }
     },
     {
@@ -68,8 +68,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-06T13:54:28.449010+00:00",
-        "duration_ms": 433.5
+        "checked_at": "2026-12-06T22:03:11.628272+00:00",
+        "duration_ms": 321.37
       }
     },
     {
@@ -82,8 +82,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-06T13:54:28.450860+00:00",
-        "duration_ms": 443.22
+        "checked_at": "2026-12-06T22:03:11.630813+00:00",
+        "duration_ms": 313.75
       }
     },
     {
@@ -96,8 +96,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-06T13:54:28.452650+00:00",
-        "duration_ms": 1924.44
+        "checked_at": "2026-12-06T22:03:11.633175+00:00",
+        "duration_ms": 1814.13
       }
     },
     {
@@ -110,8 +110,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-06T13:54:28.454262+00:00",
-        "duration_ms": 255.87
+        "checked_at": "2026-12-06T22:03:11.635444+00:00",
+        "duration_ms": 160.93
       }
     },
     {
@@ -124,8 +124,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-06T13:54:28.456211+00:00",
-        "duration_ms": 173.58
+        "checked_at": "2026-12-06T22:03:11.638402+00:00",
+        "duration_ms": 102.98
       }
     },
     {
@@ -138,8 +138,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-06T13:54:28.458495+00:00",
-        "duration_ms": 89.86
+        "checked_at": "2026-12-06T22:03:11.642008+00:00",
+        "duration_ms": 67.54
       }
     },
     {
@@ -152,8 +152,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-06T13:54:28.460250+00:00",
-        "duration_ms": 535.62
+        "checked_at": "2026-12-06T22:03:11.644366+00:00",
+        "duration_ms": 382.75
       }
     },
     {
@@ -166,8 +166,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-06T13:54:28.461817+00:00",
-        "duration_ms": 294.48
+        "checked_at": "2026-12-06T22:03:11.646599+00:00",
+        "duration_ms": 534.45
       }
     },
     {
@@ -180,8 +180,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-06T13:54:28.463672+00:00",
-        "duration_ms": 218.24
+        "checked_at": "2026-12-06T22:03:11.648889+00:00",
+        "duration_ms": 819.83
       }
     },
     {
@@ -194,8 +194,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-06T13:54:28.465187+00:00",
-        "duration_ms": 74.62
+        "checked_at": "2026-12-06T22:03:11.651282+00:00",
+        "duration_ms": 39.65
       }
     },
     {
@@ -207,9 +207,9 @@
         "docs": "https://openlibrary.org/dev/docs/api/search"
       },
       "last_run": {
-        "status": "critical",
-        "checked_at": "2026-12-06T13:54:28.467212+00:00",
-        "duration_ms": 168.14
+        "status": "healthy",
+        "checked_at": "2026-12-06T22:03:11.654491+00:00",
+        "duration_ms": 630.21
       }
     },
     {
@@ -222,8 +222,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-06T13:54:28.469475+00:00",
-        "duration_ms": 275.96
+        "checked_at": "2026-12-06T22:03:11.656775+00:00",
+        "duration_ms": 88.01
       }
     },
     {
@@ -236,8 +236,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-06T13:54:28.470914+00:00",
-        "duration_ms": 154.54
+        "checked_at": "2026-12-06T22:03:11.659044+00:00",
+        "duration_ms": 109.44
       }
     },
     {
@@ -250,8 +250,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-06T13:54:28.478551+00:00",
-        "duration_ms": 115.17
+        "checked_at": "2026-12-06T22:03:11.681881+00:00",
+        "duration_ms": 64.01
       }
     },
     {
@@ -264,8 +264,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-06T13:54:28.488410+00:00",
-        "duration_ms": 84.64
+        "checked_at": "2026-12-06T22:03:11.697690+00:00",
+        "duration_ms": 445.17
       }
     },
     {
@@ -278,8 +278,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-06T13:54:28.491897+00:00",
-        "duration_ms": 219.06
+        "checked_at": "2026-12-06T22:03:11.703524+00:00",
+        "duration_ms": 141.02
       }
     },
     {
@@ -292,8 +292,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-06T13:54:28.494402+00:00",
-        "duration_ms": 166.21
+        "checked_at": "2026-12-06T22:03:11.707573+00:00",
+        "duration_ms": 225.47
       }
     },
     {
@@ -306,24 +306,12 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-06T13:54:28.497999+00:00",
-        "duration_ms": 203.73
+        "checked_at": "2026-12-06T22:03:11.714817+00:00",
+        "duration_ms": 89.75
       }
     }
   ],
   "incidents": [
-    {
-      "id": 1,
-      "target": "open-library",
-      "key": "availability",
-      "kind": "availability",
-      "severity": "error",
-      "message": "URLError · 응답을 읽지 못했습니다.",
-      "opened_at": "2026-12-06T04:16:26.424584+00:00",
-      "last_seen_at": "2026-12-06T13:54:28.467212+00:00",
-      "resolved_at": null,
-      "occurrences": 2
-    },
     {
       "id": 38,
       "target": "rest-countries",
@@ -332,69 +320,57 @@
       "severity": "error",
       "message": "기대 JSON array 형식과 다르거나 해석할 수 없습니다.",
       "opened_at": "2026-11-16T07:38:01.013721+00:00",
-      "last_seen_at": "2026-12-06T13:54:28.491897+00:00",
+      "last_seen_at": "2026-12-06T22:03:11.703524+00:00",
       "resolved_at": null,
-      "occurrences": 69
+      "occurrences": 70
     }
   ],
   "ai_latest": {
-    "date": "2026-12-06",
-    "item_id": "model:google/cellgemma-e4b",
-    "created_at": "2026-12-05T17:28:36.767968+00:00",
-    "kind": "model",
-    "label": "공개 모델 저장소 업데이트 · 최초 발표일과 구분",
-    "title": "google/cellgemma-e4b",
-    "technology": "google/cellgemma-e4b",
-    "official_published_at": null,
-    "collected_at": "2026-12-05T17:28:36.767968+00:00",
-    "what": "Hugging Face에 공개된 모델 저장소입니다. 메타데이터의 작업 유형은 text-generation이며, 실제 지원 입력·출력과 사용 조건은 모델 카드에서 확인해야 합니다.",
-    "why_for_you": "본인의 VQA·교정 모델·RAG 실험에서 같은 평가 입력과 기준선을 고정해 비교하는 후보로 검토할 수 있습니다. 최근 수정이나 다운로드 수만으로 더 우수하다고 판단하지 않습니다.",
+    "date": "2026-12-07",
+    "item_id": "ollama/ollama:468643389",
+    "created_at": "2026-12-06T22:03:11.718713+00:00",
+    "kind": "release",
+    "label": "관심 저장소의 공식 릴리스",
+    "title": "Ollama · v0.40.21",
+    "technology": "Ollama",
+    "official_published_at": "2026-12-04T03:20:31Z",
+    "collected_at": "2026-12-06T22:03:11.718713+00:00",
+    "what": "로컬 환경에서 모델을 내려받고 실행하며 API로 호출할 수 있게 돕는 도구입니다.",
+    "why_for_you": "개인 RAG 기능에서 외부 모델 API와 로컬 모델의 품질·비용·실행 환경을 비교할 수 있습니다.",
     "flow": [
-      "모델 카드·라이선스 확인",
-      "작업·입출력 확인",
-      "기준선과 평가 설계",
-      "자원·오류 유형 비교"
+      "모델 선택",
+      "로컬 실행",
+      "API 호출",
+      "RAG·서비스 연결"
     ],
-    "release_excerpt": "모델을 다운로드하거나 실행하지 않고 공개 메타데이터를 읽어 구성한 학습 노트입니다.",
+    "release_excerpt": "## Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available. ## What's Changed * build: add sm120 to cuda woa preset by @sarahwu185 in https://github.com/ollama/ollama/pull/20138 * llama.cpp: version bump b12973 by @dhiltgen in https://github.com/ollama/ollama/pull/20145 * docs: document licenses field in show api by @mintlify[bot] in https://github.com/ollama/ollama/pull/20125 ## New Contributors * @mintlify[bot] made their first contribution in https://github.com/ollama/ollama/pull/20125 * @sarahwu185 made thei",
     "facts": [
       {
-        "label": "모델 ID",
-        "value": "google/cellgemma-e4b"
+        "label": "공식 발표일",
+        "value": "2026-12-04T03:20:31Z"
       },
       {
-        "label": "작업 유형",
-        "value": "text-generation"
+        "label": "버전",
+        "value": "v0.40.21"
       },
       {
-        "label": "저장소 최근 수정일",
-        "value": "2026-12-01T13:21:17.000Z"
-      },
-      {
-        "label": "라이브러리",
-        "value": "transformers"
-      },
-      {
-        "label": "라이선스",
-        "value": "모델 카드 원문 확인 필요"
-      },
-      {
-        "label": "접근 제한",
-        "value": "False"
+        "label": "저장소",
+        "value": "ollama/ollama"
       }
     ],
     "limits": [
-      "저장소 수정일은 신규 모델의 최초 발표일과 다를 수 있습니다.",
-      "메타데이터만으로 성능·메모리·라이선스 적합성을 검증하지 않았습니다."
+      "모델 파일 크기와 하드웨어 요구 사항을 먼저 확인해야 합니다.",
+      "로컬에서 실행된다는 사실이 모델 품질이나 데이터 보안을 자동 보장하지는 않습니다."
     ],
-    "question": "이 모델을 내 프로젝트의 기준선과 비교할 때 데이터·프롬프트·평가 조건을 어떻게 고정할까요?",
+    "question": "외부 API와 로컬 모델을 같은 질문 세트로 공정하게 비교하려면 무엇을 고정해야 할까요?",
     "sources": [
       {
-        "title": "모델 카드",
-        "url": "https://huggingface.co/google/cellgemma-e4b"
+        "title": "공식 릴리스 또는 프로젝트 원문",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21"
       },
       {
-        "title": "모델 메타데이터 원문",
-        "url": "https://huggingface.co/api/models/google/cellgemma-e4b"
+        "title": "공식 저장소",
+        "url": "https://github.com/ollama/ollama"
       }
     ],
     "exercise": {
@@ -411,6 +387,67 @@
     "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
   },
   "ai_archive": [
+    {
+      "date": "2026-12-07",
+      "item_id": "ollama/ollama:468643389",
+      "created_at": "2026-12-06T22:03:11.718713+00:00",
+      "kind": "release",
+      "label": "관심 저장소의 공식 릴리스",
+      "title": "Ollama · v0.40.21",
+      "technology": "Ollama",
+      "official_published_at": "2026-12-04T03:20:31Z",
+      "collected_at": "2026-12-06T22:03:11.718713+00:00",
+      "what": "로컬 환경에서 모델을 내려받고 실행하며 API로 호출할 수 있게 돕는 도구입니다.",
+      "why_for_you": "개인 RAG 기능에서 외부 모델 API와 로컬 모델의 품질·비용·실행 환경을 비교할 수 있습니다.",
+      "flow": [
+        "모델 선택",
+        "로컬 실행",
+        "API 호출",
+        "RAG·서비스 연결"
+      ],
+      "release_excerpt": "## Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available. ## What's Changed * build: add sm120 to cuda woa preset by @sarahwu185 in https://github.com/ollama/ollama/pull/20138 * llama.cpp: version bump b12973 by @dhiltgen in https://github.com/ollama/ollama/pull/20145 * docs: document licenses field in show api by @mintlify[bot] in https://github.com/ollama/ollama/pull/20125 ## New Contributors * @mintlify[bot] made their first contribution in https://github.com/ollama/ollama/pull/20125 * @sarahwu185 made thei",
+      "facts": [
+        {
+          "label": "공식 발표일",
+          "value": "2026-12-04T03:20:31Z"
+        },
+        {
+          "label": "버전",
+          "value": "v0.40.21"
+        },
+        {
+          "label": "저장소",
+          "value": "ollama/ollama"
+        }
+      ],
+      "limits": [
+        "모델 파일 크기와 하드웨어 요구 사항을 먼저 확인해야 합니다.",
+        "로컬에서 실행된다는 사실이 모델 품질이나 데이터 보안을 자동 보장하지는 않습니다."
+      ],
+      "question": "외부 API와 로컬 모델을 같은 질문 세트로 공정하게 비교하려면 무엇을 고정해야 할까요?",
+      "sources": [
+        {
+          "title": "공식 릴리스 또는 프로젝트 원문",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21"
+        },
+        {
+          "title": "공식 저장소",
+          "url": "https://github.com/ollama/ollama"
+        }
+      ],
+      "exercise": {
+        "title": "오늘의 10분 실습 · 모델 다운로드 없이 시작",
+        "steps": [
+          "공식 원문에서 지원 환경·호환성 변경 한 가지를 찾습니다.",
+          "내 프로젝트에 적용할 가설과 비교 기준을 한 문장씩 적습니다.",
+          "변경 전후에 같은 입력을 넣는 평가 항목 3개를 작성합니다."
+        ],
+        "output": "확인한 사실 1개 · 아직 확인하지 못한 점 1개 · 다음 실험 1개"
+      },
+      "composition": "공식 메타데이터 + 사전 작성한 한국어 기술 설명으로 자동 구성합니다. LLM이 릴리스를 검증하거나 모델 성능을 평가한 결과가 아닙니다.",
+      "fetch_errors": [],
+      "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
+    },
     {
       "date": "2026-12-06",
       "item_id": "model:google/cellgemma-e4b",
