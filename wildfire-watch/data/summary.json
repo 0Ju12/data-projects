@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-05",
- "detections": 1525,
- "static_detections": 1419,
- "fire_detections": 106,
- "fire_detections_on_land": 37,
+ "updated": "2026-12-06",
+ "detections": 1557,
+ "static_detections": 1450,
+ "fire_detections": 107,
+ "fire_detections_on_land": 38,
  "static_sources": 61,
  "detection_days": [
   "2026-11-03",
-  "2026-12-05"
+  "2026-12-06"
  ],
  "evaluation": {
   "first": "2026-11-04",
-  "last": "2026-12-04",
-  "days": 31,
-  "cell_days": 4743,
+  "last": "2026-12-05",
+  "days": 32,
+  "cell_days": 4896,
   "positive_cell_days": 28,
-  "auc": 0.537,
+  "auc": 0.539,
   "auc_ci95": [
    0.457,
-   0.626
+   0.62
   ],
   "top20_hit": 0.214,
   "top20_counts": [
@@ -29,10 +29,10 @@
   "mean_ffwi_neg": 15.0
  },
  "fetch": {
-  "N20": 256,
-  "N21": 238,
+  "N20": 253,
+  "N21": 223,
   "SNPP": 0,
-  "new": 3,
+  "new": 32,
   "weather": "ok"
  }
 }
