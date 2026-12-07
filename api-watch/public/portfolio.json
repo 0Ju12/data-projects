@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "source_repository": "0Ju12/0Ju12.github.io",
-  "source_sha": "4abe688b52123e13242e0bc4cbd7b44a69a7c5e1",
-  "source_updated_at": "2026-12-06T22:49:35Z",
-  "synced_at": "2026-12-07T03:47:01.612279+00:00",
+  "source_sha": "2c690af100edda2f4bc39bd00a5ad9a8e2517801",
+  "source_updated_at": "2026-12-07T05:06:45Z",
+  "synced_at": "2026-12-07T16:10:56.883395+00:00",
   "links": {
     "preparation": "https://0ju12.github.io/study/index.html",
     "study": "https://0ju12.github.io/study/index.html#/notes",
@@ -199,6 +199,15 @@
     }
   ],
   "learning_notes": [
+    {
+      "id": "2026-12-ai-trend-31-aurora-s3-tables",
+      "title": "12/2 Aurora PostgreSQL → S3 Tables 연동(프리뷰) — 운영 DB 변경을 몇 분 안에 Iceberg 표로, 복제 파이프라인을 DB가 맡을 때 데이터 팀이 볼 것",
+      "summary": "AWS가 Aurora PostgreSQL의 변경 내용을 몇 분 안에 S3 Tables의 Apache Iceberg 표로 복제하는 관리형 연동을 프리뷰로 내놓았습니다. 직접 만들던 CDC 파이프라인을 DB가 맡게 될 때 데이터 팀이 확인해야 할 일관성·스키마 변경·민감 정보·관제 항목을 공식 문서 기준으로 정리했습니다.",
+      "date": "2026-12-07",
+      "episode": 31,
+      "url": "https://0ju12.github.io/posts/2026-12-ai-trend-31-aurora-s3-tables.html",
+      "label": "내 포트폴리오의 AI 기술 정리 · 공식 신규 발표와 구분"
+    },
     {
       "id": "2026-12-ai-trend-30-national-research-data-policy",
       "title": "11/25~27 국가연구데이터 정책 기본방향 — 국가 R&D 데이터 등록 의무화와 공개 원칙, 연구 현장의 데이터 일이 어떻게 바뀌나",
