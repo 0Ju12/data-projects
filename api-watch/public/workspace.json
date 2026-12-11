@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_check_at": "2026-12-11T00:37:06.613145+00:00",
+  "last_check_at": "2026-12-11T15:43:39.666259+00:00",
   "targets": [
     {
       "slug": "air-quality",
@@ -12,8 +12,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-11T00:37:06.546755+00:00",
-        "duration_ms": 547.76
+        "checked_at": "2026-12-11T15:43:39.593269+00:00",
+        "duration_ms": 476.15
       }
     },
     {
@@ -26,8 +26,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-11T00:37:06.550046+00:00",
-        "duration_ms": 161.0
+        "checked_at": "2026-12-11T15:43:39.597711+00:00",
+        "duration_ms": 86.51
       }
     },
     {
@@ -39,9 +39,9 @@
         "docs": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/"
       },
       "last_run": {
-        "status": "warning",
-        "checked_at": "2026-12-11T00:37:06.552295+00:00",
-        "duration_ms": 4758.87
+        "status": "healthy",
+        "checked_at": "2026-12-11T15:43:39.602747+00:00",
+        "duration_ms": 337.69
       }
     },
     {
@@ -54,8 +54,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-11T00:37:06.555310+00:00",
-        "duration_ms": 388.88
+        "checked_at": "2026-12-11T15:43:39.605246+00:00",
+        "duration_ms": 511.42
       }
     },
     {
@@ -68,8 +68,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-11T00:37:06.557012+00:00",
-        "duration_ms": 397.87
+        "checked_at": "2026-12-11T15:43:39.607350+00:00",
+        "duration_ms": 454.15
       }
     },
     {
@@ -82,8 +82,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-11T00:37:06.558894+00:00",
-        "duration_ms": 430.59
+        "checked_at": "2026-12-11T15:43:39.609410+00:00",
+        "duration_ms": 382.35
       }
     },
     {
@@ -96,8 +96,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-11T00:37:06.560892+00:00",
-        "duration_ms": 2684.2
+        "checked_at": "2026-12-11T15:43:39.611447+00:00",
+        "duration_ms": 683.28
       }
     },
     {
@@ -110,8 +110,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-11T00:37:06.562685+00:00",
-        "duration_ms": 246.71
+        "checked_at": "2026-12-11T15:43:39.613458+00:00",
+        "duration_ms": 242.32
       }
     },
     {
@@ -124,8 +124,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-11T00:37:06.564901+00:00",
-        "duration_ms": 189.54
+        "checked_at": "2026-12-11T15:43:39.615874+00:00",
+        "duration_ms": 127.67
       }
     },
     {
@@ -138,8 +138,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-11T00:37:06.567700+00:00",
-        "duration_ms": 83.86
+        "checked_at": "2026-12-11T15:43:39.619086+00:00",
+        "duration_ms": 86.96
       }
     },
     {
@@ -152,8 +152,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-11T00:37:06.569725+00:00",
-        "duration_ms": 526.8
+        "checked_at": "2026-12-11T15:43:39.621142+00:00",
+        "duration_ms": 456.31
       }
     },
     {
@@ -166,8 +166,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-11T00:37:06.571398+00:00",
-        "duration_ms": 334.41
+        "checked_at": "2026-12-11T15:43:39.623009+00:00",
+        "duration_ms": 695.53
       }
     },
     {
@@ -180,8 +180,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-11T00:37:06.573248+00:00",
-        "duration_ms": 198.72
+        "checked_at": "2026-12-11T15:43:39.624904+00:00",
+        "duration_ms": 280.92
       }
     },
     {
@@ -194,8 +194,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-11T00:37:06.574896+00:00",
-        "duration_ms": 47.77
+        "checked_at": "2026-12-11T15:43:39.626590+00:00",
+        "duration_ms": 52.68
       }
     },
     {
@@ -208,8 +208,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-11T00:37:06.577174+00:00",
-        "duration_ms": 366.67
+        "checked_at": "2026-12-11T15:43:39.628994+00:00",
+        "duration_ms": 506.22
       }
     },
     {
@@ -222,8 +222,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-11T00:37:06.578948+00:00",
-        "duration_ms": 232.84
+        "checked_at": "2026-12-11T15:43:39.630704+00:00",
+        "duration_ms": 214.11
       }
     },
     {
@@ -236,8 +236,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-11T00:37:06.580826+00:00",
-        "duration_ms": 200.1
+        "checked_at": "2026-12-11T15:43:39.632564+00:00",
+        "duration_ms": 169.23
       }
     },
     {
@@ -250,8 +250,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-11T00:37:06.589972+00:00",
-        "duration_ms": 126.74
+        "checked_at": "2026-12-11T15:43:39.641878+00:00",
+        "duration_ms": 310.73
       }
     },
     {
@@ -264,8 +264,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-11T00:37:06.601824+00:00",
-        "duration_ms": 87.82
+        "checked_at": "2026-12-11T15:43:39.653880+00:00",
+        "duration_ms": 103.95
       }
     },
     {
@@ -278,8 +278,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-11T00:37:06.606177+00:00",
-        "duration_ms": 199.6
+        "checked_at": "2026-12-11T15:43:39.658420+00:00",
+        "duration_ms": 257.37
       }
     },
     {
@@ -292,8 +292,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-11T00:37:06.608809+00:00",
-        "duration_ms": 154.98
+        "checked_at": "2026-12-11T15:43:39.661427+00:00",
+        "duration_ms": 140.62
       }
     },
     {
@@ -306,83 +306,71 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-11T00:37:06.613145+00:00",
-        "duration_ms": 219.88
+        "checked_at": "2026-12-11T15:43:39.666259+00:00",
+        "duration_ms": 122.28
       }
     }
   ],
   "incidents": [
     {
       "id": 40,
-      "target": "crossref",
-      "key": "latency",
-      "kind": "latency",
-      "severity": "warning",
-      "message": "4759 ms · 기준 3000 ms",
-      "opened_at": "2026-12-11T00:37:06.552295+00:00",
-      "last_seen_at": "2026-12-11T00:37:06.552295+00:00",
-      "resolved_at": null,
-      "occurrences": 1
-    },
-    {
-      "id": 39,
       "target": "rest-countries",
       "key": "json",
       "kind": "format",
       "severity": "error",
       "message": "기대 JSON array 형식과 다르거나 해석할 수 없습니다.",
       "opened_at": "2026-11-16T07:38:01.013721+00:00",
-      "last_seen_at": "2026-12-11T00:37:06.606177+00:00",
+      "last_seen_at": "2026-12-11T15:43:39.658420+00:00",
       "resolved_at": null,
-      "occurrences": 78
+      "occurrences": 79
     }
   ],
   "ai_latest": {
-    "date": "2026-12-11",
-    "item_id": "langchain-ai/langgraph:477502501",
-    "created_at": "2026-12-11T00:37:06.615991+00:00",
+    "date": "2026-12-12",
+    "item_id": "huggingface/transformers:478423417",
+    "created_at": "2026-12-11T15:43:39.669713+00:00",
     "kind": "release",
     "label": "관심 저장소의 공식 릴리스",
-    "title": "LangGraph · langgraph-cli==0.5.1",
-    "technology": "LangGraph",
-    "official_published_at": "2026-12-11T00:26:40Z",
-    "collected_at": "2026-12-11T00:37:06.615991+00:00",
-    "what": "상태와 분기를 가진 LLM 작업 흐름을 그래프로 구성하는 도구입니다.",
-    "why_for_you": "국보 RAG에서 검색·생성·인용 확인·실패 대응을 분리한 경험과 연결해 이해할 수 있습니다.",
+    "title": "Transformers · Patch release v5.27.1",
+    "technology": "Transformers",
+    "official_published_at": "2026-12-11T15:38:15Z",
+    "collected_at": "2026-12-11T15:43:39.669713+00:00",
+    "what": "여러 모델의 토크나이저·모델 로딩·추론 인터페이스를 제공하는 라이브러리입니다.",
+    "why_for_you": "POSPEAK의 모델 실험과 VQA 작업에서 모델·토크나이저·버전 호환성을 확인하는 데 연결할 수 있습니다.",
     "flow": [
-      "상태 입력",
-      "검색·도구 노드",
-      "검증·분기",
-      "최종 응답"
+      "모델·토크나이저 선택",
+      "입력 전처리",
+      "모델 추론",
+      "출력·평가"
     ],
-    "release_excerpt": "Changes since cli==0.5.0 * release(cli): 0.5.1 (#10114) * fix(cli): require langgraph-api 0.20.1 or newer in the inmem extra (#10113) * fix(cli): honor --agent-server-type for --image-uri and --push-to on data planes (#9944) * chore(deps): bump the minor-and-patch group in /libs/cli/js-monorepo-example with 3 updates (#10055) * chore(deps): bump the minor-and-patch group in /libs/cli/js-examples with 3 updates (#10059) * chore(deps): bump langgraph-api from 0.19.1 to 0.19.3 in /libs/cli in the minor-and-patch group",
+    "release_excerpt": "# Patch release v5.27.1 This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below: - Keep the Inkling 2 Loop message gates' down_proj out of quantization (#51740) by @qgallouedec - Move Inkling 2's relative bias and dynamic conv into named functions (#51374) by @kashif - Pass position_ids to the attention masks of gpt-oss, AFMoE, GraniteMoeHybrid, OPT, XGLM and BioGPT (#51756) by @qgallouedec - Fix Trainer leaking gradients across epochs with IterableDataset and gradient accumula",
     "facts": [
       {
         "label": "공식 발표일",
-        "value": "2026-12-11T00:26:40Z"
+        "value": "2026-12-11T15:38:15Z"
       },
       {
         "label": "버전",
-        "value": "cli==0.5.1"
+        "value": "v5.27.1"
       },
       {
         "label": "저장소",
-        "value": "langchain-ai/langgraph"
+        "value": "huggingface/transformers"
       }
     ],
     "limits": [
-      "그래프를 썼다는 이유만으로 에이전트의 정확성이 높아지는 것은 아닙니다.",
-      "반복 횟수·실패 경로·비용·권한을 별도로 평가해야 합니다."
+      "라이브러리 업데이트와 새 모델의 성능 개선은 같은 주장이 아닙니다.",
+      "지원 모델·설치 조건·라이선스는 해당 버전 문서에서 확인해야 합니다."
     ],
-    "question": "검색 결과가 부족할 때 재검색과 답변 거절 중 어느 경로를 선택할까요?",
+    "question": "라이브러리 버전을 바꿨을 때 동일 입력의 결과가 달라졌는지 어떻게 검증할까요?",
     "sources": [
       {
         "title": "공식 릴리스 또는 프로젝트 원문",
-        "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.1"
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1"
       },
       {
         "title": "공식 저장소",
-        "url": "https://github.com/langchain-ai/langgraph"
+        "url": "https://github.com/huggingface/transformers"
       }
     ],
     "exercise": {
@@ -399,6 +387,67 @@
     "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
   },
   "ai_archive": [
+    {
+      "date": "2026-12-12",
+      "item_id": "huggingface/transformers:478423417",
+      "created_at": "2026-12-11T15:43:39.669713+00:00",
+      "kind": "release",
+      "label": "관심 저장소의 공식 릴리스",
+      "title": "Transformers · Patch release v5.27.1",
+      "technology": "Transformers",
+      "official_published_at": "2026-12-11T15:38:15Z",
+      "collected_at": "2026-12-11T15:43:39.669713+00:00",
+      "what": "여러 모델의 토크나이저·모델 로딩·추론 인터페이스를 제공하는 라이브러리입니다.",
+      "why_for_you": "POSPEAK의 모델 실험과 VQA 작업에서 모델·토크나이저·버전 호환성을 확인하는 데 연결할 수 있습니다.",
+      "flow": [
+        "모델·토크나이저 선택",
+        "입력 전처리",
+        "모델 추론",
+        "출력·평가"
+      ],
+      "release_excerpt": "# Patch release v5.27.1 This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below: - Keep the Inkling 2 Loop message gates' down_proj out of quantization (#51740) by @qgallouedec - Move Inkling 2's relative bias and dynamic conv into named functions (#51374) by @kashif - Pass position_ids to the attention masks of gpt-oss, AFMoE, GraniteMoeHybrid, OPT, XGLM and BioGPT (#51756) by @qgallouedec - Fix Trainer leaking gradients across epochs with IterableDataset and gradient accumula",
+      "facts": [
+        {
+          "label": "공식 발표일",
+          "value": "2026-12-11T15:38:15Z"
+        },
+        {
+          "label": "버전",
+          "value": "v5.27.1"
+        },
+        {
+          "label": "저장소",
+          "value": "huggingface/transformers"
+        }
+      ],
+      "limits": [
+        "라이브러리 업데이트와 새 모델의 성능 개선은 같은 주장이 아닙니다.",
+        "지원 모델·설치 조건·라이선스는 해당 버전 문서에서 확인해야 합니다."
+      ],
+      "question": "라이브러리 버전을 바꿨을 때 동일 입력의 결과가 달라졌는지 어떻게 검증할까요?",
+      "sources": [
+        {
+          "title": "공식 릴리스 또는 프로젝트 원문",
+          "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1"
+        },
+        {
+          "title": "공식 저장소",
+          "url": "https://github.com/huggingface/transformers"
+        }
+      ],
+      "exercise": {
+        "title": "오늘의 10분 실습 · 모델 다운로드 없이 시작",
+        "steps": [
+          "공식 원문에서 지원 환경·호환성 변경 한 가지를 찾습니다.",
+          "내 프로젝트에 적용할 가설과 비교 기준을 한 문장씩 적습니다.",
+          "변경 전후에 같은 입력을 넣는 평가 항목 3개를 작성합니다."
+        ],
+        "output": "확인한 사실 1개 · 아직 확인하지 못한 점 1개 · 다음 실험 1개"
+      },
+      "composition": "공식 메타데이터 + 사전 작성한 한국어 기술 설명으로 자동 구성합니다. LLM이 릴리스를 검증하거나 모델 성능을 평가한 결과가 아닙니다.",
+      "fetch_errors": [],
+      "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
+    },
     {
       "date": "2026-12-11",
       "item_id": "langchain-ai/langgraph:477502501",
