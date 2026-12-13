@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_check_at": "2026-12-12T08:25:32.101661+00:00",
+  "last_check_at": "2026-12-13T00:30:39.687783+00:00",
   "targets": [
     {
       "slug": "air-quality",
@@ -12,8 +12,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-12T08:25:32.010943+00:00",
-        "duration_ms": 743.44
+        "checked_at": "2026-12-13T00:30:39.601878+00:00",
+        "duration_ms": 783.97
       }
     },
     {
@@ -26,8 +26,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-12T08:25:32.013758+00:00",
-        "duration_ms": 92.44
+        "checked_at": "2026-12-13T00:30:39.605167+00:00",
+        "duration_ms": 91.43
       }
     },
     {
@@ -40,8 +40,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-12T08:25:32.015618+00:00",
-        "duration_ms": 301.37
+        "checked_at": "2026-12-13T00:30:39.606977+00:00",
+        "duration_ms": 681.91
       }
     },
     {
@@ -54,8 +54,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-12T08:25:32.017391+00:00",
-        "duration_ms": 427.56
+        "checked_at": "2026-12-13T00:30:39.608601+00:00",
+        "duration_ms": 262.26
       }
     },
     {
@@ -68,8 +68,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-12T08:25:32.018716+00:00",
-        "duration_ms": 558.33
+        "checked_at": "2026-12-13T00:30:39.609916+00:00",
+        "duration_ms": 530.73
       }
     },
     {
@@ -82,8 +82,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-12T08:25:32.020310+00:00",
-        "duration_ms": 442.62
+        "checked_at": "2026-12-13T00:30:39.611499+00:00",
+        "duration_ms": 643.73
       }
     },
     {
@@ -96,8 +96,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-12T08:25:32.021883+00:00",
-        "duration_ms": 1790.34
+        "checked_at": "2026-12-13T00:30:39.613055+00:00",
+        "duration_ms": 1710.03
       }
     },
     {
@@ -109,9 +109,9 @@
         "docs": "https://docs.github.com/en/rest/repos/repos#get-a-repository"
       },
       "last_run": {
-        "status": "warning",
-        "checked_at": "2026-12-12T08:25:32.023477+00:00",
-        "duration_ms": 48.59
+        "status": "critical",
+        "checked_at": "2026-12-13T00:30:39.614583+00:00",
+        "duration_ms": 43.47
       }
     },
     {
@@ -124,8 +124,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-12T08:25:32.025725+00:00",
-        "duration_ms": 381.54
+        "checked_at": "2026-12-13T00:30:39.616946+00:00",
+        "duration_ms": 106.53
       }
     },
     {
@@ -138,8 +138,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-12T08:25:32.027997+00:00",
-        "duration_ms": 106.49
+        "checked_at": "2026-12-13T00:30:39.619181+00:00",
+        "duration_ms": 104.25
       }
     },
     {
@@ -152,8 +152,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-12T08:25:32.029515+00:00",
-        "duration_ms": 713.95
+        "checked_at": "2026-12-13T00:30:39.620724+00:00",
+        "duration_ms": 751.34
       }
     },
     {
@@ -166,8 +166,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-12T08:25:32.031083+00:00",
-        "duration_ms": 698.37
+        "checked_at": "2026-12-13T00:30:39.622242+00:00",
+        "duration_ms": 744.59
       }
     },
     {
@@ -180,8 +180,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-12T08:25:32.032365+00:00",
-        "duration_ms": 94.06
+        "checked_at": "2026-12-13T00:30:39.623638+00:00",
+        "duration_ms": 86.5
       }
     },
     {
@@ -194,8 +194,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-12T08:25:32.033855+00:00",
-        "duration_ms": 28.17
+        "checked_at": "2026-12-13T00:30:39.625941+00:00",
+        "duration_ms": 72.26
       }
     },
     {
@@ -208,8 +208,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-12T08:25:32.035707+00:00",
-        "duration_ms": 1486.3
+        "checked_at": "2026-12-13T00:30:39.627749+00:00",
+        "duration_ms": 376.8
       }
     },
     {
@@ -222,8 +222,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-12T08:25:32.037213+00:00",
-        "duration_ms": 315.13
+        "checked_at": "2026-12-13T00:30:39.629224+00:00",
+        "duration_ms": 312.33
       }
     },
     {
@@ -236,8 +236,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-12T08:25:32.038708+00:00",
-        "duration_ms": 143.3
+        "checked_at": "2026-12-13T00:30:39.630690+00:00",
+        "duration_ms": 142.28
       }
     },
     {
@@ -250,8 +250,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-12T08:25:32.081734+00:00",
-        "duration_ms": 80.65
+        "checked_at": "2026-12-13T00:30:39.667005+00:00",
+        "duration_ms": 77.71
       }
     },
     {
@@ -264,8 +264,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-12T08:25:32.091686+00:00",
-        "duration_ms": 56.08
+        "checked_at": "2026-12-13T00:30:39.677771+00:00",
+        "duration_ms": 64.33
       }
     },
     {
@@ -278,8 +278,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-12T08:25:32.095479+00:00",
-        "duration_ms": 90.58
+        "checked_at": "2026-12-13T00:30:39.681587+00:00",
+        "duration_ms": 83.21
       }
     },
     {
@@ -292,8 +292,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-12T08:25:32.097843+00:00",
-        "duration_ms": 62.42
+        "checked_at": "2026-12-13T00:30:39.684302+00:00",
+        "duration_ms": 31.98
       }
     },
     {
@@ -305,84 +305,96 @@
         "docs": "https://open-meteo.com/en/docs"
       },
       "last_run": {
-        "status": "healthy",
-        "checked_at": "2026-12-12T08:25:32.101661+00:00",
-        "duration_ms": 26.67
+        "status": "warning",
+        "checked_at": "2026-12-13T00:30:39.687783+00:00",
+        "duration_ms": 12019.49
       }
     }
   ],
   "incidents": [
     {
-      "id": 41,
-      "target": "github-catalog",
+      "id": 42,
+      "target": "weather",
       "key": "availability",
       "kind": "availability",
       "severity": "warning",
-      "message": "HTTP 403",
-      "opened_at": "2026-12-12T08:25:32.023477+00:00",
-      "last_seen_at": "2026-12-12T08:25:32.023477+00:00",
+      "message": "URLError · 응답을 읽지 못했습니다.",
+      "opened_at": "2026-12-13T00:30:39.687783+00:00",
+      "last_seen_at": "2026-12-13T00:30:39.687783+00:00",
       "resolved_at": null,
       "occurrences": 1
     },
     {
-      "id": 40,
+      "id": 1,
+      "target": "github-catalog",
+      "key": "availability",
+      "kind": "availability",
+      "severity": "error",
+      "message": "HTTP 403",
+      "opened_at": "2026-12-12T08:25:32.023477+00:00",
+      "last_seen_at": "2026-12-13T00:30:39.614583+00:00",
+      "resolved_at": null,
+      "occurrences": 2
+    },
+    {
+      "id": 41,
       "target": "rest-countries",
       "key": "json",
       "kind": "format",
       "severity": "error",
       "message": "기대 JSON array 형식과 다르거나 해석할 수 없습니다.",
       "opened_at": "2026-11-16T07:38:01.013721+00:00",
-      "last_seen_at": "2026-12-12T08:25:32.095479+00:00",
+      "last_seen_at": "2026-12-13T00:30:39.681587+00:00",
       "resolved_at": null,
-      "occurrences": 80
+      "occurrences": 81
     }
   ],
   "ai_latest": {
-    "date": "2026-12-12",
-    "item_id": "huggingface/transformers:478423417",
-    "created_at": "2026-12-11T15:43:39.669713+00:00",
+    "date": "2026-12-13",
+    "item_id": "langchain-ai/langgraph:479021190",
+    "created_at": "2026-12-13T00:30:39.690621+00:00",
     "kind": "release",
     "label": "관심 저장소의 공식 릴리스",
-    "title": "Transformers · Patch release v5.27.1",
-    "technology": "Transformers",
-    "official_published_at": "2026-12-11T15:38:15Z",
-    "collected_at": "2026-12-11T15:43:39.669713+00:00",
-    "what": "여러 모델의 토크나이저·모델 로딩·추론 인터페이스를 제공하는 라이브러리입니다.",
-    "why_for_you": "POSPEAK의 모델 실험과 VQA 작업에서 모델·토크나이저·버전 호환성을 확인하는 데 연결할 수 있습니다.",
+    "title": "LangGraph · langgraph==1.3.3",
+    "technology": "LangGraph",
+    "official_published_at": "2026-12-12T00:30:23Z",
+    "collected_at": "2026-12-13T00:30:39.690621+00:00",
+    "what": "상태와 분기를 가진 LLM 작업 흐름을 그래프로 구성하는 도구입니다.",
+    "why_for_you": "국보 RAG에서 검색·생성·인용 확인·실패 대응을 분리한 경험과 연결해 이해할 수 있습니다.",
     "flow": [
-      "모델·토크나이저 선택",
-      "입력 전처리",
-      "모델 추론",
-      "출력·평가"
+      "상태 입력",
+      "검색·도구 노드",
+      "검증·분기",
+      "최종 응답"
     ],
-    "release_excerpt": "# Patch release v5.27.1 This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below: - Keep the Inkling 2 Loop message gates' down_proj out of quantization (#51740) by @qgallouedec - Move Inkling 2's relative bias and dynamic conv into named functions (#51374) by @kashif - Pass position_ids to the attention masks of gpt-oss, AFMoE, GraniteMoeHybrid, OPT, XGLM and BioGPT (#51756) by @qgallouedec - Fix Trainer leaking gradients across epochs with IterableDataset and gradient accumula",
+    "release_excerpt": "Changes since 1.3.2 * release(langgraph): 1.3.3 (#10141) * feat(langgraph): deprecate v3 event streaming (#10137) * fix(langgraph): let two runs on one TranscriptChannel thread both finish (#10109) * fix(langgraph): stop an async run once one of its saves has failed (#10139) * test(langgraph): cover going back in time on a TranscriptChannel thread (#10115) * fix(cli): require langgraph-api 0.20.1 or newer in the inmem extra (#10113) * fix(langgraph): only project finalized AIMessages into run.messages (#9226)",
     "facts": [
       {
         "label": "공식 발표일",
-        "value": "2026-12-11T15:38:15Z"
+        "value": "2026-12-12T00:30:23Z"
       },
       {
         "label": "버전",
-        "value": "v5.27.1"
+        "value": "1.3.3"
       },
       {
         "label": "저장소",
-        "value": "huggingface/transformers"
+        "value": "langchain-ai/langgraph"
       }
     ],
     "limits": [
-      "라이브러리 업데이트와 새 모델의 성능 개선은 같은 주장이 아닙니다.",
-      "지원 모델·설치 조건·라이선스는 해당 버전 문서에서 확인해야 합니다."
+      "그래프를 썼다는 이유만으로 에이전트의 정확성이 높아지는 것은 아닙니다.",
+      "반복 횟수·실패 경로·비용·권한을 별도로 평가해야 합니다."
     ],
-    "question": "라이브러리 버전을 바꿨을 때 동일 입력의 결과가 달라졌는지 어떻게 검증할까요?",
+    "question": "검색 결과가 부족할 때 재검색과 답변 거절 중 어느 경로를 선택할까요?",
     "sources": [
       {
         "title": "공식 릴리스 또는 프로젝트 원문",
-        "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1"
+        "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.3"
       },
       {
         "title": "공식 저장소",
-        "url": "https://github.com/huggingface/transformers"
+        "url": "https://github.com/langchain-ai/langgraph"
       }
     ],
     "exercise": {
@@ -399,6 +411,67 @@
     "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
   },
   "ai_archive": [
+    {
+      "date": "2026-12-13",
+      "item_id": "langchain-ai/langgraph:479021190",
+      "created_at": "2026-12-13T00:30:39.690621+00:00",
+      "kind": "release",
+      "label": "관심 저장소의 공식 릴리스",
+      "title": "LangGraph · langgraph==1.3.3",
+      "technology": "LangGraph",
+      "official_published_at": "2026-12-12T00:30:23Z",
+      "collected_at": "2026-12-13T00:30:39.690621+00:00",
+      "what": "상태와 분기를 가진 LLM 작업 흐름을 그래프로 구성하는 도구입니다.",
+      "why_for_you": "국보 RAG에서 검색·생성·인용 확인·실패 대응을 분리한 경험과 연결해 이해할 수 있습니다.",
+      "flow": [
+        "상태 입력",
+        "검색·도구 노드",
+        "검증·분기",
+        "최종 응답"
+      ],
+      "release_excerpt": "Changes since 1.3.2 * release(langgraph): 1.3.3 (#10141) * feat(langgraph): deprecate v3 event streaming (#10137) * fix(langgraph): let two runs on one TranscriptChannel thread both finish (#10109) * fix(langgraph): stop an async run once one of its saves has failed (#10139) * test(langgraph): cover going back in time on a TranscriptChannel thread (#10115) * fix(cli): require langgraph-api 0.20.1 or newer in the inmem extra (#10113) * fix(langgraph): only project finalized AIMessages into run.messages (#9226)",
+      "facts": [
+        {
+          "label": "공식 발표일",
+          "value": "2026-12-12T00:30:23Z"
+        },
+        {
+          "label": "버전",
+          "value": "1.3.3"
+        },
+        {
+          "label": "저장소",
+          "value": "langchain-ai/langgraph"
+        }
+      ],
+      "limits": [
+        "그래프를 썼다는 이유만으로 에이전트의 정확성이 높아지는 것은 아닙니다.",
+        "반복 횟수·실패 경로·비용·권한을 별도로 평가해야 합니다."
+      ],
+      "question": "검색 결과가 부족할 때 재검색과 답변 거절 중 어느 경로를 선택할까요?",
+      "sources": [
+        {
+          "title": "공식 릴리스 또는 프로젝트 원문",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.3"
+        },
+        {
+          "title": "공식 저장소",
+          "url": "https://github.com/langchain-ai/langgraph"
+        }
+      ],
+      "exercise": {
+        "title": "오늘의 10분 실습 · 모델 다운로드 없이 시작",
+        "steps": [
+          "공식 원문에서 지원 환경·호환성 변경 한 가지를 찾습니다.",
+          "내 프로젝트에 적용할 가설과 비교 기준을 한 문장씩 적습니다.",
+          "변경 전후에 같은 입력을 넣는 평가 항목 3개를 작성합니다."
+        ],
+        "output": "확인한 사실 1개 · 아직 확인하지 못한 점 1개 · 다음 실험 1개"
+      },
+      "composition": "공식 메타데이터 + 사전 작성한 한국어 기술 설명으로 자동 구성합니다. LLM이 릴리스를 검증하거나 모델 성능을 평가한 결과가 아닙니다.",
+      "fetch_errors": [],
+      "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
+    },
     {
       "date": "2026-12-12",
       "item_id": "huggingface/transformers:478423417",
