@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_check_at": "2026-12-13T13:50:38.065345+00:00",
+  "last_check_at": "2026-12-14T05:18:04.949101+00:00",
   "targets": [
     {
       "slug": "air-quality",
@@ -12,8 +12,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-13T13:50:37.967984+00:00",
-        "duration_ms": 395.94
+        "checked_at": "2026-12-14T05:18:04.874432+00:00",
+        "duration_ms": 492.25
       }
     },
     {
@@ -26,8 +26,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-13T13:50:37.970862+00:00",
-        "duration_ms": 65.39
+        "checked_at": "2026-12-14T05:18:04.881168+00:00",
+        "duration_ms": 96.3
       }
     },
     {
@@ -40,8 +40,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-13T13:50:37.972907+00:00",
-        "duration_ms": 956.02
+        "checked_at": "2026-12-14T05:18:04.883382+00:00",
+        "duration_ms": 1647.13
       }
     },
     {
@@ -54,8 +54,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-13T13:50:37.974616+00:00",
-        "duration_ms": 129.0
+        "checked_at": "2026-12-14T05:18:04.885403+00:00",
+        "duration_ms": 502.52
       }
     },
     {
@@ -68,8 +68,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-13T13:50:37.975916+00:00",
-        "duration_ms": 305.54
+        "checked_at": "2026-12-14T05:18:04.887132+00:00",
+        "duration_ms": 361.13
       }
     },
     {
@@ -82,8 +82,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-13T13:50:37.977550+00:00",
-        "duration_ms": 286.17
+        "checked_at": "2026-12-14T05:18:04.889070+00:00",
+        "duration_ms": 388.78
       }
     },
     {
@@ -96,8 +96,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-13T13:50:37.979221+00:00",
-        "duration_ms": 2560.77
+        "checked_at": "2026-12-14T05:18:04.891332+00:00",
+        "duration_ms": 1966.74
       }
     },
     {
@@ -110,8 +110,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-13T13:50:37.980785+00:00",
-        "duration_ms": 177.55
+        "checked_at": "2026-12-14T05:18:04.893228+00:00",
+        "duration_ms": 230.24
       }
     },
     {
@@ -124,8 +124,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-13T13:50:37.982728+00:00",
-        "duration_ms": 82.2
+        "checked_at": "2026-12-14T05:18:04.895548+00:00",
+        "duration_ms": 308.89
       }
     },
     {
@@ -138,8 +138,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-13T13:50:37.984905+00:00",
-        "duration_ms": 23.46
+        "checked_at": "2026-12-14T05:18:04.897932+00:00",
+        "duration_ms": 78.41
       }
     },
     {
@@ -152,8 +152,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-13T13:50:37.986440+00:00",
-        "duration_ms": 377.09
+        "checked_at": "2026-12-14T05:18:04.899829+00:00",
+        "duration_ms": 468.73
       }
     },
     {
@@ -165,9 +165,9 @@
         "docs": "https://mempool.space/docs/api/rest"
       },
       "last_run": {
-        "status": "warning",
-        "checked_at": "2026-12-13T13:50:37.987768+00:00",
-        "duration_ms": 12678.03
+        "status": "healthy",
+        "checked_at": "2026-12-14T05:18:04.901435+00:00",
+        "duration_ms": 312.76
       }
     },
     {
@@ -180,8 +180,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-13T13:50:37.990185+00:00",
-        "duration_ms": 34.09
+        "checked_at": "2026-12-14T05:18:04.903374+00:00",
+        "duration_ms": 311.07
       }
     },
     {
@@ -194,8 +194,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-13T13:50:37.991505+00:00",
-        "duration_ms": 24.12
+        "checked_at": "2026-12-14T05:18:04.905044+00:00",
+        "duration_ms": 41.46
       }
     },
     {
@@ -208,8 +208,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-13T13:50:37.993388+00:00",
-        "duration_ms": 742.28
+        "checked_at": "2026-12-14T05:18:04.907208+00:00",
+        "duration_ms": 302.74
       }
     },
     {
@@ -221,9 +221,9 @@
         "docs": "https://opentdb.com/api_config.php"
       },
       "last_run": {
-        "status": "warning",
-        "checked_at": "2026-12-13T13:50:37.995080+00:00",
-        "duration_ms": 12062.5
+        "status": "healthy",
+        "checked_at": "2026-12-14T05:18:04.908799+00:00",
+        "duration_ms": 205.35
       }
     },
     {
@@ -236,8 +236,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-13T13:50:37.997019+00:00",
-        "duration_ms": 100.19
+        "checked_at": "2026-12-14T05:18:04.910744+00:00",
+        "duration_ms": 169.71
       }
     },
     {
@@ -250,8 +250,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-13T13:50:38.044423+00:00",
-        "duration_ms": 35.46
+        "checked_at": "2026-12-14T05:18:04.927968+00:00",
+        "duration_ms": 2581.51
       }
     },
     {
@@ -264,8 +264,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-13T13:50:38.054932+00:00",
-        "duration_ms": 25.04
+        "checked_at": "2026-12-14T05:18:04.938403+00:00",
+        "duration_ms": 138.65
       }
     },
     {
@@ -278,8 +278,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-13T13:50:38.058857+00:00",
-        "duration_ms": 65.73
+        "checked_at": "2026-12-14T05:18:04.942294+00:00",
+        "duration_ms": 98.48
       }
     },
     {
@@ -292,8 +292,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-13T13:50:38.061300+00:00",
-        "duration_ms": 22.19
+        "checked_at": "2026-12-14T05:18:04.945406+00:00",
+        "duration_ms": 160.44
       }
     },
     {
@@ -306,95 +306,83 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-13T13:50:38.065345+00:00",
-        "duration_ms": 64.41
+        "checked_at": "2026-12-14T05:18:04.949101+00:00",
+        "duration_ms": 160.06
       }
     }
   ],
   "incidents": [
     {
       "id": 44,
-      "target": "open-trivia",
-      "key": "availability",
-      "kind": "availability",
-      "severity": "warning",
-      "message": "URLError · 응답을 읽지 못했습니다.",
-      "opened_at": "2026-12-13T13:50:37.995080+00:00",
-      "last_seen_at": "2026-12-13T13:50:37.995080+00:00",
-      "resolved_at": null,
-      "occurrences": 1
-    },
-    {
-      "id": 43,
-      "target": "mempool",
-      "key": "latency",
-      "kind": "latency",
-      "severity": "warning",
-      "message": "12678 ms · 기준 3000 ms",
-      "opened_at": "2026-12-13T13:50:37.987768+00:00",
-      "last_seen_at": "2026-12-13T13:50:37.987768+00:00",
-      "resolved_at": null,
-      "occurrences": 1
-    },
-    {
-      "id": 42,
       "target": "rest-countries",
       "key": "json",
       "kind": "format",
       "severity": "error",
       "message": "기대 JSON array 형식과 다르거나 해석할 수 없습니다.",
       "opened_at": "2026-11-16T07:38:01.013721+00:00",
-      "last_seen_at": "2026-12-13T13:50:38.058857+00:00",
+      "last_seen_at": "2026-12-14T05:18:04.942294+00:00",
       "resolved_at": null,
-      "occurrences": 82
+      "occurrences": 83
     }
   ],
   "ai_latest": {
-    "date": "2026-12-13",
-    "item_id": "langchain-ai/langgraph:479021190",
-    "created_at": "2026-12-13T00:30:39.690621+00:00",
-    "kind": "release",
-    "label": "관심 저장소의 공식 릴리스",
-    "title": "LangGraph · langgraph==1.3.3",
-    "technology": "LangGraph",
-    "official_published_at": "2026-12-12T00:30:23Z",
-    "collected_at": "2026-12-13T00:30:39.690621+00:00",
-    "what": "상태와 분기를 가진 LLM 작업 흐름을 그래프로 구성하는 도구입니다.",
-    "why_for_you": "국보 RAG에서 검색·생성·인용 확인·실패 대응을 분리한 경험과 연결해 이해할 수 있습니다.",
+    "date": "2026-12-14",
+    "item_id": "model:google/magenta-realtime-3",
+    "created_at": "2026-12-14T05:18:04.952158+00:00",
+    "kind": "model",
+    "label": "공개 모델 저장소 업데이트 · 최초 발표일과 구분",
+    "title": "google/magenta-realtime-3",
+    "technology": "google/magenta-realtime-3",
+    "official_published_at": null,
+    "collected_at": "2026-12-14T05:18:04.952158+00:00",
+    "what": "Hugging Face에 공개된 모델 저장소입니다. 메타데이터의 작업 유형은 audio-to-audio이며, 실제 지원 입력·출력과 사용 조건은 모델 카드에서 확인해야 합니다.",
+    "why_for_you": "본인의 VQA·교정 모델·RAG 실험에서 같은 평가 입력과 기준선을 고정해 비교하는 후보로 검토할 수 있습니다. 최근 수정이나 다운로드 수만으로 더 우수하다고 판단하지 않습니다.",
     "flow": [
-      "상태 입력",
-      "검색·도구 노드",
-      "검증·분기",
-      "최종 응답"
+      "모델 카드·라이선스 확인",
+      "작업·입출력 확인",
+      "기준선과 평가 설계",
+      "자원·오류 유형 비교"
     ],
-    "release_excerpt": "Changes since 1.3.2 * release(langgraph): 1.3.3 (#10141) * feat(langgraph): deprecate v3 event streaming (#10137) * fix(langgraph): let two runs on one TranscriptChannel thread both finish (#10109) * fix(langgraph): stop an async run once one of its saves has failed (#10139) * test(langgraph): cover going back in time on a TranscriptChannel thread (#10115) * fix(cli): require langgraph-api 0.20.1 or newer in the inmem extra (#10113) * fix(langgraph): only project finalized AIMessages into run.messages (#9226)",
+    "release_excerpt": "모델을 다운로드하거나 실행하지 않고 공개 메타데이터를 읽어 구성한 학습 노트입니다.",
     "facts": [
       {
-        "label": "공식 발표일",
-        "value": "2026-12-12T00:30:23Z"
+        "label": "모델 ID",
+        "value": "google/magenta-realtime-3"
       },
       {
-        "label": "버전",
-        "value": "1.3.3"
+        "label": "작업 유형",
+        "value": "audio-to-audio"
       },
       {
-        "label": "저장소",
-        "value": "langchain-ai/langgraph"
+        "label": "저장소 최근 수정일",
+        "value": "2026-12-07T17:06:51.000Z"
+      },
+      {
+        "label": "라이브러리",
+        "value": "magenta-realtime-3"
+      },
+      {
+        "label": "라이선스",
+        "value": "모델 카드 원문 확인 필요"
+      },
+      {
+        "label": "접근 제한",
+        "value": "False"
       }
     ],
     "limits": [
-      "그래프를 썼다는 이유만으로 에이전트의 정확성이 높아지는 것은 아닙니다.",
-      "반복 횟수·실패 경로·비용·권한을 별도로 평가해야 합니다."
+      "저장소 수정일은 신규 모델의 최초 발표일과 다를 수 있습니다.",
+      "메타데이터만으로 성능·메모리·라이선스 적합성을 검증하지 않았습니다."
     ],
-    "question": "검색 결과가 부족할 때 재검색과 답변 거절 중 어느 경로를 선택할까요?",
+    "question": "이 모델을 내 프로젝트의 기준선과 비교할 때 데이터·프롬프트·평가 조건을 어떻게 고정할까요?",
     "sources": [
       {
-        "title": "공식 릴리스 또는 프로젝트 원문",
-        "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.3"
+        "title": "모델 카드",
+        "url": "https://huggingface.co/google/magenta-realtime-3"
       },
       {
-        "title": "공식 저장소",
-        "url": "https://github.com/langchain-ai/langgraph"
+        "title": "모델 메타데이터 원문",
+        "url": "https://huggingface.co/api/models/google/magenta-realtime-3"
       }
     ],
     "exercise": {
@@ -411,6 +399,79 @@
     "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
   },
   "ai_archive": [
+    {
+      "date": "2026-12-14",
+      "item_id": "model:google/magenta-realtime-3",
+      "created_at": "2026-12-14T05:18:04.952158+00:00",
+      "kind": "model",
+      "label": "공개 모델 저장소 업데이트 · 최초 발표일과 구분",
+      "title": "google/magenta-realtime-3",
+      "technology": "google/magenta-realtime-3",
+      "official_published_at": null,
+      "collected_at": "2026-12-14T05:18:04.952158+00:00",
+      "what": "Hugging Face에 공개된 모델 저장소입니다. 메타데이터의 작업 유형은 audio-to-audio이며, 실제 지원 입력·출력과 사용 조건은 모델 카드에서 확인해야 합니다.",
+      "why_for_you": "본인의 VQA·교정 모델·RAG 실험에서 같은 평가 입력과 기준선을 고정해 비교하는 후보로 검토할 수 있습니다. 최근 수정이나 다운로드 수만으로 더 우수하다고 판단하지 않습니다.",
+      "flow": [
+        "모델 카드·라이선스 확인",
+        "작업·입출력 확인",
+        "기준선과 평가 설계",
+        "자원·오류 유형 비교"
+      ],
+      "release_excerpt": "모델을 다운로드하거나 실행하지 않고 공개 메타데이터를 읽어 구성한 학습 노트입니다.",
+      "facts": [
+        {
+          "label": "모델 ID",
+          "value": "google/magenta-realtime-3"
+        },
+        {
+          "label": "작업 유형",
+          "value": "audio-to-audio"
+        },
+        {
+          "label": "저장소 최근 수정일",
+          "value": "2026-12-07T17:06:51.000Z"
+        },
+        {
+          "label": "라이브러리",
+          "value": "magenta-realtime-3"
+        },
+        {
+          "label": "라이선스",
+          "value": "모델 카드 원문 확인 필요"
+        },
+        {
+          "label": "접근 제한",
+          "value": "False"
+        }
+      ],
+      "limits": [
+        "저장소 수정일은 신규 모델의 최초 발표일과 다를 수 있습니다.",
+        "메타데이터만으로 성능·메모리·라이선스 적합성을 검증하지 않았습니다."
+      ],
+      "question": "이 모델을 내 프로젝트의 기준선과 비교할 때 데이터·프롬프트·평가 조건을 어떻게 고정할까요?",
+      "sources": [
+        {
+          "title": "모델 카드",
+          "url": "https://huggingface.co/google/magenta-realtime-3"
+        },
+        {
+          "title": "모델 메타데이터 원문",
+          "url": "https://huggingface.co/api/models/google/magenta-realtime-3"
+        }
+      ],
+      "exercise": {
+        "title": "오늘의 10분 실습 · 모델 다운로드 없이 시작",
+        "steps": [
+          "공식 원문에서 지원 환경·호환성 변경 한 가지를 찾습니다.",
+          "내 프로젝트에 적용할 가설과 비교 기준을 한 문장씩 적습니다.",
+          "변경 전후에 같은 입력을 넣는 평가 항목 3개를 작성합니다."
+        ],
+        "output": "확인한 사실 1개 · 아직 확인하지 못한 점 1개 · 다음 실험 1개"
+      },
+      "composition": "공식 메타데이터 + 사전 작성한 한국어 기술 설명으로 자동 구성합니다. LLM이 릴리스를 검증하거나 모델 성능을 평가한 결과가 아닙니다.",
+      "fetch_errors": [],
+      "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
+    },
     {
       "date": "2026-12-13",
       "item_id": "langchain-ai/langgraph:479021190",
@@ -2207,9 +2268,9 @@
   "portfolio": {
     "schema_version": 1,
     "source_repository": "0Ju12/0Ju12.github.io",
-    "source_sha": "569ebacf6757efc405153cace9de0af484888652",
-    "source_updated_at": "2026-12-09T22:51:30Z",
-    "synced_at": "2026-12-10T07:06:38.326600+00:00",
+    "source_sha": "cad9b72f2ca4803c9a75cf9a4b695275b41efcff",
+    "source_updated_at": "2026-12-14T03:27:00Z",
+    "synced_at": "2026-12-14T05:18:00.820647+00:00",
     "links": {
       "preparation": "https://0ju12.github.io/study/index.html",
       "study": "https://0ju12.github.io/study/index.html#/notes",
@@ -2405,6 +2466,15 @@
       }
     ],
     "learning_notes": [
+      {
+        "id": "2026-12-ai-trend-32-interoperable-context",
+        "title": "12/7 'Interoperable Context' 공동 서한 — OpenAI·Microsoft·NVIDIA·Notion, 에이전트가 쓰는 지식·스킬·지시문을 어느 에이전트에서든 쓰게 하자는 약속과 데이터 팀의 몫",
+        "summary": "OpenAI·Microsoft·NVIDIA·Notion이 에이전트의 '맥락(context)'을 서로 옮겨 쓸 수 있게 하자는 공동 서한을 냈습니다. MCP·AGENTS.md·Agent Skills·Agent Plugins를 바탕으로 삼되 대화 기록과 메모리는 제외했습니다. 지표 정의·표 설명·SQL 규칙을 들고 있는 데이터 팀 입장에서 무엇을 파일로 관리해야 하는지 정리했습니다.",
+        "date": "2026-12-14",
+        "episode": 32,
+        "url": "https://0ju12.github.io/posts/2026-12-ai-trend-32-interoperable-context.html",
+        "label": "내 포트폴리오의 AI 기술 정리 · 공식 신규 발표와 구분"
+      },
       {
         "id": "2026-12-ai-trend-31-aurora-s3-tables",
         "title": "12/2 Aurora PostgreSQL → S3 Tables 연동(프리뷰) — 운영 DB 변경을 몇 분 안에 Iceberg 표로, 복제 파이프라인을 DB가 맡을 때 데이터 팀이 볼 것",

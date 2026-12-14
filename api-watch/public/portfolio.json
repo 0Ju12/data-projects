@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "source_repository": "0Ju12/0Ju12.github.io",
-  "source_sha": "569ebacf6757efc405153cace9de0af484888652",
-  "source_updated_at": "2026-12-09T22:51:30Z",
-  "synced_at": "2026-12-10T07:06:38.326600+00:00",
+  "source_sha": "cad9b72f2ca4803c9a75cf9a4b695275b41efcff",
+  "source_updated_at": "2026-12-14T03:27:00Z",
+  "synced_at": "2026-12-14T05:18:00.820647+00:00",
   "links": {
     "preparation": "https://0ju12.github.io/study/index.html",
     "study": "https://0ju12.github.io/study/index.html#/notes",
@@ -199,6 +199,15 @@
     }
   ],
   "learning_notes": [
+    {
+      "id": "2026-12-ai-trend-32-interoperable-context",
+      "title": "12/7 'Interoperable Context' 공동 서한 — OpenAI·Microsoft·NVIDIA·Notion, 에이전트가 쓰는 지식·스킬·지시문을 어느 에이전트에서든 쓰게 하자는 약속과 데이터 팀의 몫",
+      "summary": "OpenAI·Microsoft·NVIDIA·Notion이 에이전트의 '맥락(context)'을 서로 옮겨 쓸 수 있게 하자는 공동 서한을 냈습니다. MCP·AGENTS.md·Agent Skills·Agent Plugins를 바탕으로 삼되 대화 기록과 메모리는 제외했습니다. 지표 정의·표 설명·SQL 규칙을 들고 있는 데이터 팀 입장에서 무엇을 파일로 관리해야 하는지 정리했습니다.",
+      "date": "2026-12-14",
+      "episode": 32,
+      "url": "https://0ju12.github.io/posts/2026-12-ai-trend-32-interoperable-context.html",
+      "label": "내 포트폴리오의 AI 기술 정리 · 공식 신규 발표와 구분"
+    },
     {
       "id": "2026-12-ai-trend-31-aurora-s3-tables",
       "title": "12/2 Aurora PostgreSQL → S3 Tables 연동(프리뷰) — 운영 DB 변경을 몇 분 안에 Iceberg 표로, 복제 파이프라인을 DB가 맡을 때 데이터 팀이 볼 것",
