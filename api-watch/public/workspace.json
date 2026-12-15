@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_check_at": "2026-12-14T23:19:47.785627+00:00",
+  "last_check_at": "2026-12-15T17:01:04.111979+00:00",
   "targets": [
     {
       "slug": "air-quality",
@@ -12,8 +12,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-14T23:19:47.731958+00:00",
-        "duration_ms": 510.19
+        "checked_at": "2026-12-15T17:01:04.015830+00:00",
+        "duration_ms": 663.15
       }
     },
     {
@@ -26,8 +26,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-14T23:19:47.734548+00:00",
-        "duration_ms": 127.23
+        "checked_at": "2026-12-15T17:01:04.020563+00:00",
+        "duration_ms": 157.23
       }
     },
     {
@@ -40,8 +40,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-14T23:19:47.736417+00:00",
-        "duration_ms": 503.75
+        "checked_at": "2026-12-15T17:01:04.023155+00:00",
+        "duration_ms": 747.07
       }
     },
     {
@@ -54,8 +54,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-14T23:19:47.738201+00:00",
-        "duration_ms": 366.97
+        "checked_at": "2026-12-15T17:01:04.025654+00:00",
+        "duration_ms": 293.03
       }
     },
     {
@@ -68,8 +68,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-14T23:19:47.739675+00:00",
-        "duration_ms": 378.95
+        "checked_at": "2026-12-15T17:01:04.027701+00:00",
+        "duration_ms": 458.09
       }
     },
     {
@@ -81,9 +81,9 @@
         "docs": "https://frankfurter.dev/"
       },
       "last_run": {
-        "status": "healthy",
-        "checked_at": "2026-12-14T23:19:47.741316+00:00",
-        "duration_ms": 612.78
+        "status": "warning",
+        "checked_at": "2026-12-15T17:01:04.030024+00:00",
+        "duration_ms": 12123.22
       }
     },
     {
@@ -96,8 +96,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-14T23:19:47.743146+00:00",
-        "duration_ms": 1999.46
+        "checked_at": "2026-12-15T17:01:04.033108+00:00",
+        "duration_ms": 1820.43
       }
     },
     {
@@ -110,8 +110,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-14T23:19:47.744678+00:00",
-        "duration_ms": 252.73
+        "checked_at": "2026-12-15T17:01:04.035415+00:00",
+        "duration_ms": 470.0
       }
     },
     {
@@ -124,8 +124,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-14T23:19:47.746613+00:00",
-        "duration_ms": 131.59
+        "checked_at": "2026-12-15T17:01:04.038227+00:00",
+        "duration_ms": 155.08
       }
     },
     {
@@ -138,8 +138,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-14T23:19:47.748827+00:00",
-        "duration_ms": 109.36
+        "checked_at": "2026-12-15T17:01:04.041762+00:00",
+        "duration_ms": 141.57
       }
     },
     {
@@ -152,8 +152,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-14T23:19:47.750612+00:00",
-        "duration_ms": 502.2
+        "checked_at": "2026-12-15T17:01:04.044258+00:00",
+        "duration_ms": 607.35
       }
     },
     {
@@ -166,8 +166,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-14T23:19:47.752052+00:00",
-        "duration_ms": 414.75
+        "checked_at": "2026-12-15T17:01:04.046475+00:00",
+        "duration_ms": 376.32
       }
     },
     {
@@ -180,8 +180,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-14T23:19:47.753756+00:00",
-        "duration_ms": 203.56
+        "checked_at": "2026-12-15T17:01:04.048800+00:00",
+        "duration_ms": 229.24
       }
     },
     {
@@ -194,8 +194,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-14T23:19:47.755150+00:00",
-        "duration_ms": 62.03
+        "checked_at": "2026-12-15T17:01:04.050820+00:00",
+        "duration_ms": 35.35
       }
     },
     {
@@ -207,9 +207,9 @@
         "docs": "https://openlibrary.org/dev/docs/api/search"
       },
       "last_run": {
-        "status": "healthy",
-        "checked_at": "2026-12-14T23:19:47.757166+00:00",
-        "duration_ms": 605.0
+        "status": "warning",
+        "checked_at": "2026-12-15T17:01:04.053818+00:00",
+        "duration_ms": 3389.89
       }
     },
     {
@@ -222,8 +222,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-14T23:19:47.758578+00:00",
-        "duration_ms": 220.97
+        "checked_at": "2026-12-15T17:01:04.056854+00:00",
+        "duration_ms": 282.09
       }
     },
     {
@@ -236,8 +236,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-14T23:19:47.760153+00:00",
-        "duration_ms": 144.31
+        "checked_at": "2026-12-15T17:01:04.059142+00:00",
+        "duration_ms": 192.58
       }
     },
     {
@@ -250,8 +250,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-14T23:19:47.767552+00:00",
-        "duration_ms": 136.28
+        "checked_at": "2026-12-15T17:01:04.081318+00:00",
+        "duration_ms": 88.27
       }
     },
     {
@@ -264,8 +264,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-14T23:19:47.776539+00:00",
-        "duration_ms": 82.06
+        "checked_at": "2026-12-15T17:01:04.095979+00:00",
+        "duration_ms": 44.69
       }
     },
     {
@@ -278,8 +278,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-14T23:19:47.779913+00:00",
-        "duration_ms": 212.05
+        "checked_at": "2026-12-15T17:01:04.101474+00:00",
+        "duration_ms": 207.37
       }
     },
     {
@@ -292,8 +292,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-14T23:19:47.782328+00:00",
-        "duration_ms": 102.57
+        "checked_at": "2026-12-15T17:01:04.104968+00:00",
+        "duration_ms": 79.49
       }
     },
     {
@@ -306,12 +306,36 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-14T23:19:47.785627+00:00",
-        "duration_ms": 197.47
+        "checked_at": "2026-12-15T17:01:04.111979+00:00",
+        "duration_ms": 80.83
       }
     }
   ],
   "incidents": [
+    {
+      "id": 46,
+      "target": "open-library",
+      "key": "latency",
+      "kind": "latency",
+      "severity": "warning",
+      "message": "3390 ms · 기준 3000 ms",
+      "opened_at": "2026-12-15T17:01:04.053818+00:00",
+      "last_seen_at": "2026-12-15T17:01:04.053818+00:00",
+      "resolved_at": null,
+      "occurrences": 1
+    },
+    {
+      "id": 45,
+      "target": "frankfurter",
+      "key": "availability",
+      "kind": "availability",
+      "severity": "warning",
+      "message": "TimeoutError · 응답을 읽지 못했습니다.",
+      "opened_at": "2026-12-15T17:01:04.030024+00:00",
+      "last_seen_at": "2026-12-15T17:01:04.030024+00:00",
+      "resolved_at": null,
+      "occurrences": 1
+    },
     {
       "id": 44,
       "target": "rest-countries",
@@ -320,57 +344,69 @@
       "severity": "error",
       "message": "기대 JSON array 형식과 다르거나 해석할 수 없습니다.",
       "opened_at": "2026-11-16T07:38:01.013721+00:00",
-      "last_seen_at": "2026-12-14T23:19:47.779913+00:00",
+      "last_seen_at": "2026-12-15T17:01:04.101474+00:00",
       "resolved_at": null,
-      "occurrences": 84
+      "occurrences": 85
     }
   ],
   "ai_latest": {
-    "date": "2026-12-15",
-    "item_id": "langchain-ai/langgraph:482425155",
-    "created_at": "2026-12-14T23:19:47.788195+00:00",
-    "kind": "release",
-    "label": "관심 저장소의 공식 릴리스",
-    "title": "LangGraph · langgraph-checkpoint-conformance==0.0.3",
-    "technology": "LangGraph",
-    "official_published_at": "2026-12-14T23:05:17Z",
-    "collected_at": "2026-12-14T23:19:47.788195+00:00",
-    "what": "상태와 분기를 가진 LLM 작업 흐름을 그래프로 구성하는 도구입니다.",
-    "why_for_you": "국보 RAG에서 검색·생성·인용 확인·실패 대응을 분리한 경험과 연결해 이해할 수 있습니다.",
+    "date": "2026-12-16",
+    "item_id": "model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "created_at": "2026-12-15T17:01:04.115520+00:00",
+    "kind": "model",
+    "label": "공개 모델 저장소 업데이트 · 최초 발표일과 구분",
+    "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "technology": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "official_published_at": null,
+    "collected_at": "2026-12-15T17:01:04.115520+00:00",
+    "what": "Hugging Face에 공개된 모델 저장소입니다. 메타데이터의 작업 유형은 image-text-to-text이며, 실제 지원 입력·출력과 사용 조건은 모델 카드에서 확인해야 합니다.",
+    "why_for_you": "본인의 VQA·교정 모델·RAG 실험에서 같은 평가 입력과 기준선을 고정해 비교하는 후보로 검토할 수 있습니다. 최근 수정이나 다운로드 수만으로 더 우수하다고 판단하지 않습니다.",
     "flow": [
-      "상태 입력",
-      "검색·도구 노드",
-      "검증·분기",
-      "최종 응답"
+      "모델 카드·라이선스 확인",
+      "작업·입출력 확인",
+      "기준선과 평가 설계",
+      "자원·오류 유형 비교"
     ],
-    "release_excerpt": "Initial release",
+    "release_excerpt": "모델을 다운로드하거나 실행하지 않고 공개 메타데이터를 읽어 구성한 학습 노트입니다.",
     "facts": [
       {
-        "label": "공식 발표일",
-        "value": "2026-12-14T23:05:17Z"
+        "label": "모델 ID",
+        "value": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
       },
       {
-        "label": "버전",
-        "value": "checkpointconformance==0.0.3"
+        "label": "작업 유형",
+        "value": "image-text-to-text"
       },
       {
-        "label": "저장소",
-        "value": "langchain-ai/langgraph"
+        "label": "저장소 최근 수정일",
+        "value": "2026-12-14T15:00:11.000Z"
+      },
+      {
+        "label": "라이브러리",
+        "value": "transformers"
+      },
+      {
+        "label": "라이선스",
+        "value": "모델 카드 원문 확인 필요"
+      },
+      {
+        "label": "접근 제한",
+        "value": "False"
       }
     ],
     "limits": [
-      "그래프를 썼다는 이유만으로 에이전트의 정확성이 높아지는 것은 아닙니다.",
-      "반복 횟수·실패 경로·비용·권한을 별도로 평가해야 합니다."
+      "저장소 수정일은 신규 모델의 최초 발표일과 다를 수 있습니다.",
+      "메타데이터만으로 성능·메모리·라이선스 적합성을 검증하지 않았습니다."
     ],
-    "question": "검색 결과가 부족할 때 재검색과 답변 거절 중 어느 경로를 선택할까요?",
+    "question": "이 모델을 내 프로젝트의 기준선과 비교할 때 데이터·프롬프트·평가 조건을 어떻게 고정할까요?",
     "sources": [
       {
-        "title": "공식 릴리스 또는 프로젝트 원문",
-        "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointconformance%3D%3D0.0.3"
+        "title": "모델 카드",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
       },
       {
-        "title": "공식 저장소",
-        "url": "https://github.com/langchain-ai/langgraph"
+        "title": "모델 메타데이터 원문",
+        "url": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash-1214"
       }
     ],
     "exercise": {
@@ -387,6 +423,79 @@
     "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
   },
   "ai_archive": [
+    {
+      "date": "2026-12-16",
+      "item_id": "model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "created_at": "2026-12-15T17:01:04.115520+00:00",
+      "kind": "model",
+      "label": "공개 모델 저장소 업데이트 · 최초 발표일과 구분",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "technology": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "official_published_at": null,
+      "collected_at": "2026-12-15T17:01:04.115520+00:00",
+      "what": "Hugging Face에 공개된 모델 저장소입니다. 메타데이터의 작업 유형은 image-text-to-text이며, 실제 지원 입력·출력과 사용 조건은 모델 카드에서 확인해야 합니다.",
+      "why_for_you": "본인의 VQA·교정 모델·RAG 실험에서 같은 평가 입력과 기준선을 고정해 비교하는 후보로 검토할 수 있습니다. 최근 수정이나 다운로드 수만으로 더 우수하다고 판단하지 않습니다.",
+      "flow": [
+        "모델 카드·라이선스 확인",
+        "작업·입출력 확인",
+        "기준선과 평가 설계",
+        "자원·오류 유형 비교"
+      ],
+      "release_excerpt": "모델을 다운로드하거나 실행하지 않고 공개 메타데이터를 읽어 구성한 학습 노트입니다.",
+      "facts": [
+        {
+          "label": "모델 ID",
+          "value": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "label": "작업 유형",
+          "value": "image-text-to-text"
+        },
+        {
+          "label": "저장소 최근 수정일",
+          "value": "2026-12-14T15:00:11.000Z"
+        },
+        {
+          "label": "라이브러리",
+          "value": "transformers"
+        },
+        {
+          "label": "라이선스",
+          "value": "모델 카드 원문 확인 필요"
+        },
+        {
+          "label": "접근 제한",
+          "value": "False"
+        }
+      ],
+      "limits": [
+        "저장소 수정일은 신규 모델의 최초 발표일과 다를 수 있습니다.",
+        "메타데이터만으로 성능·메모리·라이선스 적합성을 검증하지 않았습니다."
+      ],
+      "question": "이 모델을 내 프로젝트의 기준선과 비교할 때 데이터·프롬프트·평가 조건을 어떻게 고정할까요?",
+      "sources": [
+        {
+          "title": "모델 카드",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "title": "모델 메타데이터 원문",
+          "url": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        }
+      ],
+      "exercise": {
+        "title": "오늘의 10분 실습 · 모델 다운로드 없이 시작",
+        "steps": [
+          "공식 원문에서 지원 환경·호환성 변경 한 가지를 찾습니다.",
+          "내 프로젝트에 적용할 가설과 비교 기준을 한 문장씩 적습니다.",
+          "변경 전후에 같은 입력을 넣는 평가 항목 3개를 작성합니다."
+        ],
+        "output": "확인한 사실 1개 · 아직 확인하지 못한 점 1개 · 다음 실험 1개"
+      },
+      "composition": "공식 메타데이터 + 사전 작성한 한국어 기술 설명으로 자동 구성합니다. LLM이 릴리스를 검증하거나 모델 성능을 평가한 결과가 아닙니다.",
+      "fetch_errors": [],
+      "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
+    },
     {
       "date": "2026-12-15",
       "item_id": "langchain-ai/langgraph:482425155",
