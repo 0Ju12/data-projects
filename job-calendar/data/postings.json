@@ -3591,7 +3591,7 @@
 "id": "gh:coupang:8357760",
 "src": "Greenhouse",
 "co": "쿠팡",
-"title": "[쿠팡] Senior Instock Planning Analyst (8년 이상)",
+"title": "[쿠팡] Senior Planning Analyst (8년 이상)",
 "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8357760",
 "roles": [
 "데이터·AI"
@@ -4636,17 +4636,17 @@
 "id": "gh:coupang:8412994",
 "src": "Greenhouse",
 "co": "쿠팡",
-"title": "[쿠팡] CX Audit 카탈로그 운영 총괄 PM",
+"title": "[쿠팡] AI Agent Development & Validation PM",
 "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8412994",
 "roles": [
-"기타"
+"데이터·AI"
 ],
 "stacks": [],
 "loc": "Seoul, South Korea",
 "newbie": null,
 "start": "2026-11-26",
 "end": null,
-"tech": false,
+"tech": true,
 "first_seen": "2026-11-27",
 "last_seen": "2026-12-16"
 },
@@ -5500,7 +5500,7 @@
 "id": "gh:coupang:8432746",
 "src": "Greenhouse",
 "co": "쿠팡",
-"title": "Staff, System Engineer (FC System Architect) [L6-1]",
+"title": "Staff, System Engineer (FC System Architect)",
 "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8432746",
 "roles": [
 "기타"
@@ -6509,6 +6509,24 @@
 "first_seen": "2026-12-14",
 "last_seen": "2026-12-16"
 },
+"gh:coupang:8484181": {
+"id": "gh:coupang:8484181",
+"src": "Greenhouse",
+"co": "쿠팡",
+"title": "Principal, Brand Management(쿠팡비즈 B2B BM(MD))",
+"url": "https://www.coupang.jobs/en/jobs/?gh_jid=8484181",
+"roles": [
+"기타"
+],
+"stacks": [],
+"loc": "Seoul, South Korea",
+"newbie": false,
+"start": "2026-12-16",
+"end": null,
+"tech": false,
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16"
+},
 "gh:coupang:8484361": {
 "id": "gh:coupang:8484361",
 "src": "Greenhouse",
@@ -6558,6 +6576,24 @@
 "loc": "South Korea",
 "newbie": null,
 "start": "2026-12-14",
+"end": null,
+"tech": false,
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16"
+},
+"gh:coupang:8486661": {
+"id": "gh:coupang:8486661",
+"src": "Greenhouse",
+"co": "쿠팡",
+"title": "[쿠팡] 로켓배송 홈/키친/레저/미디어 카테고리 고객경험 프로그램 매니저 (OHL Growth Excellence)",
+"url": "https://www.coupang.jobs/en/jobs/?gh_jid=8486661",
+"roles": [
+"기타"
+],
+"stacks": [],
+"loc": "Seoul, South Korea",
+"newbie": null,
+"start": "2026-12-15",
 "end": null,
 "tech": false,
 "first_seen": "2026-12-16",
@@ -6632,6 +6668,78 @@
 "start": "2026-12-15",
 "end": null,
 "tech": false,
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16"
+},
+"gh:coupang:8490825": {
+"id": "gh:coupang:8490825",
+"src": "Greenhouse",
+"co": "쿠팡",
+"title": "Senior Product Manager (Consumer Payments)",
+"url": "https://www.coupang.jobs/en/jobs/?gh_jid=8490825",
+"roles": [
+"기타"
+],
+"stacks": [],
+"loc": "Seoul, South Korea",
+"newbie": false,
+"start": "2026-12-16",
+"end": null,
+"tech": false,
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16"
+},
+"gh:coupang:8490827": {
+"id": "gh:coupang:8490827",
+"src": "Greenhouse",
+"co": "쿠팡",
+"title": "[쿠팡] SOP & AI Prompt Development PM",
+"url": "https://www.coupang.jobs/en/jobs/?gh_jid=8490827",
+"roles": [
+"데이터·AI"
+],
+"stacks": [],
+"loc": "Seoul, South Korea",
+"newbie": null,
+"start": "2026-12-15",
+"end": null,
+"tech": true,
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16"
+},
+"gh:coupang:8491755": {
+"id": "gh:coupang:8491755",
+"src": "Greenhouse",
+"co": "쿠팡",
+"title": "[쿠팡] 사내 변호사 (Commerce Strategy)",
+"url": "https://www.coupang.jobs/en/jobs/?gh_jid=8491755",
+"roles": [
+"기타"
+],
+"stacks": [],
+"loc": "Seoul, South Korea",
+"newbie": null,
+"start": "2026-12-16",
+"end": null,
+"tech": false,
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16"
+},
+"gh:coupang:8491763": {
+"id": "gh:coupang:8491763",
+"src": "Greenhouse",
+"co": "쿠팡",
+"title": "Staff, Machine Learning Engineer - Coupang Play",
+"url": "https://www.coupang.jobs/en/jobs/?gh_jid=8491763",
+"roles": [
+"데이터·AI"
+],
+"stacks": [],
+"loc": "Seoul, South Korea",
+"newbie": false,
+"start": "2026-12-15",
+"end": null,
+"tech": true,
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-16"
 },
@@ -7432,6 +7540,24 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-11",
+"last_seen": "2026-12-16"
+},
+"gh:daangn:8235601003": {
+"id": "gh:daangn:8235601003",
+"src": "Greenhouse",
+"co": "당근",
+"title": "[2027 당근 ML] Software Engineer, Machine Learning (석사, 신입)",
+"url": "https://about.daangn.com?gh_jid=8235601003",
+"roles": [
+"데이터·AI"
+],
+"stacks": [],
+"loc": "SEOUL",
+"newbie": true,
+"start": "2026-12-16",
+"end": null,
+"tech": true,
+"first_seen": "2026-12-16",
 "last_seen": "2026-12-16"
 },
 "gh:furiosaai:4005370201": {
@@ -12017,6 +12143,29 @@
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-16"
 },
+"jumpit:55855807": {
+"id": "jumpit:55855807",
+"src": "점핏",
+"co": "스쿨버스",
+"title": "클라이언트(flutter) 개발자 신입 채용",
+"url": "https://jumpit.saramin.co.kr/position/55855807",
+"roles": [
+"모바일"
+],
+"stacks": [
+"Android OS",
+"Flutter",
+"JavaScript",
+"REST API"
+],
+"loc": "서울 강서구",
+"newbie": true,
+"start": null,
+"end": "2027-01-14",
+"tech": true,
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16"
+},
 "kakao:P-14276": {
 "id": "kakao:P-14276",
 "src": "카카오",
@@ -12177,6 +12326,24 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-27",
+"last_seen": "2026-12-16"
+},
+"kakao:P-14616": {
+"id": "kakao:P-14616",
+"src": "카카오",
+"co": "카카오",
+"title": "서비스보안 담당자 (경력)",
+"url": "https://careers.kakao.com/jobs/P-14616",
+"roles": [
+"보안"
+],
+"stacks": [],
+"loc": "판교",
+"newbie": false,
+"start": "2026-12-16",
+"end": null,
+"tech": true,
+"first_seen": "2026-12-16",
 "last_seen": "2026-12-16"
 },
 "kakao:S-4306": {
