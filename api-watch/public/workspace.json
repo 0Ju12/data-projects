@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_check_at": "2026-12-17T01:01:53.118208+00:00",
+  "last_check_at": "2026-12-17T07:44:07.592497+00:00",
   "targets": [
     {
       "slug": "air-quality",
@@ -12,8 +12,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-17T01:01:53.019898+00:00",
-        "duration_ms": 617.61
+        "checked_at": "2026-12-17T07:44:07.505944+00:00",
+        "duration_ms": 514.59
       }
     },
     {
@@ -26,8 +26,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-17T01:01:53.026193+00:00",
-        "duration_ms": 111.0
+        "checked_at": "2026-12-17T07:44:07.510821+00:00",
+        "duration_ms": 76.97
       }
     },
     {
@@ -39,9 +39,9 @@
         "docs": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/"
       },
       "last_run": {
-        "status": "healthy",
-        "checked_at": "2026-12-17T01:01:53.044591+00:00",
-        "duration_ms": 1158.28
+        "status": "warning",
+        "checked_at": "2026-12-17T07:44:07.514648+00:00",
+        "duration_ms": 3466.67
       }
     },
     {
@@ -54,8 +54,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-17T01:01:53.047871+00:00",
-        "duration_ms": 398.23
+        "checked_at": "2026-12-17T07:44:07.518302+00:00",
+        "duration_ms": 467.46
       }
     },
     {
@@ -68,8 +68,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-17T01:01:53.050328+00:00",
-        "duration_ms": 479.76
+        "checked_at": "2026-12-17T07:44:07.520332+00:00",
+        "duration_ms": 412.17
       }
     },
     {
@@ -81,9 +81,9 @@
         "docs": "https://frankfurter.dev/"
       },
       "last_run": {
-        "status": "warning",
-        "checked_at": "2026-12-17T01:01:53.053143+00:00",
-        "duration_ms": 7491.88
+        "status": "healthy",
+        "checked_at": "2026-12-17T07:44:07.523009+00:00",
+        "duration_ms": 372.35
       }
     },
     {
@@ -96,8 +96,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-17T01:01:53.056872+00:00",
-        "duration_ms": 2221.92
+        "checked_at": "2026-12-17T07:44:07.525553+00:00",
+        "duration_ms": 687.27
       }
     },
     {
@@ -110,8 +110,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-17T01:01:53.060416+00:00",
-        "duration_ms": 318.03
+        "checked_at": "2026-12-17T07:44:07.527922+00:00",
+        "duration_ms": 242.96
       }
     },
     {
@@ -124,8 +124,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-17T01:01:53.063485+00:00",
-        "duration_ms": 146.6
+        "checked_at": "2026-12-17T07:44:07.530624+00:00",
+        "duration_ms": 150.93
       }
     },
     {
@@ -138,8 +138,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-17T01:01:53.066610+00:00",
-        "duration_ms": 259.47
+        "checked_at": "2026-12-17T07:44:07.533666+00:00",
+        "duration_ms": 108.11
       }
     },
     {
@@ -152,8 +152,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-17T01:01:53.069214+00:00",
-        "duration_ms": 594.29
+        "checked_at": "2026-12-17T07:44:07.536184+00:00",
+        "duration_ms": 487.83
       }
     },
     {
@@ -166,8 +166,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-17T01:01:53.071811+00:00",
-        "duration_ms": 404.01
+        "checked_at": "2026-12-17T07:44:07.538210+00:00",
+        "duration_ms": 360.49
       }
     },
     {
@@ -180,8 +180,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-17T01:01:53.074394+00:00",
-        "duration_ms": 220.22
+        "checked_at": "2026-12-17T07:44:07.540350+00:00",
+        "duration_ms": 188.48
       }
     },
     {
@@ -194,8 +194,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-17T01:01:53.076632+00:00",
-        "duration_ms": 40.12
+        "checked_at": "2026-12-17T07:44:07.542519+00:00",
+        "duration_ms": 53.32
       }
     },
     {
@@ -208,8 +208,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-17T01:01:53.079445+00:00",
-        "duration_ms": 412.48
+        "checked_at": "2026-12-17T07:44:07.545456+00:00",
+        "duration_ms": 2302.18
       }
     },
     {
@@ -222,8 +222,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-17T01:01:53.081543+00:00",
-        "duration_ms": 283.23
+        "checked_at": "2026-12-17T07:44:07.547539+00:00",
+        "duration_ms": 184.63
       }
     },
     {
@@ -236,8 +236,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-17T01:01:53.084077+00:00",
-        "duration_ms": 155.67
+        "checked_at": "2026-12-17T07:44:07.549965+00:00",
+        "duration_ms": 319.5
       }
     },
     {
@@ -250,8 +250,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-17T01:01:53.093118+00:00",
-        "duration_ms": 104.44
+        "checked_at": "2026-12-17T07:44:07.570134+00:00",
+        "duration_ms": 85.2
       }
     },
     {
@@ -264,8 +264,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-17T01:01:53.105076+00:00",
-        "duration_ms": 51.21
+        "checked_at": "2026-12-17T07:44:07.580847+00:00",
+        "duration_ms": 119.01
       }
     },
     {
@@ -278,8 +278,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-17T01:01:53.109901+00:00",
-        "duration_ms": 182.91
+        "checked_at": "2026-12-17T07:44:07.585250+00:00",
+        "duration_ms": 195.91
       }
     },
     {
@@ -292,8 +292,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-17T01:01:53.113359+00:00",
-        "duration_ms": 103.47
+        "checked_at": "2026-12-17T07:44:07.588397+00:00",
+        "duration_ms": 106.77
       }
     },
     {
@@ -306,35 +306,35 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-17T01:01:53.118208+00:00",
-        "duration_ms": 68.67
+        "checked_at": "2026-12-17T07:44:07.592497+00:00",
+        "duration_ms": 289.47
       }
     }
   ],
   "incidents": [
     {
-      "id": 48,
-      "target": "frankfurter",
+      "id": 49,
+      "target": "crossref",
       "key": "latency",
       "kind": "latency",
       "severity": "warning",
-      "message": "7492 ms · 기준 3000 ms",
-      "opened_at": "2026-12-17T01:01:53.053143+00:00",
-      "last_seen_at": "2026-12-17T01:01:53.053143+00:00",
+      "message": "3467 ms · 기준 3000 ms",
+      "opened_at": "2026-12-17T07:44:07.514648+00:00",
+      "last_seen_at": "2026-12-17T07:44:07.514648+00:00",
       "resolved_at": null,
       "occurrences": 1
     },
     {
-      "id": 47,
+      "id": 48,
       "target": "rest-countries",
       "key": "json",
       "kind": "format",
       "severity": "error",
       "message": "기대 JSON array 형식과 다르거나 해석할 수 없습니다.",
       "opened_at": "2026-11-16T07:38:01.013721+00:00",
-      "last_seen_at": "2026-12-17T01:01:53.109901+00:00",
+      "last_seen_at": "2026-12-17T07:44:07.585250+00:00",
       "resolved_at": null,
-      "occurrences": 88
+      "occurrences": 89
     }
   ],
   "ai_latest": {
