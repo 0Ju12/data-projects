@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_check_at": "2026-12-19T13:33:09.766017+00:00",
+  "last_check_at": "2026-12-19T17:52:13.628242+00:00",
   "targets": [
     {
       "slug": "air-quality",
@@ -12,8 +12,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-19T13:33:09.668462+00:00",
-        "duration_ms": 736.97
+        "checked_at": "2026-12-19T17:52:13.565233+00:00",
+        "duration_ms": 514.58
       }
     },
     {
@@ -26,8 +26,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-19T13:33:09.671116+00:00",
-        "duration_ms": 98.46
+        "checked_at": "2026-12-19T17:52:13.568337+00:00",
+        "duration_ms": 139.66
       }
     },
     {
@@ -40,8 +40,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-19T13:33:09.672995+00:00",
-        "duration_ms": 1948.93
+        "checked_at": "2026-12-19T17:52:13.570481+00:00",
+        "duration_ms": 876.13
       }
     },
     {
@@ -54,8 +54,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-19T13:33:09.674666+00:00",
-        "duration_ms": 370.79
+        "checked_at": "2026-12-19T17:52:13.572704+00:00",
+        "duration_ms": 404.37
       }
     },
     {
@@ -68,8 +68,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-19T13:33:09.675994+00:00",
-        "duration_ms": 524.28
+        "checked_at": "2026-12-19T17:52:13.574291+00:00",
+        "duration_ms": 416.7
       }
     },
     {
@@ -82,8 +82,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-19T13:33:09.677667+00:00",
-        "duration_ms": 233.12
+        "checked_at": "2026-12-19T17:52:13.576218+00:00",
+        "duration_ms": 99.04
       }
     },
     {
@@ -96,8 +96,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-19T13:33:09.679284+00:00",
-        "duration_ms": 1631.56
+        "checked_at": "2026-12-19T17:52:13.578146+00:00",
+        "duration_ms": 1687.01
       }
     },
     {
@@ -110,8 +110,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-19T13:33:09.680844+00:00",
-        "duration_ms": 230.45
+        "checked_at": "2026-12-19T17:52:13.580123+00:00",
+        "duration_ms": 217.37
       }
     },
     {
@@ -124,8 +124,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-19T13:33:09.682763+00:00",
-        "duration_ms": 151.24
+        "checked_at": "2026-12-19T17:52:13.583103+00:00",
+        "duration_ms": 181.85
       }
     },
     {
@@ -138,8 +138,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-19T13:33:09.684999+00:00",
-        "duration_ms": 101.88
+        "checked_at": "2026-12-19T17:52:13.585608+00:00",
+        "duration_ms": 83.34
       }
     },
     {
@@ -152,8 +152,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-19T13:33:09.686585+00:00",
-        "duration_ms": 714.38
+        "checked_at": "2026-12-19T17:52:13.587510+00:00",
+        "duration_ms": 494.84
       }
     },
     {
@@ -166,8 +166,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-19T13:33:09.687934+00:00",
-        "duration_ms": 575.26
+        "checked_at": "2026-12-19T17:52:13.589182+00:00",
+        "duration_ms": 315.89
       }
     },
     {
@@ -180,8 +180,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-19T13:33:09.689458+00:00",
-        "duration_ms": 78.49
+        "checked_at": "2026-12-19T17:52:13.590960+00:00",
+        "duration_ms": 182.65
       }
     },
     {
@@ -194,8 +194,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-19T13:33:09.690803+00:00",
-        "duration_ms": 30.1
+        "checked_at": "2026-12-19T17:52:13.592624+00:00",
+        "duration_ms": 49.08
       }
     },
     {
@@ -208,8 +208,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-19T13:33:09.693892+00:00",
-        "duration_ms": 215.13
+        "checked_at": "2026-12-19T17:52:13.596118+00:00",
+        "duration_ms": 394.52
       }
     },
     {
@@ -222,8 +222,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-19T13:33:09.695466+00:00",
-        "duration_ms": 255.21
+        "checked_at": "2026-12-19T17:52:13.597967+00:00",
+        "duration_ms": 240.88
       }
     },
     {
@@ -236,8 +236,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-19T13:33:09.697336+00:00",
-        "duration_ms": 182.01
+        "checked_at": "2026-12-19T17:52:13.599724+00:00",
+        "duration_ms": 118.11
       }
     },
     {
@@ -250,8 +250,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-19T13:33:09.748063+00:00",
-        "duration_ms": 96.58
+        "checked_at": "2026-12-19T17:52:13.610774+00:00",
+        "duration_ms": 116.98
       }
     },
     {
@@ -264,8 +264,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-19T13:33:09.755821+00:00",
-        "duration_ms": 52.8
+        "checked_at": "2026-12-19T17:52:13.617702+00:00",
+        "duration_ms": 68.45
       }
     },
     {
@@ -278,8 +278,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-19T13:33:09.759746+00:00",
-        "duration_ms": 82.42
+        "checked_at": "2026-12-19T17:52:13.621386+00:00",
+        "duration_ms": 202.63
       }
     },
     {
@@ -292,8 +292,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-19T13:33:09.762129+00:00",
-        "duration_ms": 64.33
+        "checked_at": "2026-12-19T17:52:13.624633+00:00",
+        "duration_ms": 141.99
       }
     },
     {
@@ -306,8 +306,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-19T13:33:09.766017+00:00",
-        "duration_ms": 28.29
+        "checked_at": "2026-12-19T17:52:13.628242+00:00",
+        "duration_ms": 180.04
       }
     }
   ],
@@ -320,9 +320,9 @@
       "severity": "error",
       "message": "변경 8개 · 추가 필드는 정보로만 표시",
       "opened_at": "2026-12-17T23:51:31.127911+00:00",
-      "last_seen_at": "2026-12-19T13:33:09.690803+00:00",
+      "last_seen_at": "2026-12-19T17:52:13.592624+00:00",
       "resolved_at": null,
-      "occurrences": 8
+      "occurrences": 9
     },
     {
       "id": 52,
@@ -332,57 +332,69 @@
       "severity": "error",
       "message": "기대 JSON array 형식과 다르거나 해석할 수 없습니다.",
       "opened_at": "2026-11-16T07:38:01.013721+00:00",
-      "last_seen_at": "2026-12-19T13:33:09.759746+00:00",
+      "last_seen_at": "2026-12-19T17:52:13.621386+00:00",
       "resolved_at": null,
-      "occurrences": 99
+      "occurrences": 100
     }
   ],
   "ai_latest": {
-    "date": "2026-12-19",
-    "item_id": "langchain-ai/langgraph:488150605",
-    "created_at": "2026-12-18T18:21:29.031057+00:00",
-    "kind": "release",
-    "label": "관심 저장소의 공식 릴리스",
-    "title": "LangGraph · langgraph==1.3.5",
-    "technology": "LangGraph",
-    "official_published_at": "2026-12-18T16:12:26Z",
-    "collected_at": "2026-12-18T18:21:29.031057+00:00",
-    "what": "상태와 분기를 가진 LLM 작업 흐름을 그래프로 구성하는 도구입니다.",
-    "why_for_you": "국보 RAG에서 검색·생성·인용 확인·실패 대응을 분리한 경험과 연결해 이해할 수 있습니다.",
+    "date": "2026-12-20",
+    "item_id": "model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "created_at": "2026-12-19T17:52:13.631319+00:00",
+    "kind": "model",
+    "label": "공개 모델 저장소 업데이트 · 최초 발표일과 구분",
+    "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "technology": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "official_published_at": null,
+    "collected_at": "2026-12-19T17:52:13.631319+00:00",
+    "what": "Hugging Face에 공개된 모델 저장소입니다. 메타데이터의 작업 유형은 image-text-to-text이며, 실제 지원 입력·출력과 사용 조건은 모델 카드에서 확인해야 합니다.",
+    "why_for_you": "본인의 VQA·교정 모델·RAG 실험에서 같은 평가 입력과 기준선을 고정해 비교하는 후보로 검토할 수 있습니다. 최근 수정이나 다운로드 수만으로 더 우수하다고 판단하지 않습니다.",
     "flow": [
-      "상태 입력",
-      "검색·도구 노드",
-      "검증·분기",
-      "최종 응답"
+      "모델 카드·라이선스 확인",
+      "작업·입출력 확인",
+      "기준선과 평가 설계",
+      "자원·오류 유형 비교"
     ],
-    "release_excerpt": "Changes since 1.3.4 * release(prebuilt): 1.2.0, langgraph 1.3.5 (#10228)",
+    "release_excerpt": "모델을 다운로드하거나 실행하지 않고 공개 메타데이터를 읽어 구성한 학습 노트입니다.",
     "facts": [
       {
-        "label": "공식 발표일",
-        "value": "2026-12-18T16:12:26Z"
+        "label": "모델 ID",
+        "value": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
       },
       {
-        "label": "버전",
-        "value": "1.3.5"
+        "label": "작업 유형",
+        "value": "image-text-to-text"
       },
       {
-        "label": "저장소",
-        "value": "langchain-ai/langgraph"
+        "label": "저장소 최근 수정일",
+        "value": "2026-12-18T17:04:27.000Z"
+      },
+      {
+        "label": "라이브러리",
+        "value": "명시 없음"
+      },
+      {
+        "label": "라이선스",
+        "value": "모델 카드 원문 확인 필요"
+      },
+      {
+        "label": "접근 제한",
+        "value": "False"
       }
     ],
     "limits": [
-      "그래프를 썼다는 이유만으로 에이전트의 정확성이 높아지는 것은 아닙니다.",
-      "반복 횟수·실패 경로·비용·권한을 별도로 평가해야 합니다."
+      "저장소 수정일은 신규 모델의 최초 발표일과 다를 수 있습니다.",
+      "메타데이터만으로 성능·메모리·라이선스 적합성을 검증하지 않았습니다."
     ],
-    "question": "검색 결과가 부족할 때 재검색과 답변 거절 중 어느 경로를 선택할까요?",
+    "question": "이 모델을 내 프로젝트의 기준선과 비교할 때 데이터·프롬프트·평가 조건을 어떻게 고정할까요?",
     "sources": [
       {
-        "title": "공식 릴리스 또는 프로젝트 원문",
-        "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.5"
+        "title": "모델 카드",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
       },
       {
-        "title": "공식 저장소",
-        "url": "https://github.com/langchain-ai/langgraph"
+        "title": "모델 메타데이터 원문",
+        "url": "https://huggingface.co/api/models/mistralai/NemoChonk-Nano-95B-A7B-Preview"
       }
     ],
     "exercise": {
@@ -399,6 +411,79 @@
     "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
   },
   "ai_archive": [
+    {
+      "date": "2026-12-20",
+      "item_id": "model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "created_at": "2026-12-19T17:52:13.631319+00:00",
+      "kind": "model",
+      "label": "공개 모델 저장소 업데이트 · 최초 발표일과 구분",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "technology": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "official_published_at": null,
+      "collected_at": "2026-12-19T17:52:13.631319+00:00",
+      "what": "Hugging Face에 공개된 모델 저장소입니다. 메타데이터의 작업 유형은 image-text-to-text이며, 실제 지원 입력·출력과 사용 조건은 모델 카드에서 확인해야 합니다.",
+      "why_for_you": "본인의 VQA·교정 모델·RAG 실험에서 같은 평가 입력과 기준선을 고정해 비교하는 후보로 검토할 수 있습니다. 최근 수정이나 다운로드 수만으로 더 우수하다고 판단하지 않습니다.",
+      "flow": [
+        "모델 카드·라이선스 확인",
+        "작업·입출력 확인",
+        "기준선과 평가 설계",
+        "자원·오류 유형 비교"
+      ],
+      "release_excerpt": "모델을 다운로드하거나 실행하지 않고 공개 메타데이터를 읽어 구성한 학습 노트입니다.",
+      "facts": [
+        {
+          "label": "모델 ID",
+          "value": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "label": "작업 유형",
+          "value": "image-text-to-text"
+        },
+        {
+          "label": "저장소 최근 수정일",
+          "value": "2026-12-18T17:04:27.000Z"
+        },
+        {
+          "label": "라이브러리",
+          "value": "명시 없음"
+        },
+        {
+          "label": "라이선스",
+          "value": "모델 카드 원문 확인 필요"
+        },
+        {
+          "label": "접근 제한",
+          "value": "False"
+        }
+      ],
+      "limits": [
+        "저장소 수정일은 신규 모델의 최초 발표일과 다를 수 있습니다.",
+        "메타데이터만으로 성능·메모리·라이선스 적합성을 검증하지 않았습니다."
+      ],
+      "question": "이 모델을 내 프로젝트의 기준선과 비교할 때 데이터·프롬프트·평가 조건을 어떻게 고정할까요?",
+      "sources": [
+        {
+          "title": "모델 카드",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "title": "모델 메타데이터 원문",
+          "url": "https://huggingface.co/api/models/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        }
+      ],
+      "exercise": {
+        "title": "오늘의 10분 실습 · 모델 다운로드 없이 시작",
+        "steps": [
+          "공식 원문에서 지원 환경·호환성 변경 한 가지를 찾습니다.",
+          "내 프로젝트에 적용할 가설과 비교 기준을 한 문장씩 적습니다.",
+          "변경 전후에 같은 입력을 넣는 평가 항목 3개를 작성합니다."
+        ],
+        "output": "확인한 사실 1개 · 아직 확인하지 못한 점 1개 · 다음 실험 1개"
+      },
+      "composition": "공식 메타데이터 + 사전 작성한 한국어 기술 설명으로 자동 구성합니다. LLM이 릴리스를 검증하거나 모델 성능을 평가한 결과가 아닙니다.",
+      "fetch_errors": [],
+      "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
+    },
     {
       "date": "2026-12-19",
       "item_id": "langchain-ai/langgraph:488150605",
