@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "detections": 1721,
  "static_detections": 1613,
  "fire_detections": 108,
@@ -29,10 +29,10 @@
   "mean_ffwi_neg": 13.4
  },
  "fetch": {
-  "N20": 83,
-  "N21": 81,
+  "N20": 69,
+  "N21": 63,
   "SNPP": 0,
-  "new": 50,
+  "new": 0,
   "weather": "ok"
  }
 }
