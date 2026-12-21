@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_check_at": "2026-12-21T06:14:54.552298+00:00",
+  "last_check_at": "2026-12-21T16:07:51.472194+00:00",
   "targets": [
     {
       "slug": "air-quality",
@@ -12,8 +12,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-21T06:14:54.482705+00:00",
-        "duration_ms": 500.72
+        "checked_at": "2026-12-21T16:07:51.376191+00:00",
+        "duration_ms": 424.12
       }
     },
     {
@@ -26,8 +26,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-21T06:14:54.485891+00:00",
-        "duration_ms": 112.63
+        "checked_at": "2026-12-21T16:07:51.379942+00:00",
+        "duration_ms": 80.0
       }
     },
     {
@@ -40,8 +40,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-21T06:14:54.487714+00:00",
-        "duration_ms": 1818.7
+        "checked_at": "2026-12-21T16:07:51.382706+00:00",
+        "duration_ms": 2871.67
       }
     },
     {
@@ -54,8 +54,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-21T06:14:54.489513+00:00",
-        "duration_ms": 534.75
+        "checked_at": "2026-12-21T16:07:51.385320+00:00",
+        "duration_ms": 289.27
       }
     },
     {
@@ -68,8 +68,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-21T06:14:54.490940+00:00",
-        "duration_ms": 427.2
+        "checked_at": "2026-12-21T16:07:51.387370+00:00",
+        "duration_ms": 273.75
       }
     },
     {
@@ -82,8 +82,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-21T06:14:54.493213+00:00",
-        "duration_ms": 263.4
+        "checked_at": "2026-12-21T16:07:51.389830+00:00",
+        "duration_ms": 248.16
       }
     },
     {
@@ -96,8 +96,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-21T06:14:54.494966+00:00",
-        "duration_ms": 2039.05
+        "checked_at": "2026-12-21T16:07:51.392530+00:00",
+        "duration_ms": 1868.32
       }
     },
     {
@@ -110,8 +110,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-21T06:14:54.496596+00:00",
-        "duration_ms": 231.23
+        "checked_at": "2026-12-21T16:07:51.394762+00:00",
+        "duration_ms": 168.79
       }
     },
     {
@@ -124,8 +124,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-21T06:14:54.498473+00:00",
-        "duration_ms": 174.32
+        "checked_at": "2026-12-21T16:07:51.397650+00:00",
+        "duration_ms": 151.81
       }
     },
     {
@@ -138,8 +138,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-21T06:14:54.500622+00:00",
-        "duration_ms": 91.86
+        "checked_at": "2026-12-21T16:07:51.401026+00:00",
+        "duration_ms": 29.74
       }
     },
     {
@@ -152,8 +152,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-21T06:14:54.502348+00:00",
-        "duration_ms": 464.57
+        "checked_at": "2026-12-21T16:07:51.403522+00:00",
+        "duration_ms": 375.93
       }
     },
     {
@@ -166,8 +166,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-21T06:14:54.503799+00:00",
-        "duration_ms": 344.85
+        "checked_at": "2026-12-21T16:07:51.405583+00:00",
+        "duration_ms": 333.16
       }
     },
     {
@@ -180,8 +180,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-21T06:14:54.505396+00:00",
-        "duration_ms": 172.0
+        "checked_at": "2026-12-21T16:07:51.407933+00:00",
+        "duration_ms": 146.0
       }
     },
     {
@@ -194,8 +194,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-21T06:14:54.506821+00:00",
-        "duration_ms": 54.53
+        "checked_at": "2026-12-21T16:07:51.410019+00:00",
+        "duration_ms": 31.94
       }
     },
     {
@@ -208,8 +208,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-21T06:14:54.514130+00:00",
-        "duration_ms": 395.91
+        "checked_at": "2026-12-21T16:07:51.414403+00:00",
+        "duration_ms": 846.41
       }
     },
     {
@@ -222,8 +222,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-21T06:14:54.516216+00:00",
-        "duration_ms": 207.02
+        "checked_at": "2026-12-21T16:07:51.416895+00:00",
+        "duration_ms": 89.89
       }
     },
     {
@@ -236,8 +236,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-21T06:14:54.517881+00:00",
-        "duration_ms": 163.11
+        "checked_at": "2026-12-21T16:07:51.419169+00:00",
+        "duration_ms": 54.22
       }
     },
     {
@@ -250,8 +250,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-21T06:14:54.536515+00:00",
-        "duration_ms": 97.93
+        "checked_at": "2026-12-21T16:07:51.444736+00:00",
+        "duration_ms": 235.25
       }
     },
     {
@@ -264,8 +264,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-21T06:14:54.543056+00:00",
-        "duration_ms": 101.66
+        "checked_at": "2026-12-21T16:07:51.456211+00:00",
+        "duration_ms": 22.04
       }
     },
     {
@@ -278,8 +278,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-21T06:14:54.546501+00:00",
-        "duration_ms": 205.05
+        "checked_at": "2026-12-21T16:07:51.462080+00:00",
+        "duration_ms": 148.66
       }
     },
     {
@@ -292,8 +292,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-21T06:14:54.548756+00:00",
-        "duration_ms": 148.77
+        "checked_at": "2026-12-21T16:07:51.465534+00:00",
+        "duration_ms": 115.14
       }
     },
     {
@@ -306,8 +306,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-21T06:14:54.552298+00:00",
-        "duration_ms": 151.94
+        "checked_at": "2026-12-21T16:07:51.472194+00:00",
+        "duration_ms": 83.95
       }
     }
   ],
@@ -320,9 +320,9 @@
       "severity": "error",
       "message": "변경 8개 · 추가 필드는 정보로만 표시",
       "opened_at": "2026-12-17T23:51:31.127911+00:00",
-      "last_seen_at": "2026-12-21T06:14:54.506821+00:00",
+      "last_seen_at": "2026-12-21T16:07:51.410019+00:00",
       "resolved_at": null,
-      "occurrences": 17
+      "occurrences": 18
     },
     {
       "id": 57,
@@ -332,57 +332,69 @@
       "severity": "error",
       "message": "기대 JSON array 형식과 다르거나 해석할 수 없습니다.",
       "opened_at": "2026-11-16T07:38:01.013721+00:00",
-      "last_seen_at": "2026-12-21T06:14:54.546501+00:00",
+      "last_seen_at": "2026-12-21T16:07:51.462080+00:00",
       "resolved_at": null,
-      "occurrences": 108
+      "occurrences": 109
     }
   ],
   "ai_latest": {
-    "date": "2026-12-21",
-    "item_id": "ollama/ollama:488923813",
-    "created_at": "2026-12-20T16:18:08.627838+00:00",
-    "kind": "release",
-    "label": "관심 저장소의 공식 릴리스",
-    "title": "Ollama · v0.40.25",
-    "technology": "Ollama",
-    "official_published_at": "2026-12-19T09:09:59Z",
-    "collected_at": "2026-12-20T16:18:08.627838+00:00",
-    "what": "로컬 환경에서 모델을 내려받고 실행하며 API로 호출할 수 있게 돕는 도구입니다.",
-    "why_for_you": "개인 RAG 기능에서 외부 모델 API와 로컬 모델의 품질·비용·실행 환경을 비교할 수 있습니다.",
+    "date": "2026-12-22",
+    "item_id": "model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "created_at": "2026-12-21T16:07:51.475821+00:00",
+    "kind": "model",
+    "label": "공개 모델 저장소 업데이트 · 최초 발표일과 구분",
+    "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "technology": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "official_published_at": null,
+    "collected_at": "2026-12-21T16:07:51.475821+00:00",
+    "what": "Hugging Face에 공개된 모델 저장소입니다. 메타데이터의 작업 유형은 image-text-to-text이며, 실제 지원 입력·출력과 사용 조건은 모델 카드에서 확인해야 합니다.",
+    "why_for_you": "본인의 VQA·교정 모델·RAG 실험에서 같은 평가 입력과 기준선을 고정해 비교하는 후보로 검토할 수 있습니다. 최근 수정이나 다운로드 수만으로 더 우수하다고 판단하지 않습니다.",
     "flow": [
-      "모델 선택",
-      "로컬 실행",
-      "API 호출",
-      "RAG·서비스 연결"
+      "모델 카드·라이선스 확인",
+      "작업·입출력 확인",
+      "기준선과 평가 설계",
+      "자원·오류 유형 비교"
     ],
-    "release_excerpt": "## What's Changed * mlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590 * mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in https://github.com/ollama/ollama/pull/20649 * cmd: skip opening a browser for signin on headless Linux by @BruceMacD in https://github.com/ollama/ollama/pull/20662 * mlxrunner: tokenize message text that spells a control token as text by @jaingaurav in https://github.com/ollama/ollama/pull/206",
+    "release_excerpt": "모델을 다운로드하거나 실행하지 않고 공개 메타데이터를 읽어 구성한 학습 노트입니다.",
     "facts": [
       {
-        "label": "공식 발표일",
-        "value": "2026-12-19T09:09:59Z"
+        "label": "모델 ID",
+        "value": "mistralai/NemoChonk-Flash-422B-A24B-Preview"
       },
       {
-        "label": "버전",
-        "value": "v0.40.25"
+        "label": "작업 유형",
+        "value": "image-text-to-text"
       },
       {
-        "label": "저장소",
-        "value": "ollama/ollama"
+        "label": "저장소 최근 수정일",
+        "value": "2026-12-18T17:04:41.000Z"
+      },
+      {
+        "label": "라이브러리",
+        "value": "명시 없음"
+      },
+      {
+        "label": "라이선스",
+        "value": "모델 카드 원문 확인 필요"
+      },
+      {
+        "label": "접근 제한",
+        "value": "False"
       }
     ],
     "limits": [
-      "모델 파일 크기와 하드웨어 요구 사항을 먼저 확인해야 합니다.",
-      "로컬에서 실행된다는 사실이 모델 품질이나 데이터 보안을 자동 보장하지는 않습니다."
+      "저장소 수정일은 신규 모델의 최초 발표일과 다를 수 있습니다.",
+      "메타데이터만으로 성능·메모리·라이선스 적합성을 검증하지 않았습니다."
     ],
-    "question": "외부 API와 로컬 모델을 같은 질문 세트로 공정하게 비교하려면 무엇을 고정해야 할까요?",
+    "question": "이 모델을 내 프로젝트의 기준선과 비교할 때 데이터·프롬프트·평가 조건을 어떻게 고정할까요?",
     "sources": [
       {
-        "title": "공식 릴리스 또는 프로젝트 원문",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25"
+        "title": "모델 카드",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
       },
       {
-        "title": "공식 저장소",
-        "url": "https://github.com/ollama/ollama"
+        "title": "모델 메타데이터 원문",
+        "url": "https://huggingface.co/api/models/mistralai/NemoChonk-Flash-422B-A24B-Preview"
       }
     ],
     "exercise": {
@@ -399,6 +411,79 @@
     "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
   },
   "ai_archive": [
+    {
+      "date": "2026-12-22",
+      "item_id": "model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "created_at": "2026-12-21T16:07:51.475821+00:00",
+      "kind": "model",
+      "label": "공개 모델 저장소 업데이트 · 최초 발표일과 구분",
+      "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "technology": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "official_published_at": null,
+      "collected_at": "2026-12-21T16:07:51.475821+00:00",
+      "what": "Hugging Face에 공개된 모델 저장소입니다. 메타데이터의 작업 유형은 image-text-to-text이며, 실제 지원 입력·출력과 사용 조건은 모델 카드에서 확인해야 합니다.",
+      "why_for_you": "본인의 VQA·교정 모델·RAG 실험에서 같은 평가 입력과 기준선을 고정해 비교하는 후보로 검토할 수 있습니다. 최근 수정이나 다운로드 수만으로 더 우수하다고 판단하지 않습니다.",
+      "flow": [
+        "모델 카드·라이선스 확인",
+        "작업·입출력 확인",
+        "기준선과 평가 설계",
+        "자원·오류 유형 비교"
+      ],
+      "release_excerpt": "모델을 다운로드하거나 실행하지 않고 공개 메타데이터를 읽어 구성한 학습 노트입니다.",
+      "facts": [
+        {
+          "label": "모델 ID",
+          "value": "mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "label": "작업 유형",
+          "value": "image-text-to-text"
+        },
+        {
+          "label": "저장소 최근 수정일",
+          "value": "2026-12-18T17:04:41.000Z"
+        },
+        {
+          "label": "라이브러리",
+          "value": "명시 없음"
+        },
+        {
+          "label": "라이선스",
+          "value": "모델 카드 원문 확인 필요"
+        },
+        {
+          "label": "접근 제한",
+          "value": "False"
+        }
+      ],
+      "limits": [
+        "저장소 수정일은 신규 모델의 최초 발표일과 다를 수 있습니다.",
+        "메타데이터만으로 성능·메모리·라이선스 적합성을 검증하지 않았습니다."
+      ],
+      "question": "이 모델을 내 프로젝트의 기준선과 비교할 때 데이터·프롬프트·평가 조건을 어떻게 고정할까요?",
+      "sources": [
+        {
+          "title": "모델 카드",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "title": "모델 메타데이터 원문",
+          "url": "https://huggingface.co/api/models/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        }
+      ],
+      "exercise": {
+        "title": "오늘의 10분 실습 · 모델 다운로드 없이 시작",
+        "steps": [
+          "공식 원문에서 지원 환경·호환성 변경 한 가지를 찾습니다.",
+          "내 프로젝트에 적용할 가설과 비교 기준을 한 문장씩 적습니다.",
+          "변경 전후에 같은 입력을 넣는 평가 항목 3개를 작성합니다."
+        ],
+        "output": "확인한 사실 1개 · 아직 확인하지 못한 점 1개 · 다음 실험 1개"
+      },
+      "composition": "공식 메타데이터 + 사전 작성한 한국어 기술 설명으로 자동 구성합니다. LLM이 릴리스를 검증하거나 모델 성능을 평가한 결과가 아닙니다.",
+      "fetch_errors": [],
+      "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
+    },
     {
       "date": "2026-12-21",
       "item_id": "ollama/ollama:488923813",
