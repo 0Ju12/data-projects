@@ -1,20 +1,20 @@
 event_key,event_type,name,country,iso3,alert_level,alert_score,severity,severity_unit,from_date,to_date,modified_at,lon,lat,is_current
-DR-1015915,DR,Drought in Brazil,Brazil,BRA,Green,1,20967.0,km2,2022-09-21T00:00:00,2026-12-19T00:00:00,2026-12-21T05:52:18,-38.157,-11.514,false
-DR-1018332,DR,"Drought in Albania, Austria, Bosnia and Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, ","Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, M",ALB,Orange,2,1308351.0,km2,2025-12-21T00:00:00,2026-12-19T00:00:00,2026-12-21T05:47:02,14.173,47.239,false
-DR-1018344,DR,"Drought in Angola, Democratic Republic of Congo, Republic of Congo, Cameroon, Gabon, Equatorial Guinea","Angola, Democratic Republic of Congo, Republic of Congo, Cameroon, Gabon, Equatorial Guinea",AGO,Green,1,83055.0,km2,2025-12-21T00:00:00,2026-12-19T00:00:00,2026-12-21T05:48:20,10.987,0.255,false
-DR-1018431,DR,Drought in Madagascar,Madagascar,MDG,Green,1,113712.0,km2,2025-11-21T00:00:00,2026-12-19T00:00:00,2026-12-21T05:56:42,48.348,-16.065,false
-DR-1018545,DR,"Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam","Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",BRN,Orange,2,1594788.0,km2,2026-03-21T00:00:00,2026-12-19T00:00:00,2026-12-21T05:53:27,107.999,13.746,true
-DR-1018546,DR,Drought in United States,United States,USA,Green,1,100735.0,km2,2025-08-21T00:00:00,2026-12-19T00:00:00,2026-12-21T05:59:13,-94.77,35.699,false
-DR-1023877,DR,"Drought in Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela","Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela",ABW,Orange,2,1704569.0,km2,2022-09-21T00:00:00,2026-12-19T00:00:00,2026-12-21T05:49:12,-69.478,8.506,false
+DR-1015915,DR,Drought in Brazil,Brazil,BRA,Green,1,20967.0,km2,2022-09-21T00:00:00,2026-11-20T00:00:00,2026-12-22T08:37:12,-38.157,-11.514,false
+DR-1018332,DR,"Drought in Austria, Switzerland, Germany, Denmark, Spain, France, Italy, Sweden","Austria, Switzerland, Germany, Denmark, Spain, France, Italy, Sweden",AUT,Green,1,91433.0,km2,2025-12-21T00:00:00,2026-12-22T08:37:34,2026-12-22T08:37:41,6.518,47.27,false
+DR-1018344,DR,"Drought in Angola, Democratic Republic of Congo, Republic of Congo, Cameroon, Gabon, Equatorial Guinea","Angola, Democratic Republic of Congo, Republic of Congo, Cameroon, Gabon, Equatorial Guinea",AGO,Green,1,70768.0,km2,2025-12-21T00:00:00,2026-12-22T08:37:47,2026-12-22T08:37:47,10.898,-0.308,false
+DR-1018431,DR,Drought in Madagascar,Madagascar,MDG,Green,1,62706.0,km2,2025-11-21T00:00:00,2026-12-22T08:37:45,2026-12-22T08:37:45,48.326,-16.91,false
+DR-1018545,DR,"Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam","Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam",BRN,Orange,2,763531.0,km2,2026-03-21T00:00:00,2026-12-22T08:37:49,2026-12-22T08:37:49,107.999,13.746,false
+DR-1018546,DR,Drought in United States,United States,USA,Green,1,80372.0,km2,2025-08-21T00:00:00,2026-12-22T08:38:11,2026-12-22T08:38:11,-94.242,36.055,false
+DR-1023877,DR,"Drought in Aruba, Bolivia, Brazil, Colombia, , Guyana, Panama, Peru, Suriname, Venezuela","Aruba, Bolivia, Brazil, Colombia, , Guyana, Panama, Peru, Suriname, Venezuela",ABW,Orange,2,1596016.0,km2,2022-09-21T00:00:00,2026-12-22T08:37:55,2026-12-22T08:37:56,-69.766,8.664,false
 DR-1027448,DR,Drought in Brazil,Brazil,BRA,Green,1,581418.0,km2,2025-07-01T00:00:00,2026-09-18T00:00:00,2026-09-20T05:57:16,-46.046,-6.723,false
-DR-1027449,DR,"Drought in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador","Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador",BLZ,Orange,2,433400.0,km2,2026-05-11T00:00:00,2026-12-19T00:00:00,2026-12-21T05:51:12,-93.728,17.245,false
-DR-1027450,DR,"Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda","Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",BDI,Orange,2,1394167.0,km2,2026-05-21T00:00:00,2026-12-19T00:00:00,2026-12-21T05:54:23,30.392,8.791,false
-DR-1027462,DR,"Drought in Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Thailand, Vietnam","Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Thailand, Vietnam",BGD,Green,1,1058058.0,km2,2026-05-21T00:00:00,2026-12-19T00:00:00,2026-12-21T05:50:03,97.635,25.207,false
+DR-1027449,DR,"Drought in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador","Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador",BLZ,Orange,2,433400.0,km2,2026-05-11T00:00:00,2026-12-22T08:37:58,2026-12-22T08:37:59,-93.728,17.245,false
+DR-1027450,DR,"Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Ethiopia, Kenya, Nigeria, Sudan, South Sudan, Chad, Uganda","Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Ethiopia, Kenya, Nigeria, Sudan, South Sudan, Chad, Uganda",BDI,Orange,2,1009449.0,km2,2026-05-21T00:00:00,2026-12-22T08:38:01,2026-12-22T08:38:01,30.407,8.333,false
+DR-1027462,DR,"Drought in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand","Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand",BGD,Green,1,676505.0,km2,2026-05-21T00:00:00,2026-12-22T08:38:13,2026-12-22T08:38:13,97.496,25.969,false
 DR-1027465,DR,"Drought in Burundi, Democratic Republic of Congo, Kenya, Rwanda, Tanzania, Uganda","Burundi, Democratic Republic of Congo, Kenya, Rwanda, Tanzania, Uganda",BDI,Orange,2,172173.0,km2,2026-05-21T00:00:00,2026-09-30T00:00:00,2026-11-17T10:56:51,32.075,-1.214,false
-DR-1027491,DR,"Drought in China, Kyrgyzstan, Kazakhstan, Mongolia","China, Kyrgyzstan, Kazakhstan, Mongolia",CHN,Green,1,330265.0,km2,2026-06-21T00:00:00,2026-12-19T00:00:00,2026-12-21T05:55:00,78.457,45.131,false
+DR-1027491,DR,"Drought in China, Kazakhstan, Mongolia","China, Kazakhstan, Mongolia",CHN,Green,1,138917.0,km2,2026-06-21T00:00:00,2026-12-22T08:38:04,2026-12-22T08:38:04,76.87,45.092,false
 DR-1027567,DR,"Drought in Central African Republic, Cameroon, Niger, Nigeria, Chad","Central African Republic, Cameroon, Niger, Nigeria, Chad",CAF,Green,1,168442.0,km2,2026-06-21T00:00:00,2026-08-30T00:00:00,2026-11-17T10:56:47,16.301,9.297,false
-DR-1027575,DR,Drought in India,India,IND,Green,1,602512.0,km2,2026-06-21T00:00:00,2026-12-19T00:00:00,2026-12-21T05:55:50,76.692,17.97,false
-DR-1027737,DR,Drought in New Zealand,New Zealand,NZL,Green,1,65111.0,km2,2026-07-21T00:00:00,2026-12-19T00:00:00,2026-12-21T05:57:58,175.282,-37.709,false
+DR-1027575,DR,Drought in India,India,IND,Green,1,477462.0,km2,2026-06-21T00:00:00,2026-12-22T08:38:06,2026-12-22T08:38:06,76.815,17.561,false
+DR-1027737,DR,Drought in New Zealand,New Zealand,NZL,Green,1,18036.0,km2,2026-07-21T00:00:00,2026-12-22T08:38:09,2026-12-22T08:38:09,175.181,-37.709,false
 FL-1103888,FL,Flood in United States,United States,USA,Green,1,0.0,,2026-05-19T01:00:00,2026-11-06T01:00:00,2026-12-09T07:51:09,-108.1902,36.9283,false
 FL-1104011,FL,Flood in Myanmar,Myanmar,MMR,Green,1,0.0,,2026-07-04T01:00:00,2026-10-02T01:00:00,2026-10-03T06:54:27,96.098,21.8577,false
 FL-1104029,FL,Flood in Vietnam,Vietnam,VNM,Green,1,0.0,,2026-07-15T01:00:00,2026-08-26T01:00:00,2026-09-08T07:40:31,104.1576,21.2277,false
@@ -147,7 +147,7 @@ FL-1104212,FL,Flood in Portugal,Portugal,PRT,Green,1,0.0,,2026-09-29T01:00:00,20
 FL-1104213,FL,Flood in Guatemala,Guatemala,GTM,Green,1,0.0,,2026-10-03T01:00:00,2026-10-05T01:00:00,2026-10-06T06:14:44,-90.556,14.4977,false
 FL-1104214,FL,Flood in Vietnam,Vietnam,VNM,Green,1,0.0,,2026-09-28T01:00:00,2026-09-30T01:00:00,2026-10-08T06:26:32,106.7229,10.7567,false
 FL-1104215,FL,Flood in Mauritania,Mauritania,MRT,Green,1,0.0,,2026-10-03T01:00:00,2026-10-04T01:00:00,2026-10-08T09:54:57,-11.5239,15.9298,false
-FL-1104216,FL,Flood in Brazil,Brazil,BRA,Green,1,0.0,,2026-10-01T01:00:00,2026-12-18T01:00:00,2026-12-21T23:24:14,-42.1405,-19.7901,false
+FL-1104216,FL,Flood in Brazil,Brazil,BRA,Green,1,0.0,,2026-10-01T01:00:00,2026-12-18T01:00:00,2026-12-22T23:51:09,-42.1405,-19.7901,false
 FL-1104217,FL,Flood in Chile,Chile,CHL,Green,1,0.0,,2026-10-06T01:00:00,2026-10-24T01:00:00,2026-10-28T12:34:49,-73.0502,-36.8271,false
 FL-1104218,FL,Flood in Argentina,Argentina,ARG,Green,1,0.0,,2026-10-06T01:00:00,2026-10-16T01:00:00,2026-11-14T15:41:06,-58.0173,-31.3973,false
 FL-1104219,FL,Flood in Venezuela,Venezuela,VEN,Green,1,0.0,,2026-10-07T01:00:00,2026-10-09T01:00:00,2026-10-10T06:25:31,-66.3807,10.2343,false
@@ -184,13 +184,13 @@ FL-1104249,FL,Flood in Jamaica,Jamaica,JAM,Green,1,0.0,,2026-10-19T01:00:00,2026
 FL-1104250,FL,Flood in Argentina,Argentina,ARG,Green,1,0.0,,2026-10-22T01:00:00,2026-10-28T01:00:00,2026-10-29T09:35:51,-59.2593,-28.355,false
 FL-1104251,FL,Flood in Ecuador,Ecuador,ECU,Green,1,0.0,,2026-10-07T01:00:00,2026-10-11T01:00:00,2026-10-29T09:27:29,-78.4507,0.3955,false
 FL-1104252,FL,Flood in Democratic Republic of Congo,Democratic Republic of Congo,COD,Green,1,0.0,,2026-10-16T01:00:00,2026-10-20T01:00:00,2026-10-29T09:27:58,28.7062,-0.5646,false
-FL-1104253,FL,Flood in Indonesia,Indonesia,IDN,Green,1,0.0,,2026-10-24T01:00:00,2026-12-21T01:00:00,2026-12-21T23:29:32,106.7835,-6.242,true
+FL-1104253,FL,Flood in Indonesia,Indonesia,IDN,Green,1,0.0,,2026-10-24T01:00:00,2026-12-22T01:00:00,2026-12-22T07:14:08,100.6133,-0.5828,true
 FL-1104254,FL,Flood in Türkiye,Türkiye,TUR,Green,1,0.0,,2026-10-26T01:00:00,2026-11-06T01:00:00,2026-11-07T07:24:37,36.0748,36.3451,false
 FL-1104255,FL,Flood in Uganda,Uganda,UGA,Green,1,0.0,,2026-10-11T01:00:00,2026-10-27T01:00:00,2026-11-11T12:54:07,30.0048,0.131,false
 FL-1104256,FL,Flood in Central African Republic,Central African Republic,CAF,Green,1,0.0,,2026-10-25T01:00:00,2026-10-27T01:00:00,2026-10-29T09:39:54,18.5836,4.3635,false
 FL-1104257,FL,Flood in Germany,Germany,DEU,Green,1,0.0,,2026-10-26T01:00:00,2026-10-27T01:00:00,2026-10-29T09:41:57,10.0013,53.5502,false
 FL-1104258,FL,Flood in Ireland,Ireland,IRL,Green,1,0.0,,2026-10-24T01:00:00,2026-10-25T01:00:00,2026-10-29T09:43:21,-7.9524,54.9208,false
-FL-1104259,FL,Flood in Peru,Peru,PER,Green,1,0.0,,2026-10-26T01:00:00,2026-12-07T01:00:00,2026-12-21T23:30:51,-78.5726,-7.6357,false
+FL-1104259,FL,Flood in Peru,Peru,PER,Green,1,0.0,,2026-10-26T01:00:00,2026-12-07T01:00:00,2026-12-23T00:23:35,-78.5726,-7.6357,false
 FL-1104260,FL,Flood in Romania,Romania,ROU,Green,1,0.0,,2026-10-27T01:00:00,2026-10-29T01:00:00,2026-10-29T09:46:13,28.2922,44.2679,false
 FL-1104261,FL,Flood in Israel,Israel,ISR,Green,1,0.0,,2026-10-27T01:00:00,2026-10-29T01:00:00,2026-10-29T09:48:19,34.7925,31.2457,false
 FL-1104262,FL,Flood in Peru,Peru,PER,Green,1,0.0,,2026-10-19T01:00:00,2026-10-21T01:00:00,2026-10-30T06:52:48,-80.4596,-3.5708,false
@@ -241,7 +241,7 @@ FL-1104306,FL,Flood in Vietnam,Vietnam,VNM,Green,1,0.0,,2026-11-27T01:00:00,2026
 FL-1104307,FL,Flood in Libya,Libya,LBY,Green,1,0.0,,2026-11-27T01:00:00,2026-11-29T01:00:00,2026-11-30T07:13:56,13.1531,32.8392,false
 FL-1104308,FL,Flood in Lebanon,Lebanon,LBN,Green,1,0.0,,2026-11-29T01:00:00,2026-12-01T01:00:00,2026-12-01T08:44:12,35.8673,34.4459,false
 FL-1104309,FL,Flood in Australia,Australia,AUS,Green,1,0.0,,2026-11-27T01:00:00,2026-11-29T01:00:00,2026-12-01T08:44:51,144.9339,-38.36,false
-FL-1104310,FL,Flood in Indonesia,Indonesia,IDN,Green,1,0.0,,2026-11-28T01:00:00,2026-12-09T01:00:00,2026-12-21T23:14:07,103.925,-4.5702,false
+FL-1104310,FL,Flood in Indonesia,Indonesia,IDN,Green,1,0.0,,2026-11-28T01:00:00,2026-12-09T01:00:00,2026-12-22T23:26:20,103.925,-4.5702,false
 FL-1104311,FL,Flood in Paraguay,Paraguay,PRY,Green,1,0.0,,2026-11-27T01:00:00,2026-12-20T01:00:00,2026-12-21T08:34:03,-56.0,-26.1667,true
 FL-1104312,FL,Flood in Philippines,Philippines,PHL,Green,1,0.0,,2026-11-29T01:00:00,2026-12-08T01:00:00,2026-12-17T04:34:03,124.9441,7.8953,false
 FL-1104313,FL,Flood in Mexico,Mexico,MEX,Green,1,0.0,,2026-11-30T01:00:00,2026-12-10T01:00:00,2026-12-17T08:45:20,-92.6682,17.9999,false
@@ -255,11 +255,12 @@ FL-1104320,FL,Flood in Democratic Republic of Congo,Democratic Republic of Congo
 FL-1104321,FL,Flood in Afghanistan,Afghanistan,AFG,Green,1,0.0,,2026-12-09T01:00:00,2026-12-11T01:00:00,2026-12-17T04:52:52,66.5543,31.5209,false
 FL-1104322,FL,Flood in Canada,Canada,CAN,Green,1,0.0,,2026-12-10T01:00:00,2026-12-12T01:00:00,2026-12-17T04:54:46,-125.119,49.8706,false
 FL-1104323,FL,Flood in Paraguay,Paraguay,PRY,Green,1,0.0,,2026-12-11T01:00:00,2026-12-16T01:00:00,2026-12-17T09:04:33,-55.8333,-26.8333,false
-FL-1104324,FL,Flood in Bolivia,Bolivia,BOL,Green,1,0.0,,2026-12-15T01:00:00,2026-12-18T01:00:00,2026-12-21T23:30:41,-66.1676,-17.4012,false
+FL-1104324,FL,Flood in Bolivia,Bolivia,BOL,Green,1,0.0,,2026-12-15T01:00:00,2026-12-18T01:00:00,2026-12-23T00:21:48,-66.1676,-17.4012,false
 FL-1104325,FL,"Flood in Ecuador, Indonesia","Ecuador, Indonesia",ECU,Green,1,0.0,,2026-12-16T01:00:00,2026-12-18T01:00:00,2026-12-21T08:30:42,101.8393,-4.0035,false
 FL-1104326,FL,Flood in Peru,Peru,PER,Green,1,0.0,,2026-12-16T01:00:00,2026-12-18T01:00:00,2026-12-18T11:36:17,-75.0,-13.0,false
 FL-1104327,FL,Flood in Israel,Israel,ISR,Green,1,0.0,,2026-12-16T01:00:00,2026-12-18T01:00:00,2026-12-18T15:23:01,34.5752,31.6739,false
-FL-1104328,FL,Flood in Italy,Italy,ITA,Green,1,0.0,,2026-12-17T01:00:00,2026-12-21T01:00:00,2026-12-21T23:31:11,9.96,44.1132,true
+FL-1104328,FL,Flood in Italy,Italy,ITA,Green,1,0.0,,2026-12-17T01:00:00,2026-12-22T01:00:00,2026-12-23T00:27:13,9.96,44.1132,true
+FL-1104329,FL,Flood in Democratic Republic of Congo,Democratic Republic of Congo,COD,Green,1,0.0,,2026-12-20T01:00:00,2026-12-22T01:00:00,2026-12-22T10:04:30,15.2291,-4.4557,true
 TC-1001303,TC,Tropical Cyclone LALA-26,United States,USA,Green,1,212.9616,km/h,2026-08-12T15:00:00,2026-08-28T03:00:00,2026-08-28T07:00:14,-179.2,37.8,false
 TC-1001304,TC,Tropical Cyclone HERNAN-26,,,Green,1,74.0736,km/h,2026-08-13T03:00:00,2026-08-15T21:00:00,2026-08-16T17:36:17,-135.9,15.8,false
 TC-1001305,TC,Tropical Cyclone SAUDEL-26,"Japan, China, Northern Mariana Islands",CHN,Orange,2,212.9616,km/h,2026-08-18T12:00:00,2026-09-03T00:00:00,2026-09-23T13:50:51,117.4,23.8,false
@@ -314,6 +315,7 @@ TC-1001353,TC,Tropical Cyclone BERTRAND-27,,,Green,1,242.776224,km/h,2026-12-03T
 TC-1001354,TC,Tropical Cyclone XAVIER-26,Solomon Islands,SLB,Green,1,83.3328,km/h,2026-12-03T12:00:00,2026-12-05T00:00:00,2026-12-06T00:35:17,169.0,-11.0,false
 TC-1001355,TC,Tropical Cyclone KAANI-26,,,Green,1,120.3696,km/h,2026-12-08T06:00:00,2026-12-11T00:00:00,2026-12-11T18:21:28,72.8,2.1,false
 TC-1001356,TC,Tropical Cyclone YANI-26,Cook Islands,COK,Green,1,157.4064,km/h,2026-12-11T18:00:00,2026-12-16T18:00:00,2026-12-18T10:01:13,-165.7,-10.5,false
+TC-1001357,TC,Tropical Cyclone ZITA-26,French Polynesia,PYF,Green,1,129.6288,km/h,2026-12-22T06:00:00,2026-12-22T18:00:00,2026-12-22T23:05:04,-148.0,-11.6,true
 VO-1000147,VO,Eruption Sinabung,Indonesia,IDN,Green,1,0.0,,2026-09-02T22:50:00,2026-09-02T22:50:00,2026-09-03T07:56:56,98.392,3.17,false
 VO-1000148,VO,Eruption Krakatau,Indonesia,IDN,Orange,2,0.0,,2026-09-04T21:00:00,2026-09-05T14:30:00,2026-11-26T10:26:03,105.4233,-6.1009,false
 VO-1000149,VO,Eruption Chikurachki,Russia,RUS,Green,1,0.0,,2026-09-21T00:00:00,2026-09-21T00:00:00,2026-09-21T12:48:15,155.461,50.324,false
