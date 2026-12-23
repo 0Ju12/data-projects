@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_check_at": "2026-12-23T14:17:07.370732+00:00",
+  "last_check_at": "2026-12-23T20:09:45.384228+00:00",
   "targets": [
     {
       "slug": "air-quality",
@@ -12,8 +12,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T14:17:07.295107+00:00",
-        "duration_ms": 532.5
+        "checked_at": "2026-12-23T20:09:45.281855+00:00",
+        "duration_ms": 433.0
       }
     },
     {
@@ -26,8 +26,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T14:17:07.298210+00:00",
-        "duration_ms": 119.07
+        "checked_at": "2026-12-23T20:09:45.287027+00:00",
+        "duration_ms": 87.21
       }
     },
     {
@@ -40,8 +40,8 @@
       },
       "last_run": {
         "status": "warning",
-        "checked_at": "2026-12-23T14:17:07.300513+00:00",
-        "duration_ms": 7407.29
+        "checked_at": "2026-12-23T20:09:45.290325+00:00",
+        "duration_ms": 4072.48
       }
     },
     {
@@ -54,8 +54,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T14:17:07.303527+00:00",
-        "duration_ms": 509.41
+        "checked_at": "2026-12-23T20:09:45.294814+00:00",
+        "duration_ms": 350.02
       }
     },
     {
@@ -68,8 +68,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T14:17:07.305454+00:00",
-        "duration_ms": 385.25
+        "checked_at": "2026-12-23T20:09:45.297861+00:00",
+        "duration_ms": 326.79
       }
     },
     {
@@ -82,8 +82,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T14:17:07.307438+00:00",
-        "duration_ms": 106.39
+        "checked_at": "2026-12-23T20:09:45.304086+00:00",
+        "duration_ms": 169.83
       }
     },
     {
@@ -96,8 +96,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T14:17:07.312603+00:00",
-        "duration_ms": 2336.92
+        "checked_at": "2026-12-23T20:09:45.307201+00:00",
+        "duration_ms": 508.5
       }
     },
     {
@@ -110,8 +110,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T14:17:07.314487+00:00",
-        "duration_ms": 281.87
+        "checked_at": "2026-12-23T20:09:45.310138+00:00",
+        "duration_ms": 178.7
       }
     },
     {
@@ -124,8 +124,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T14:17:07.317181+00:00",
-        "duration_ms": 688.63
+        "checked_at": "2026-12-23T20:09:45.313730+00:00",
+        "duration_ms": 131.88
       }
     },
     {
@@ -138,8 +138,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T14:17:07.319647+00:00",
-        "duration_ms": 107.78
+        "checked_at": "2026-12-23T20:09:45.317615+00:00",
+        "duration_ms": 55.94
       }
     },
     {
@@ -152,8 +152,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T14:17:07.321643+00:00",
-        "duration_ms": 497.0
+        "checked_at": "2026-12-23T20:09:45.320889+00:00",
+        "duration_ms": 432.71
       }
     },
     {
@@ -166,8 +166,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T14:17:07.323517+00:00",
-        "duration_ms": 667.38
+        "checked_at": "2026-12-23T20:09:45.323725+00:00",
+        "duration_ms": 421.03
       }
     },
     {
@@ -180,8 +180,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T14:17:07.325432+00:00",
-        "duration_ms": 184.81
+        "checked_at": "2026-12-23T20:09:45.326542+00:00",
+        "duration_ms": 172.36
       }
     },
     {
@@ -194,8 +194,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-23T14:17:07.327106+00:00",
-        "duration_ms": 54.82
+        "checked_at": "2026-12-23T20:09:45.329032+00:00",
+        "duration_ms": 45.97
       }
     },
     {
@@ -208,8 +208,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T14:17:07.329924+00:00",
-        "duration_ms": 359.87
+        "checked_at": "2026-12-23T20:09:45.333534+00:00",
+        "duration_ms": 817.03
       }
     },
     {
@@ -222,8 +222,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T14:17:07.332296+00:00",
-        "duration_ms": 184.65
+        "checked_at": "2026-12-23T20:09:45.339366+00:00",
+        "duration_ms": 112.01
       }
     },
     {
@@ -236,8 +236,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T14:17:07.334176+00:00",
-        "duration_ms": 200.81
+        "checked_at": "2026-12-23T20:09:45.342563+00:00",
+        "duration_ms": 105.48
       }
     },
     {
@@ -250,8 +250,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T14:17:07.352890+00:00",
-        "duration_ms": 105.45
+        "checked_at": "2026-12-23T20:09:45.356658+00:00",
+        "duration_ms": 79.82
       }
     },
     {
@@ -264,8 +264,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T14:17:07.360181+00:00",
-        "duration_ms": 125.73
+        "checked_at": "2026-12-23T20:09:45.367640+00:00",
+        "duration_ms": 52.92
       }
     },
     {
@@ -278,8 +278,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-23T14:17:07.363989+00:00",
-        "duration_ms": 259.97
+        "checked_at": "2026-12-23T20:09:45.373815+00:00",
+        "duration_ms": 251.67
       }
     },
     {
@@ -292,8 +292,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T14:17:07.366508+00:00",
-        "duration_ms": 109.42
+        "checked_at": "2026-12-23T20:09:45.377874+00:00",
+        "duration_ms": 127.86
       }
     },
     {
@@ -306,8 +306,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T14:17:07.370732+00:00",
-        "duration_ms": 151.21
+        "checked_at": "2026-12-23T20:09:45.384228+00:00",
+        "duration_ms": 110.56
       }
     }
   ],
@@ -318,11 +318,11 @@
       "key": "latency",
       "kind": "latency",
       "severity": "warning",
-      "message": "7407 ms · 기준 3000 ms",
+      "message": "4072 ms · 기준 3000 ms",
       "opened_at": "2026-12-23T06:30:00.718073+00:00",
-      "last_seen_at": "2026-12-23T14:17:07.300513+00:00",
+      "last_seen_at": "2026-12-23T20:09:45.290325+00:00",
       "resolved_at": null,
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "id": 13,
@@ -332,9 +332,9 @@
       "severity": "error",
       "message": "변경 8개 · 추가 필드는 정보로만 표시",
       "opened_at": "2026-12-17T23:51:31.127911+00:00",
-      "last_seen_at": "2026-12-23T14:17:07.327106+00:00",
+      "last_seen_at": "2026-12-23T20:09:45.329032+00:00",
       "resolved_at": null,
-      "occurrences": 25
+      "occurrences": 26
     },
     {
       "id": 62,
@@ -344,21 +344,21 @@
       "severity": "error",
       "message": "기대 JSON array 형식과 다르거나 해석할 수 없습니다.",
       "opened_at": "2026-11-16T07:38:01.013721+00:00",
-      "last_seen_at": "2026-12-23T14:17:07.363989+00:00",
+      "last_seen_at": "2026-12-23T20:09:45.373815+00:00",
       "resolved_at": null,
-      "occurrences": 116
+      "occurrences": 117
     }
   ],
   "ai_latest": {
-    "date": "2026-12-23",
-    "item_id": "langchain-ai/langgraph:493363952",
-    "created_at": "2026-12-22T19:37:15.268127+00:00",
+    "date": "2026-12-24",
+    "item_id": "langchain-ai/langgraph:493344680",
+    "created_at": "2026-12-23T20:09:45.389053+00:00",
     "kind": "release",
     "label": "관심 저장소의 공식 릴리스",
-    "title": "LangGraph · langgraph==1.3.6",
+    "title": "LangGraph · langgraph-checkpoint==4.4.2",
     "technology": "LangGraph",
-    "official_published_at": "2026-12-22T18:54:43Z",
-    "collected_at": "2026-12-22T19:37:15.268127+00:00",
+    "official_published_at": "2026-12-22T18:40:04Z",
+    "collected_at": "2026-12-23T20:09:45.389053+00:00",
     "what": "상태와 분기를 가진 LLM 작업 흐름을 그래프로 구성하는 도구입니다.",
     "why_for_you": "국보 RAG에서 검색·생성·인용 확인·실패 대응을 분리한 경험과 연결해 이해할 수 있습니다.",
     "flow": [
@@ -367,15 +367,15 @@
       "검증·분기",
       "최종 응답"
     ],
-    "release_excerpt": "Changes since 1.3.5 * release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290) * feat(langgraph): let TranscriptChannel give each entry its search text (#10282) * fix(langgraph): keep a thread's messages when its channel changes to or from TranscriptChannel (#10221)",
+    "release_excerpt": "Changes since checkpoint==4.4.1 * release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290) * feat(langgraph): let TranscriptChannel give each entry its search text (#10282)",
     "facts": [
       {
         "label": "공식 발표일",
-        "value": "2026-12-22T18:54:43Z"
+        "value": "2026-12-22T18:40:04Z"
       },
       {
         "label": "버전",
-        "value": "1.3.6"
+        "value": "checkpoint==4.4.2"
       },
       {
         "label": "저장소",
@@ -390,7 +390,7 @@
     "sources": [
       {
         "title": "공식 릴리스 또는 프로젝트 원문",
-        "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.6"
+        "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.2"
       },
       {
         "title": "공식 저장소",
@@ -411,6 +411,67 @@
     "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
   },
   "ai_archive": [
+    {
+      "date": "2026-12-24",
+      "item_id": "langchain-ai/langgraph:493344680",
+      "created_at": "2026-12-23T20:09:45.389053+00:00",
+      "kind": "release",
+      "label": "관심 저장소의 공식 릴리스",
+      "title": "LangGraph · langgraph-checkpoint==4.4.2",
+      "technology": "LangGraph",
+      "official_published_at": "2026-12-22T18:40:04Z",
+      "collected_at": "2026-12-23T20:09:45.389053+00:00",
+      "what": "상태와 분기를 가진 LLM 작업 흐름을 그래프로 구성하는 도구입니다.",
+      "why_for_you": "국보 RAG에서 검색·생성·인용 확인·실패 대응을 분리한 경험과 연결해 이해할 수 있습니다.",
+      "flow": [
+        "상태 입력",
+        "검색·도구 노드",
+        "검증·분기",
+        "최종 응답"
+      ],
+      "release_excerpt": "Changes since checkpoint==4.4.1 * release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290) * feat(langgraph): let TranscriptChannel give each entry its search text (#10282)",
+      "facts": [
+        {
+          "label": "공식 발표일",
+          "value": "2026-12-22T18:40:04Z"
+        },
+        {
+          "label": "버전",
+          "value": "checkpoint==4.4.2"
+        },
+        {
+          "label": "저장소",
+          "value": "langchain-ai/langgraph"
+        }
+      ],
+      "limits": [
+        "그래프를 썼다는 이유만으로 에이전트의 정확성이 높아지는 것은 아닙니다.",
+        "반복 횟수·실패 경로·비용·권한을 별도로 평가해야 합니다."
+      ],
+      "question": "검색 결과가 부족할 때 재검색과 답변 거절 중 어느 경로를 선택할까요?",
+      "sources": [
+        {
+          "title": "공식 릴리스 또는 프로젝트 원문",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.2"
+        },
+        {
+          "title": "공식 저장소",
+          "url": "https://github.com/langchain-ai/langgraph"
+        }
+      ],
+      "exercise": {
+        "title": "오늘의 10분 실습 · 모델 다운로드 없이 시작",
+        "steps": [
+          "공식 원문에서 지원 환경·호환성 변경 한 가지를 찾습니다.",
+          "내 프로젝트에 적용할 가설과 비교 기준을 한 문장씩 적습니다.",
+          "변경 전후에 같은 입력을 넣는 평가 항목 3개를 작성합니다."
+        ],
+        "output": "확인한 사실 1개 · 아직 확인하지 못한 점 1개 · 다음 실험 1개"
+      },
+      "composition": "공식 메타데이터 + 사전 작성한 한국어 기술 설명으로 자동 구성합니다. LLM이 릴리스를 검증하거나 모델 성능을 평가한 결과가 아닙니다.",
+      "fetch_errors": [],
+      "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
+    },
     {
       "date": "2026-12-23",
       "item_id": "langchain-ai/langgraph:493363952",
@@ -2865,9 +2926,9 @@
   "portfolio": {
     "schema_version": 1,
     "source_repository": "0Ju12/0Ju12.github.io",
-    "source_sha": "f85d8811f96290ae148cab877c1c58fd95ee6028",
-    "source_updated_at": "2026-12-20T22:37:51Z",
-    "synced_at": "2026-12-20T23:49:08.630314+00:00",
+    "source_sha": "8040102295b688d791d37ef17160e87222241005",
+    "source_updated_at": "2026-12-23T19:54:39Z",
+    "synced_at": "2026-12-23T20:09:40.403961+00:00",
     "links": {
       "preparation": "https://0ju12.github.io/study/index.html",
       "study": "https://0ju12.github.io/study/index.html#/notes",
