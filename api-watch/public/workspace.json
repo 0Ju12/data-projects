@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_check_at": "2026-12-24T07:51:06.179576+00:00",
+  "last_check_at": "2026-12-24T15:54:30.908557+00:00",
   "targets": [
     {
       "slug": "air-quality",
@@ -12,8 +12,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-24T07:51:06.063267+00:00",
-        "duration_ms": 633.06
+        "checked_at": "2026-12-24T15:54:30.786744+00:00",
+        "duration_ms": 832.98
       }
     },
     {
@@ -26,8 +26,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-24T07:51:06.069992+00:00",
-        "duration_ms": 48.62
+        "checked_at": "2026-12-24T15:54:30.791133+00:00",
+        "duration_ms": 167.91
       }
     },
     {
@@ -40,8 +40,8 @@
       },
       "last_run": {
         "status": "warning",
-        "checked_at": "2026-12-24T07:51:06.073448+00:00",
-        "duration_ms": 11380.88
+        "checked_at": "2026-12-24T15:54:30.794451+00:00",
+        "duration_ms": 8698.88
       }
     },
     {
@@ -54,8 +54,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-24T07:51:06.077999+00:00",
-        "duration_ms": 554.41
+        "checked_at": "2026-12-24T15:54:30.800081+00:00",
+        "duration_ms": 414.01
       }
     },
     {
@@ -68,8 +68,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-24T07:51:06.080368+00:00",
-        "duration_ms": 523.98
+        "checked_at": "2026-12-24T15:54:30.802509+00:00",
+        "duration_ms": 482.79
       }
     },
     {
@@ -82,8 +82,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-24T07:51:06.083101+00:00",
-        "duration_ms": 96.48
+        "checked_at": "2026-12-24T15:54:30.806139+00:00",
+        "duration_ms": 286.82
       }
     },
     {
@@ -96,8 +96,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-24T07:51:06.085924+00:00",
-        "duration_ms": 2075.42
+        "checked_at": "2026-12-24T15:54:30.808936+00:00",
+        "duration_ms": 1884.93
       }
     },
     {
@@ -110,8 +110,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-24T07:51:06.088519+00:00",
-        "duration_ms": 227.59
+        "checked_at": "2026-12-24T15:54:30.812391+00:00",
+        "duration_ms": 313.49
       }
     },
     {
@@ -124,8 +124,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-24T07:51:06.091843+00:00",
-        "duration_ms": 143.28
+        "checked_at": "2026-12-24T15:54:30.816462+00:00",
+        "duration_ms": 198.85
       }
     },
     {
@@ -138,8 +138,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-24T07:51:06.095590+00:00",
-        "duration_ms": 105.89
+        "checked_at": "2026-12-24T15:54:30.821849+00:00",
+        "duration_ms": 123.13
       }
     },
     {
@@ -152,8 +152,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-24T07:51:06.098654+00:00",
-        "duration_ms": 619.09
+        "checked_at": "2026-12-24T15:54:30.825281+00:00",
+        "duration_ms": 635.11
       }
     },
     {
@@ -166,8 +166,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-24T07:51:06.101068+00:00",
-        "duration_ms": 355.86
+        "checked_at": "2026-12-24T15:54:30.828338+00:00",
+        "duration_ms": 465.41
       }
     },
     {
@@ -180,8 +180,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-24T07:51:06.103869+00:00",
-        "duration_ms": 1173.58
+        "checked_at": "2026-12-24T15:54:30.831451+00:00",
+        "duration_ms": 207.27
       }
     },
     {
@@ -194,8 +194,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-24T07:51:06.106123+00:00",
-        "duration_ms": 25.32
+        "checked_at": "2026-12-24T15:54:30.834436+00:00",
+        "duration_ms": 37.88
       }
     },
     {
@@ -208,8 +208,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-24T07:51:06.110683+00:00",
-        "duration_ms": 1838.67
+        "checked_at": "2026-12-24T15:54:30.840377+00:00",
+        "duration_ms": 1371.75
       }
     },
     {
@@ -222,8 +222,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-24T07:51:06.113571+00:00",
-        "duration_ms": 276.6
+        "checked_at": "2026-12-24T15:54:30.843296+00:00",
+        "duration_ms": 275.77
       }
     },
     {
@@ -236,8 +236,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-24T07:51:06.119926+00:00",
-        "duration_ms": 130.28
+        "checked_at": "2026-12-24T15:54:30.846302+00:00",
+        "duration_ms": 148.55
       }
     },
     {
@@ -250,8 +250,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-24T07:51:06.149218+00:00",
-        "duration_ms": 45.93
+        "checked_at": "2026-12-24T15:54:30.868744+00:00",
+        "duration_ms": 81.42
       }
     },
     {
@@ -264,8 +264,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-24T07:51:06.161600+00:00",
-        "duration_ms": 15.36
+        "checked_at": "2026-12-24T15:54:30.886518+00:00",
+        "duration_ms": 44.53
       }
     },
     {
@@ -278,8 +278,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-24T07:51:06.168194+00:00",
-        "duration_ms": 185.59
+        "checked_at": "2026-12-24T15:54:30.895055+00:00",
+        "duration_ms": 169.68
       }
     },
     {
@@ -292,8 +292,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-24T07:51:06.172244+00:00",
-        "duration_ms": 38.02
+        "checked_at": "2026-12-24T15:54:30.899442+00:00",
+        "duration_ms": 65.45
       }
     },
     {
@@ -306,59 +306,59 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-24T07:51:06.179576+00:00",
-        "duration_ms": 86.85
+        "checked_at": "2026-12-24T15:54:30.908557+00:00",
+        "duration_ms": 73.18
       }
     }
   ],
   "incidents": [
     {
-      "id": 63,
+      "id": 1,
       "target": "crossref",
       "key": "latency",
       "kind": "latency",
       "severity": "warning",
-      "message": "11381 ms · 기준 3000 ms",
+      "message": "8699 ms · 기준 3000 ms",
       "opened_at": "2026-12-24T07:51:06.073448+00:00",
-      "last_seen_at": "2026-12-24T07:51:06.073448+00:00",
+      "last_seen_at": "2026-12-24T15:54:30.794451+00:00",
       "resolved_at": null,
-      "occurrences": 1
+      "occurrences": 2
     },
     {
-      "id": 13,
+      "id": 14,
       "target": "npm-typescript",
       "key": "schema-drift",
       "kind": "schema",
       "severity": "error",
       "message": "변경 8개 · 추가 필드는 정보로만 표시",
       "opened_at": "2026-12-17T23:51:31.127911+00:00",
-      "last_seen_at": "2026-12-24T07:51:06.106123+00:00",
+      "last_seen_at": "2026-12-24T15:54:30.834436+00:00",
       "resolved_at": null,
-      "occurrences": 28
+      "occurrences": 29
     },
     {
-      "id": 62,
+      "id": 63,
       "target": "rest-countries",
       "key": "json",
       "kind": "format",
       "severity": "error",
       "message": "기대 JSON array 형식과 다르거나 해석할 수 없습니다.",
       "opened_at": "2026-11-16T07:38:01.013721+00:00",
-      "last_seen_at": "2026-12-24T07:51:06.168194+00:00",
+      "last_seen_at": "2026-12-24T15:54:30.895055+00:00",
       "resolved_at": null,
-      "occurrences": 119
+      "occurrences": 120
     }
   ],
   "ai_latest": {
-    "date": "2026-12-24",
-    "item_id": "langchain-ai/langgraph:493344680",
-    "created_at": "2026-12-23T20:09:45.389053+00:00",
+    "date": "2026-12-25",
+    "item_id": "langchain-ai/langgraph:488144049",
+    "created_at": "2026-12-24T15:54:30.913309+00:00",
     "kind": "release",
     "label": "관심 저장소의 공식 릴리스",
-    "title": "LangGraph · langgraph-checkpoint==4.4.2",
+    "title": "LangGraph · langgraph-prebuilt==1.2.0",
     "technology": "LangGraph",
-    "official_published_at": "2026-12-22T18:40:04Z",
-    "collected_at": "2026-12-23T20:09:45.389053+00:00",
+    "official_published_at": "2026-12-18T16:06:58Z",
+    "collected_at": "2026-12-24T15:54:30.913309+00:00",
     "what": "상태와 분기를 가진 LLM 작업 흐름을 그래프로 구성하는 도구입니다.",
     "why_for_you": "국보 RAG에서 검색·생성·인용 확인·실패 대응을 분리한 경험과 연결해 이해할 수 있습니다.",
     "flow": [
@@ -367,15 +367,15 @@
       "검증·분기",
       "최종 응답"
     ],
-    "release_excerpt": "Changes since checkpoint==4.4.1 * release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290) * feat(langgraph): let TranscriptChannel give each entry its search text (#10282)",
+    "release_excerpt": "Changes since prebuilt==1.1.3 * release(prebuilt): 1.2.0, langgraph 1.3.5 (#10228) * feat(prebuilt): name the tool call in the config ToolNode runs a tool with (#10192) * release(langgraph): 1.3.4 (#10208) * release(checkpoint): 4.4.1 (#10207) * release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (#10136) * chore(deps-dev): bump ty from 0.0.95 to 1.2.0 in /libs/prebuilt in the ty group across 1 directory (#10046) * release(langgraph): 1.3.3 (#10141) * chore(deps): bump langsmith to 0.16.12 to drop orjson from ",
     "facts": [
       {
         "label": "공식 발표일",
-        "value": "2026-12-22T18:40:04Z"
+        "value": "2026-12-18T16:06:58Z"
       },
       {
         "label": "버전",
-        "value": "checkpoint==4.4.2"
+        "value": "prebuilt==1.2.0"
       },
       {
         "label": "저장소",
@@ -390,7 +390,7 @@
     "sources": [
       {
         "title": "공식 릴리스 또는 프로젝트 원문",
-        "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.2"
+        "url": "https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0"
       },
       {
         "title": "공식 저장소",
@@ -411,6 +411,67 @@
     "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
   },
   "ai_archive": [
+    {
+      "date": "2026-12-25",
+      "item_id": "langchain-ai/langgraph:488144049",
+      "created_at": "2026-12-24T15:54:30.913309+00:00",
+      "kind": "release",
+      "label": "관심 저장소의 공식 릴리스",
+      "title": "LangGraph · langgraph-prebuilt==1.2.0",
+      "technology": "LangGraph",
+      "official_published_at": "2026-12-18T16:06:58Z",
+      "collected_at": "2026-12-24T15:54:30.913309+00:00",
+      "what": "상태와 분기를 가진 LLM 작업 흐름을 그래프로 구성하는 도구입니다.",
+      "why_for_you": "국보 RAG에서 검색·생성·인용 확인·실패 대응을 분리한 경험과 연결해 이해할 수 있습니다.",
+      "flow": [
+        "상태 입력",
+        "검색·도구 노드",
+        "검증·분기",
+        "최종 응답"
+      ],
+      "release_excerpt": "Changes since prebuilt==1.1.3 * release(prebuilt): 1.2.0, langgraph 1.3.5 (#10228) * feat(prebuilt): name the tool call in the config ToolNode runs a tool with (#10192) * release(langgraph): 1.3.4 (#10208) * release(checkpoint): 4.4.1 (#10207) * release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (#10136) * chore(deps-dev): bump ty from 0.0.95 to 1.2.0 in /libs/prebuilt in the ty group across 1 directory (#10046) * release(langgraph): 1.3.3 (#10141) * chore(deps): bump langsmith to 0.16.12 to drop orjson from ",
+      "facts": [
+        {
+          "label": "공식 발표일",
+          "value": "2026-12-18T16:06:58Z"
+        },
+        {
+          "label": "버전",
+          "value": "prebuilt==1.2.0"
+        },
+        {
+          "label": "저장소",
+          "value": "langchain-ai/langgraph"
+        }
+      ],
+      "limits": [
+        "그래프를 썼다는 이유만으로 에이전트의 정확성이 높아지는 것은 아닙니다.",
+        "반복 횟수·실패 경로·비용·권한을 별도로 평가해야 합니다."
+      ],
+      "question": "검색 결과가 부족할 때 재검색과 답변 거절 중 어느 경로를 선택할까요?",
+      "sources": [
+        {
+          "title": "공식 릴리스 또는 프로젝트 원문",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0"
+        },
+        {
+          "title": "공식 저장소",
+          "url": "https://github.com/langchain-ai/langgraph"
+        }
+      ],
+      "exercise": {
+        "title": "오늘의 10분 실습 · 모델 다운로드 없이 시작",
+        "steps": [
+          "공식 원문에서 지원 환경·호환성 변경 한 가지를 찾습니다.",
+          "내 프로젝트에 적용할 가설과 비교 기준을 한 문장씩 적습니다.",
+          "변경 전후에 같은 입력을 넣는 평가 항목 3개를 작성합니다."
+        ],
+        "output": "확인한 사실 1개 · 아직 확인하지 못한 점 1개 · 다음 실험 1개"
+      },
+      "composition": "공식 메타데이터 + 사전 작성한 한국어 기술 설명으로 자동 구성합니다. LLM이 릴리스를 검증하거나 모델 성능을 평가한 결과가 아닙니다.",
+      "fetch_errors": [],
+      "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
+    },
     {
       "date": "2026-12-24",
       "item_id": "langchain-ai/langgraph:493344680",
