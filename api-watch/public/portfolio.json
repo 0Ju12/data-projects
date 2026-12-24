@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "source_repository": "0Ju12/0Ju12.github.io",
-  "source_sha": "8040102295b688d791d37ef17160e87222241005",
-  "source_updated_at": "2026-12-23T19:54:39Z",
-  "synced_at": "2026-12-23T20:09:40.403961+00:00",
+  "source_sha": "157724bb2b423fc3d08e4c4f0e6733afe15913a1",
+  "source_updated_at": "2026-12-23T23:19:29Z",
+  "synced_at": "2026-12-24T00:45:30.818737+00:00",
   "links": {
     "preparation": "https://0ju12.github.io/study/index.html",
     "study": "https://0ju12.github.io/study/index.html#/notes",
@@ -199,6 +199,15 @@
     }
   ],
   "learning_notes": [
+    {
+      "id": "2026-12-ai-trend-33-bigquery-recommendation-hub",
+      "title": "12/16 BigQuery 대화형 분석 '추천 허브' 정식 출시 — 에이전트 설정을 고치자는 제안이 사용 기록에서 나올 때, 데이터 팀이 리뷰할 것",
+      "summary": "BigQuery 대화형 분석 에이전트 편집기에 '추천 허브'가 정식(GA)으로 들어왔습니다. 에이전트 설정과 사용 기록을 분석해 지시문·지식 소스·검증된 쿼리·용어집을 고치자고 제안하고, 사람이 하나씩 수락합니다. 같은 날 예측 결과 평가 함수 ML.METRICS도 미리보기로 붙었습니다. 제안을 코드 리뷰처럼 다루려면 무엇이 필요한지 정리했습니다.",
+      "date": "2026-12-24",
+      "episode": 33,
+      "url": "https://0ju12.github.io/posts/2026-12-ai-trend-33-bigquery-recommendation-hub.html",
+      "label": "내 포트폴리오의 AI 기술 정리 · 공식 신규 발표와 구분"
+    },
     {
       "id": "2026-12-ai-trend-32-interoperable-context",
       "title": "12/7 'Interoperable Context' 공동 서한 — OpenAI·Microsoft·NVIDIA·Notion, 에이전트가 쓰는 지식·스킬·지시문을 어느 에이전트에서든 쓰게 하자는 약속과 데이터 팀의 몫",

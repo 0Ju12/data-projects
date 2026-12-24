@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_check_at": "2026-12-23T20:09:45.384228+00:00",
+  "last_check_at": "2026-12-24T00:45:34.136791+00:00",
   "targets": [
     {
       "slug": "air-quality",
@@ -12,8 +12,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T20:09:45.281855+00:00",
-        "duration_ms": 433.0
+        "checked_at": "2026-12-24T00:45:34.046042+00:00",
+        "duration_ms": 477.39
       }
     },
     {
@@ -26,8 +26,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T20:09:45.287027+00:00",
-        "duration_ms": 87.21
+        "checked_at": "2026-12-24T00:45:34.050596+00:00",
+        "duration_ms": 123.26
       }
     },
     {
@@ -39,9 +39,9 @@
         "docs": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/"
       },
       "last_run": {
-        "status": "warning",
-        "checked_at": "2026-12-23T20:09:45.290325+00:00",
-        "duration_ms": 4072.48
+        "status": "healthy",
+        "checked_at": "2026-12-24T00:45:34.053972+00:00",
+        "duration_ms": 2558.59
       }
     },
     {
@@ -54,8 +54,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T20:09:45.294814+00:00",
-        "duration_ms": 350.02
+        "checked_at": "2026-12-24T00:45:34.057233+00:00",
+        "duration_ms": 587.69
       }
     },
     {
@@ -68,8 +68,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T20:09:45.297861+00:00",
-        "duration_ms": 326.79
+        "checked_at": "2026-12-24T00:45:34.059818+00:00",
+        "duration_ms": 417.42
       }
     },
     {
@@ -82,8 +82,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T20:09:45.304086+00:00",
-        "duration_ms": 169.83
+        "checked_at": "2026-12-24T00:45:34.062719+00:00",
+        "duration_ms": 134.23
       }
     },
     {
@@ -96,8 +96,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T20:09:45.307201+00:00",
-        "duration_ms": 508.5
+        "checked_at": "2026-12-24T00:45:34.065832+00:00",
+        "duration_ms": 1489.05
       }
     },
     {
@@ -110,8 +110,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T20:09:45.310138+00:00",
-        "duration_ms": 178.7
+        "checked_at": "2026-12-24T00:45:34.068848+00:00",
+        "duration_ms": 239.84
       }
     },
     {
@@ -124,8 +124,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T20:09:45.313730+00:00",
-        "duration_ms": 131.88
+        "checked_at": "2026-12-24T00:45:34.072249+00:00",
+        "duration_ms": 212.98
       }
     },
     {
@@ -138,8 +138,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T20:09:45.317615+00:00",
-        "duration_ms": 55.94
+        "checked_at": "2026-12-24T00:45:34.075731+00:00",
+        "duration_ms": 105.34
       }
     },
     {
@@ -152,8 +152,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T20:09:45.320889+00:00",
-        "duration_ms": 432.71
+        "checked_at": "2026-12-24T00:45:34.078654+00:00",
+        "duration_ms": 516.84
       }
     },
     {
@@ -166,8 +166,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T20:09:45.323725+00:00",
-        "duration_ms": 421.03
+        "checked_at": "2026-12-24T00:45:34.081138+00:00",
+        "duration_ms": 415.25
       }
     },
     {
@@ -180,8 +180,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T20:09:45.326542+00:00",
-        "duration_ms": 172.36
+        "checked_at": "2026-12-24T00:45:34.084007+00:00",
+        "duration_ms": 220.13
       }
     },
     {
@@ -194,8 +194,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-23T20:09:45.329032+00:00",
-        "duration_ms": 45.97
+        "checked_at": "2026-12-24T00:45:34.086639+00:00",
+        "duration_ms": 38.92
       }
     },
     {
@@ -208,8 +208,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T20:09:45.333534+00:00",
-        "duration_ms": 817.03
+        "checked_at": "2026-12-24T00:45:34.093833+00:00",
+        "duration_ms": 448.23
       }
     },
     {
@@ -222,8 +222,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T20:09:45.339366+00:00",
-        "duration_ms": 112.01
+        "checked_at": "2026-12-24T00:45:34.096691+00:00",
+        "duration_ms": 222.92
       }
     },
     {
@@ -236,8 +236,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T20:09:45.342563+00:00",
-        "duration_ms": 105.48
+        "checked_at": "2026-12-24T00:45:34.099654+00:00",
+        "duration_ms": 129.1
       }
     },
     {
@@ -250,8 +250,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T20:09:45.356658+00:00",
-        "duration_ms": 79.82
+        "checked_at": "2026-12-24T00:45:34.109884+00:00",
+        "duration_ms": 130.43
       }
     },
     {
@@ -264,8 +264,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T20:09:45.367640+00:00",
-        "duration_ms": 52.92
+        "checked_at": "2026-12-24T00:45:34.122171+00:00",
+        "duration_ms": 107.74
       }
     },
     {
@@ -278,8 +278,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-23T20:09:45.373815+00:00",
-        "duration_ms": 251.67
+        "checked_at": "2026-12-24T00:45:34.127311+00:00",
+        "duration_ms": 223.38
       }
     },
     {
@@ -292,8 +292,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T20:09:45.377874+00:00",
-        "duration_ms": 127.86
+        "checked_at": "2026-12-24T00:45:34.131386+00:00",
+        "duration_ms": 143.48
       }
     },
     {
@@ -306,24 +306,12 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-23T20:09:45.384228+00:00",
-        "duration_ms": 110.56
+        "checked_at": "2026-12-24T00:45:34.136791+00:00",
+        "duration_ms": 194.78
       }
     }
   ],
   "incidents": [
-    {
-      "id": 2,
-      "target": "crossref",
-      "key": "latency",
-      "kind": "latency",
-      "severity": "warning",
-      "message": "4072 ms · 기준 3000 ms",
-      "opened_at": "2026-12-23T06:30:00.718073+00:00",
-      "last_seen_at": "2026-12-23T20:09:45.290325+00:00",
-      "resolved_at": null,
-      "occurrences": 3
-    },
     {
       "id": 13,
       "target": "npm-typescript",
@@ -332,9 +320,9 @@
       "severity": "error",
       "message": "변경 8개 · 추가 필드는 정보로만 표시",
       "opened_at": "2026-12-17T23:51:31.127911+00:00",
-      "last_seen_at": "2026-12-23T20:09:45.329032+00:00",
+      "last_seen_at": "2026-12-24T00:45:34.086639+00:00",
       "resolved_at": null,
-      "occurrences": 26
+      "occurrences": 27
     },
     {
       "id": 62,
@@ -344,9 +332,9 @@
       "severity": "error",
       "message": "기대 JSON array 형식과 다르거나 해석할 수 없습니다.",
       "opened_at": "2026-11-16T07:38:01.013721+00:00",
-      "last_seen_at": "2026-12-23T20:09:45.373815+00:00",
+      "last_seen_at": "2026-12-24T00:45:34.127311+00:00",
       "resolved_at": null,
-      "occurrences": 117
+      "occurrences": 118
     }
   ],
   "ai_latest": {
@@ -2926,9 +2914,9 @@
   "portfolio": {
     "schema_version": 1,
     "source_repository": "0Ju12/0Ju12.github.io",
-    "source_sha": "8040102295b688d791d37ef17160e87222241005",
-    "source_updated_at": "2026-12-23T19:54:39Z",
-    "synced_at": "2026-12-23T20:09:40.403961+00:00",
+    "source_sha": "157724bb2b423fc3d08e4c4f0e6733afe15913a1",
+    "source_updated_at": "2026-12-23T23:19:29Z",
+    "synced_at": "2026-12-24T00:45:30.818737+00:00",
     "links": {
       "preparation": "https://0ju12.github.io/study/index.html",
       "study": "https://0ju12.github.io/study/index.html#/notes",
@@ -3124,6 +3112,15 @@
       }
     ],
     "learning_notes": [
+      {
+        "id": "2026-12-ai-trend-33-bigquery-recommendation-hub",
+        "title": "12/16 BigQuery 대화형 분석 '추천 허브' 정식 출시 — 에이전트 설정을 고치자는 제안이 사용 기록에서 나올 때, 데이터 팀이 리뷰할 것",
+        "summary": "BigQuery 대화형 분석 에이전트 편집기에 '추천 허브'가 정식(GA)으로 들어왔습니다. 에이전트 설정과 사용 기록을 분석해 지시문·지식 소스·검증된 쿼리·용어집을 고치자고 제안하고, 사람이 하나씩 수락합니다. 같은 날 예측 결과 평가 함수 ML.METRICS도 미리보기로 붙었습니다. 제안을 코드 리뷰처럼 다루려면 무엇이 필요한지 정리했습니다.",
+        "date": "2026-12-24",
+        "episode": 33,
+        "url": "https://0ju12.github.io/posts/2026-12-ai-trend-33-bigquery-recommendation-hub.html",
+        "label": "내 포트폴리오의 AI 기술 정리 · 공식 신규 발표와 구분"
+      },
       {
         "id": "2026-12-ai-trend-32-interoperable-context",
         "title": "12/7 'Interoperable Context' 공동 서한 — OpenAI·Microsoft·NVIDIA·Notion, 에이전트가 쓰는 지식·스킬·지시문을 어느 에이전트에서든 쓰게 하자는 약속과 데이터 팀의 몫",
