@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_check_at": "2026-12-27T13:55:35.697334+00:00",
+  "last_check_at": "2026-12-27T19:06:39.599045+00:00",
   "targets": [
     {
       "slug": "air-quality",
@@ -12,8 +12,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-27T13:55:35.595526+00:00",
-        "duration_ms": 586.09
+        "checked_at": "2026-12-27T19:06:39.527179+00:00",
+        "duration_ms": 511.67
       }
     },
     {
@@ -26,8 +26,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-27T13:55:35.599667+00:00",
-        "duration_ms": 167.08
+        "checked_at": "2026-12-27T19:06:39.530178+00:00",
+        "duration_ms": 92.68
       }
     },
     {
@@ -39,9 +39,9 @@
         "docs": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/"
       },
       "last_run": {
-        "status": "warning",
-        "checked_at": "2026-12-27T13:55:35.602780+00:00",
-        "duration_ms": 3463.42
+        "status": "healthy",
+        "checked_at": "2026-12-27T19:06:39.532383+00:00",
+        "duration_ms": 1875.29
       }
     },
     {
@@ -54,8 +54,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-27T13:55:35.607162+00:00",
-        "duration_ms": 501.9
+        "checked_at": "2026-12-27T19:06:39.535373+00:00",
+        "duration_ms": 469.9
       }
     },
     {
@@ -68,8 +68,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-27T13:55:35.609494+00:00",
-        "duration_ms": 432.94
+        "checked_at": "2026-12-27T19:06:39.537177+00:00",
+        "duration_ms": 349.76
       }
     },
     {
@@ -82,8 +82,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-27T13:55:35.612269+00:00",
-        "duration_ms": 256.08
+        "checked_at": "2026-12-27T19:06:39.539223+00:00",
+        "duration_ms": 231.82
       }
     },
     {
@@ -96,8 +96,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-27T13:55:35.615030+00:00",
-        "duration_ms": 1618.99
+        "checked_at": "2026-12-27T19:06:39.541116+00:00",
+        "duration_ms": 1763.87
       }
     },
     {
@@ -110,8 +110,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-27T13:55:35.617586+00:00",
-        "duration_ms": 284.43
+        "checked_at": "2026-12-27T19:06:39.543541+00:00",
+        "duration_ms": 246.1
       }
     },
     {
@@ -124,8 +124,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-27T13:55:35.620708+00:00",
-        "duration_ms": 111.6
+        "checked_at": "2026-12-27T19:06:39.545872+00:00",
+        "duration_ms": 181.89
       }
     },
     {
@@ -138,8 +138,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-27T13:55:35.624594+00:00",
-        "duration_ms": 119.1
+        "checked_at": "2026-12-27T19:06:39.548608+00:00",
+        "duration_ms": 109.25
       }
     },
     {
@@ -152,8 +152,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-27T13:55:35.627577+00:00",
-        "duration_ms": 587.01
+        "checked_at": "2026-12-27T19:06:39.550522+00:00",
+        "duration_ms": 495.59
       }
     },
     {
@@ -166,8 +166,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-27T13:55:35.629991+00:00",
-        "duration_ms": 504.62
+        "checked_at": "2026-12-27T19:06:39.554833+00:00",
+        "duration_ms": 358.79
       }
     },
     {
@@ -180,8 +180,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-27T13:55:35.632889+00:00",
-        "duration_ms": 239.7
+        "checked_at": "2026-12-27T19:06:39.556694+00:00",
+        "duration_ms": 193.41
       }
     },
     {
@@ -194,8 +194,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-27T13:55:35.635094+00:00",
-        "duration_ms": 75.77
+        "checked_at": "2026-12-27T19:06:39.558566+00:00",
+        "duration_ms": 39.3
       }
     },
     {
@@ -208,8 +208,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-27T13:55:35.639679+00:00",
-        "duration_ms": 325.93
+        "checked_at": "2026-12-27T19:06:39.561972+00:00",
+        "duration_ms": 2454.54
       }
     },
     {
@@ -222,8 +222,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-27T13:55:35.642205+00:00",
-        "duration_ms": 269.87
+        "checked_at": "2026-12-27T19:06:39.564308+00:00",
+        "duration_ms": 188.86
       }
     },
     {
@@ -236,8 +236,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-27T13:55:35.644896+00:00",
-        "duration_ms": 153.91
+        "checked_at": "2026-12-27T19:06:39.566131+00:00",
+        "duration_ms": 104.59
       }
     },
     {
@@ -250,8 +250,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-27T13:55:35.668535+00:00",
-        "duration_ms": 168.03
+        "checked_at": "2026-12-27T19:06:39.575380+00:00",
+        "duration_ms": 84.74
       }
     },
     {
@@ -264,8 +264,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-27T13:55:35.680715+00:00",
-        "duration_ms": 124.7
+        "checked_at": "2026-12-27T19:06:39.586988+00:00",
+        "duration_ms": 81.51
       }
     },
     {
@@ -278,8 +278,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-27T13:55:35.686978+00:00",
-        "duration_ms": 255.45
+        "checked_at": "2026-12-27T19:06:39.591782+00:00",
+        "duration_ms": 183.07
       }
     },
     {
@@ -292,8 +292,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-27T13:55:35.690893+00:00",
-        "duration_ms": 167.65
+        "checked_at": "2026-12-27T19:06:39.594572+00:00",
+        "duration_ms": 104.77
       }
     },
     {
@@ -306,24 +306,12 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-27T13:55:35.697334+00:00",
-        "duration_ms": 146.7
+        "checked_at": "2026-12-27T19:06:39.599045+00:00",
+        "duration_ms": 160.52
       }
     }
   ],
   "incidents": [
-    {
-      "id": 1,
-      "target": "crossref",
-      "key": "latency",
-      "kind": "latency",
-      "severity": "warning",
-      "message": "3463 ms · 기준 3000 ms",
-      "opened_at": "2026-12-26T23:59:32.304302+00:00",
-      "last_seen_at": "2026-12-27T13:55:35.602780+00:00",
-      "resolved_at": null,
-      "occurrences": 3
-    },
     {
       "id": 16,
       "target": "npm-typescript",
@@ -332,9 +320,9 @@
       "severity": "error",
       "message": "변경 8개 · 추가 필드는 정보로만 표시",
       "opened_at": "2026-12-17T23:51:31.127911+00:00",
-      "last_seen_at": "2026-12-27T13:55:35.635094+00:00",
+      "last_seen_at": "2026-12-27T19:06:39.558566+00:00",
       "resolved_at": null,
-      "occurrences": 41
+      "occurrences": 42
     },
     {
       "id": 65,
@@ -344,21 +332,21 @@
       "severity": "error",
       "message": "기대 JSON array 형식과 다르거나 해석할 수 없습니다.",
       "opened_at": "2026-11-16T07:38:01.013721+00:00",
-      "last_seen_at": "2026-12-27T13:55:35.686978+00:00",
+      "last_seen_at": "2026-12-27T19:06:39.591782+00:00",
       "resolved_at": null,
-      "occurrences": 132
+      "occurrences": 133
     }
   ],
   "ai_latest": {
-    "date": "2026-12-27",
-    "item_id": "ollama/ollama:495605965",
-    "created_at": "2026-12-26T15:52:30.399056+00:00",
+    "date": "2026-12-28",
+    "item_id": "ollama/ollama:487072293",
+    "created_at": "2026-12-27T19:06:39.602322+00:00",
     "kind": "release",
     "label": "관심 저장소의 공식 릴리스",
-    "title": "Ollama · v0.40.26",
+    "title": "Ollama · v0.40.24",
     "technology": "Ollama",
-    "official_published_at": "2026-12-24T04:43:37Z",
-    "collected_at": "2026-12-26T15:52:30.399056+00:00",
+    "official_published_at": "2026-12-17T22:05:01Z",
+    "collected_at": "2026-12-27T19:06:39.602322+00:00",
     "what": "로컬 환경에서 모델을 내려받고 실행하며 API로 호출할 수 있게 돕는 도구입니다.",
     "why_for_you": "개인 RAG 기능에서 외부 모델 API와 로컬 모델의 품질·비용·실행 환경을 비교할 수 있습니다.",
     "flow": [
@@ -367,15 +355,15 @@
       "API 호출",
       "RAG·서비스 연결"
     ],
-    "release_excerpt": "## What's Changed * More reliable tool calling with Muse Glimmer 1.0 and 1.5 (#20728, #20855) * Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back (#20855) * Faster streaming of long responses through the OpenAI-compatible Responses API (#20733) * `/v1/chat/completions` no longer returns an error when an earlier tool call has empty arguments (#20595) * Fixed the macOS install script failing to launch Ollama on some systems (#16640) * Cl",
+    "release_excerpt": "## MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page. ## What's Changed * Clef 2 now runs on Windows and Linux by @dhiltgen in #20602 * `ollama launch pi` now sets up Pi through the Ollama plugin by @hoyyeva in #19798 * More reliable tool calling through the OpenAI-compatib",
     "facts": [
       {
         "label": "공식 발표일",
-        "value": "2026-12-24T04:43:37Z"
+        "value": "2026-12-17T22:05:01Z"
       },
       {
         "label": "버전",
-        "value": "v0.40.26"
+        "value": "v0.40.24"
       },
       {
         "label": "저장소",
@@ -390,7 +378,7 @@
     "sources": [
       {
         "title": "공식 릴리스 또는 프로젝트 원문",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26"
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24"
       },
       {
         "title": "공식 저장소",
@@ -411,6 +399,67 @@
     "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
   },
   "ai_archive": [
+    {
+      "date": "2026-12-28",
+      "item_id": "ollama/ollama:487072293",
+      "created_at": "2026-12-27T19:06:39.602322+00:00",
+      "kind": "release",
+      "label": "관심 저장소의 공식 릴리스",
+      "title": "Ollama · v0.40.24",
+      "technology": "Ollama",
+      "official_published_at": "2026-12-17T22:05:01Z",
+      "collected_at": "2026-12-27T19:06:39.602322+00:00",
+      "what": "로컬 환경에서 모델을 내려받고 실행하며 API로 호출할 수 있게 돕는 도구입니다.",
+      "why_for_you": "개인 RAG 기능에서 외부 모델 API와 로컬 모델의 품질·비용·실행 환경을 비교할 수 있습니다.",
+      "flow": [
+        "모델 선택",
+        "로컬 실행",
+        "API 호출",
+        "RAG·서비스 연결"
+      ],
+      "release_excerpt": "## MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page. ## What's Changed * Clef 2 now runs on Windows and Linux by @dhiltgen in #20602 * `ollama launch pi` now sets up Pi through the Ollama plugin by @hoyyeva in #19798 * More reliable tool calling through the OpenAI-compatib",
+      "facts": [
+        {
+          "label": "공식 발표일",
+          "value": "2026-12-17T22:05:01Z"
+        },
+        {
+          "label": "버전",
+          "value": "v0.40.24"
+        },
+        {
+          "label": "저장소",
+          "value": "ollama/ollama"
+        }
+      ],
+      "limits": [
+        "모델 파일 크기와 하드웨어 요구 사항을 먼저 확인해야 합니다.",
+        "로컬에서 실행된다는 사실이 모델 품질이나 데이터 보안을 자동 보장하지는 않습니다."
+      ],
+      "question": "외부 API와 로컬 모델을 같은 질문 세트로 공정하게 비교하려면 무엇을 고정해야 할까요?",
+      "sources": [
+        {
+          "title": "공식 릴리스 또는 프로젝트 원문",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24"
+        },
+        {
+          "title": "공식 저장소",
+          "url": "https://github.com/ollama/ollama"
+        }
+      ],
+      "exercise": {
+        "title": "오늘의 10분 실습 · 모델 다운로드 없이 시작",
+        "steps": [
+          "공식 원문에서 지원 환경·호환성 변경 한 가지를 찾습니다.",
+          "내 프로젝트에 적용할 가설과 비교 기준을 한 문장씩 적습니다.",
+          "변경 전후에 같은 입력을 넣는 평가 항목 3개를 작성합니다."
+        ],
+        "output": "확인한 사실 1개 · 아직 확인하지 못한 점 1개 · 다음 실험 1개"
+      },
+      "composition": "공식 메타데이터 + 사전 작성한 한국어 기술 설명으로 자동 구성합니다. LLM이 릴리스를 검증하거나 모델 성능을 평가한 결과가 아닙니다.",
+      "fetch_errors": [],
+      "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
+    },
     {
       "date": "2026-12-27",
       "item_id": "ollama/ollama:495605965",
@@ -3109,9 +3158,9 @@
   "portfolio": {
     "schema_version": 1,
     "source_repository": "0Ju12/0Ju12.github.io",
-    "source_sha": "65e6116fb33a5326b5627c952acfe9fc540c78c5",
-    "source_updated_at": "2026-12-27T09:15:36Z",
-    "synced_at": "2026-12-27T13:55:31.206649+00:00",
+    "source_sha": "806d0a6f85970d836c14b4e962eed73b8eed50c4",
+    "source_updated_at": "2026-12-27T18:02:41Z",
+    "synced_at": "2026-12-27T19:06:35.815272+00:00",
     "links": {
       "preparation": "https://0ju12.github.io/study/index.html",
       "study": "https://0ju12.github.io/study/index.html#/notes",
