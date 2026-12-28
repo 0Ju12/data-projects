@@ -105,5 +105,5 @@ flowchart LR
 pip install numpy scikit-learn matplotlib pytest
 python -m powerfc.replay  # 실전과 같은 절차를 2025년 자료로 연습 → explorer/replay.json
 python -m powerfc.run     # 기온 파일이 없으면 Open-Meteo 에서 한 번 받음
-python -m pytest -q       # 19 passed (지연값 누수, 모델 선택이 시험 구간을 보지 않는지, 매일 채점의 수집·기록·변조 검사·채점 포함)
+python -m pytest -q       # 26 passed (지연값 누수, 모델 선택이 시험 구간을 보지 않는지, 매일 채점의 수집·기록·변조 검사·채점 포함)
 ```
