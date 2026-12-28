@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_check_at": "2026-12-28T03:16:52.615922+00:00",
+  "last_check_at": "2026-12-28T12:22:12.256880+00:00",
   "targets": [
     {
       "slug": "air-quality",
@@ -12,8 +12,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T03:16:52.527468+00:00",
-        "duration_ms": 399.83
+        "checked_at": "2026-12-28T12:22:12.185046+00:00",
+        "duration_ms": 533.17
       }
     },
     {
@@ -26,8 +26,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T03:16:52.531277+00:00",
-        "duration_ms": 29.95
+        "checked_at": "2026-12-28T12:22:12.188054+00:00",
+        "duration_ms": 78.29
       }
     },
     {
@@ -39,9 +39,9 @@
         "docs": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/"
       },
       "last_run": {
-        "status": "healthy",
-        "checked_at": "2026-12-28T03:16:52.533335+00:00",
-        "duration_ms": 2952.17
+        "status": "warning",
+        "checked_at": "2026-12-28T12:22:12.190053+00:00",
+        "duration_ms": 3675.41
       }
     },
     {
@@ -54,8 +54,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T03:16:52.535137+00:00",
-        "duration_ms": 216.68
+        "checked_at": "2026-12-28T12:22:12.192613+00:00",
+        "duration_ms": 438.57
       }
     },
     {
@@ -68,8 +68,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T03:16:52.536508+00:00",
-        "duration_ms": 302.42
+        "checked_at": "2026-12-28T12:22:12.194161+00:00",
+        "duration_ms": 405.6
       }
     },
     {
@@ -82,8 +82,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T03:16:52.538394+00:00",
-        "duration_ms": 34.53
+        "checked_at": "2026-12-28T12:22:12.196523+00:00",
+        "duration_ms": 102.69
       }
     },
     {
@@ -96,8 +96,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T03:16:52.540274+00:00",
-        "duration_ms": 1743.35
+        "checked_at": "2026-12-28T12:22:12.198517+00:00",
+        "duration_ms": 1714.32
       }
     },
     {
@@ -109,9 +109,9 @@
         "docs": "https://docs.github.com/en/rest/repos/repos#get-a-repository"
       },
       "last_run": {
-        "status": "warning",
-        "checked_at": "2026-12-28T03:16:52.541916+00:00",
-        "duration_ms": 9.95
+        "status": "healthy",
+        "checked_at": "2026-12-28T12:22:12.200218+00:00",
+        "duration_ms": 328.86
       }
     },
     {
@@ -124,8 +124,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T03:16:52.544190+00:00",
-        "duration_ms": 82.02
+        "checked_at": "2026-12-28T12:22:12.202497+00:00",
+        "duration_ms": 160.95
       }
     },
     {
@@ -138,8 +138,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T03:16:52.546515+00:00",
-        "duration_ms": 20.07
+        "checked_at": "2026-12-28T12:22:12.204756+00:00",
+        "duration_ms": 120.3
       }
     },
     {
@@ -152,8 +152,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T03:16:52.548099+00:00",
-        "duration_ms": 375.64
+        "checked_at": "2026-12-28T12:22:12.206582+00:00",
+        "duration_ms": 515.14
       }
     },
     {
@@ -165,9 +165,9 @@
         "docs": "https://mempool.space/docs/api/rest"
       },
       "last_run": {
-        "status": "warning",
-        "checked_at": "2026-12-28T03:16:52.549678+00:00",
-        "duration_ms": 60737.17
+        "status": "healthy",
+        "checked_at": "2026-12-28T12:22:12.208111+00:00",
+        "duration_ms": 347.19
       }
     },
     {
@@ -180,8 +180,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T03:16:52.551910+00:00",
-        "duration_ms": 126.57
+        "checked_at": "2026-12-28T12:22:12.210523+00:00",
+        "duration_ms": 180.42
       }
     },
     {
@@ -194,8 +194,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-28T03:16:52.553601+00:00",
-        "duration_ms": 18.93
+        "checked_at": "2026-12-28T12:22:12.212232+00:00",
+        "duration_ms": 43.67
       }
     },
     {
@@ -208,8 +208,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T03:16:52.556712+00:00",
-        "duration_ms": 769.5
+        "checked_at": "2026-12-28T12:22:12.215282+00:00",
+        "duration_ms": 349.9
       }
     },
     {
@@ -222,8 +222,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T03:16:52.558275+00:00",
-        "duration_ms": 88.63
+        "checked_at": "2026-12-28T12:22:12.217123+00:00",
+        "duration_ms": 201.26
       }
     },
     {
@@ -236,8 +236,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T03:16:52.560065+00:00",
-        "duration_ms": 94.05
+        "checked_at": "2026-12-28T12:22:12.218949+00:00",
+        "duration_ms": 137.62
       }
     },
     {
@@ -250,8 +250,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T03:16:52.593790+00:00",
-        "duration_ms": 33.43
+        "checked_at": "2026-12-28T12:22:12.239403+00:00",
+        "duration_ms": 94.79
       }
     },
     {
@@ -264,8 +264,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T03:16:52.604814+00:00",
-        "duration_ms": 22.51
+        "checked_at": "2026-12-28T12:22:12.246897+00:00",
+        "duration_ms": 102.2
       }
     },
     {
@@ -278,8 +278,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-28T03:16:52.609037+00:00",
-        "duration_ms": 78.09
+        "checked_at": "2026-12-28T12:22:12.250676+00:00",
+        "duration_ms": 201.55
       }
     },
     {
@@ -292,8 +292,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T03:16:52.611685+00:00",
-        "duration_ms": 16.31
+        "checked_at": "2026-12-28T12:22:12.253201+00:00",
+        "duration_ms": 140.42
       }
     },
     {
@@ -306,59 +306,47 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T03:16:52.615922+00:00",
-        "duration_ms": 62.46
+        "checked_at": "2026-12-28T12:22:12.256880+00:00",
+        "duration_ms": 151.71
       }
     }
   ],
   "incidents": [
     {
-      "id": 67,
-      "target": "mempool",
+      "id": 68,
+      "target": "crossref",
       "key": "latency",
       "kind": "latency",
       "severity": "warning",
-      "message": "60737 ms · 기준 3000 ms",
-      "opened_at": "2026-12-28T03:16:52.549678+00:00",
-      "last_seen_at": "2026-12-28T03:16:52.549678+00:00",
+      "message": "3675 ms · 기준 3000 ms",
+      "opened_at": "2026-12-28T12:22:12.190053+00:00",
+      "last_seen_at": "2026-12-28T12:22:12.190053+00:00",
       "resolved_at": null,
       "occurrences": 1
     },
     {
-      "id": 66,
-      "target": "github-catalog",
-      "key": "availability",
-      "kind": "availability",
-      "severity": "warning",
-      "message": "HTTP 403",
-      "opened_at": "2026-12-28T03:16:52.541916+00:00",
-      "last_seen_at": "2026-12-28T03:16:52.541916+00:00",
-      "resolved_at": null,
-      "occurrences": 1
-    },
-    {
-      "id": 16,
+      "id": 18,
       "target": "npm-typescript",
       "key": "schema-drift",
       "kind": "schema",
       "severity": "error",
       "message": "변경 8개 · 추가 필드는 정보로만 표시",
       "opened_at": "2026-12-17T23:51:31.127911+00:00",
-      "last_seen_at": "2026-12-28T03:16:52.553601+00:00",
+      "last_seen_at": "2026-12-28T12:22:12.212232+00:00",
       "resolved_at": null,
-      "occurrences": 44
+      "occurrences": 45
     },
     {
-      "id": 65,
+      "id": 67,
       "target": "rest-countries",
       "key": "json",
       "kind": "format",
       "severity": "error",
       "message": "기대 JSON array 형식과 다르거나 해석할 수 없습니다.",
       "opened_at": "2026-11-16T07:38:01.013721+00:00",
-      "last_seen_at": "2026-12-28T03:16:52.609037+00:00",
+      "last_seen_at": "2026-12-28T12:22:12.250676+00:00",
       "resolved_at": null,
-      "occurrences": 135
+      "occurrences": 136
     }
   ],
   "ai_latest": {
@@ -3182,9 +3170,9 @@
   "portfolio": {
     "schema_version": 1,
     "source_repository": "0Ju12/0Ju12.github.io",
-    "source_sha": "9c185991aaf492c9226710560bb16ecc90bcf484",
-    "source_updated_at": "2026-12-28T03:07:08Z",
-    "synced_at": "2026-12-28T03:15:50.997918+00:00",
+    "source_sha": "81f59b4d25edc707f384c3dd49e1486f4679c384",
+    "source_updated_at": "2026-12-28T12:11:45Z",
+    "synced_at": "2026-12-28T12:22:07.955932+00:00",
     "links": {
       "preparation": "https://0ju12.github.io/study/index.html",
       "study": "https://0ju12.github.io/study/index.html#/notes",
@@ -3402,6 +3390,15 @@
       }
     ],
     "learning_notes": [
+      {
+        "id": "2026-12-ai-trend-34-snowflake-ai-classification",
+        "title": "12/7 Snowflake 민감 데이터 분류 'AI 모드' 정식 출시 — LLM이 컬럼을 읽고 개인정보 태그를 붙일 때, 데이터 팀이 확인할 것",
+        "summary": "Snowflake가 민감 데이터 분류에 LLM을 쓰는 'AI 모드'를 정식(GA)으로 열었습니다. 기존 규칙 기반 분류가 찾지 못하던 의미 범주를 LLM이 더 찾아 주고, 분류 결과로 태그와 마스킹을 자동으로 걸 수 있습니다. 문서에 적힌 범위·비용·제외 대상을 정리하고, 태그가 곧 접근 권한이 되는 구조에서 무엇을 사람이 확인해야 하는지 적었습니다.",
+        "date": "2026-12-28",
+        "episode": 34,
+        "url": "https://0ju12.github.io/posts/2026-12-ai-trend-34-snowflake-ai-classification.html",
+        "label": "내 포트폴리오의 AI 기술 정리 · 공식 신규 발표와 구분"
+      },
       {
         "id": "2026-12-ai-trend-33-bigquery-recommendation-hub",
         "title": "12/16 BigQuery 대화형 분석 '추천 허브' 정식 출시 — 에이전트 설정을 고치자는 제안이 사용 기록에서 나올 때, 데이터 팀이 리뷰할 것",
@@ -3702,18 +3699,9 @@
     ],
     "scope": "공개 프로젝트 YAML과 공개 AI 글의 제목·요약만 가져옵니다. 기존 개인 기록과 실험 결과를 수정하지 않습니다.",
     "study": {
-      "note_count": 57,
+      "note_count": 0,
       "url": "https://0ju12.github.io/study/index.html#/notes",
-      "highlights": [
-        {
-          "title": "JavaScript · Basic Syntax 02",
-          "url": "https://0ju12.github.io/study/notes/js_basic_syntax_2.html"
-        },
-        {
-          "title": "JavaScript · Controlling Event",
-          "url": "https://0ju12.github.io/study/notes/js_controlling_event.html"
-        }
-      ]
+      "highlights": []
     }
   }
 }

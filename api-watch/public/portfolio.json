@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "source_repository": "0Ju12/0Ju12.github.io",
-  "source_sha": "9c185991aaf492c9226710560bb16ecc90bcf484",
-  "source_updated_at": "2026-12-28T03:07:08Z",
-  "synced_at": "2026-12-28T03:15:50.997918+00:00",
+  "source_sha": "81f59b4d25edc707f384c3dd49e1486f4679c384",
+  "source_updated_at": "2026-12-28T12:11:45Z",
+  "synced_at": "2026-12-28T12:22:07.955932+00:00",
   "links": {
     "preparation": "https://0ju12.github.io/study/index.html",
     "study": "https://0ju12.github.io/study/index.html#/notes",
@@ -221,6 +221,15 @@
     }
   ],
   "learning_notes": [
+    {
+      "id": "2026-12-ai-trend-34-snowflake-ai-classification",
+      "title": "12/7 Snowflake 민감 데이터 분류 'AI 모드' 정식 출시 — LLM이 컬럼을 읽고 개인정보 태그를 붙일 때, 데이터 팀이 확인할 것",
+      "summary": "Snowflake가 민감 데이터 분류에 LLM을 쓰는 'AI 모드'를 정식(GA)으로 열었습니다. 기존 규칙 기반 분류가 찾지 못하던 의미 범주를 LLM이 더 찾아 주고, 분류 결과로 태그와 마스킹을 자동으로 걸 수 있습니다. 문서에 적힌 범위·비용·제외 대상을 정리하고, 태그가 곧 접근 권한이 되는 구조에서 무엇을 사람이 확인해야 하는지 적었습니다.",
+      "date": "2026-12-28",
+      "episode": 34,
+      "url": "https://0ju12.github.io/posts/2026-12-ai-trend-34-snowflake-ai-classification.html",
+      "label": "내 포트폴리오의 AI 기술 정리 · 공식 신규 발표와 구분"
+    },
     {
       "id": "2026-12-ai-trend-33-bigquery-recommendation-hub",
       "title": "12/16 BigQuery 대화형 분석 '추천 허브' 정식 출시 — 에이전트 설정을 고치자는 제안이 사용 기록에서 나올 때, 데이터 팀이 리뷰할 것",
@@ -521,17 +530,8 @@
   ],
   "scope": "공개 프로젝트 YAML과 공개 AI 글의 제목·요약만 가져옵니다. 기존 개인 기록과 실험 결과를 수정하지 않습니다.",
   "study": {
-    "note_count": 57,
+    "note_count": 0,
     "url": "https://0ju12.github.io/study/index.html#/notes",
-    "highlights": [
-      {
-        "title": "JavaScript · Basic Syntax 02",
-        "url": "https://0ju12.github.io/study/notes/js_basic_syntax_2.html"
-      },
-      {
-        "title": "JavaScript · Controlling Event",
-        "url": "https://0ju12.github.io/study/notes/js_controlling_event.html"
-      }
-    ]
+    "highlights": []
   }
 }
