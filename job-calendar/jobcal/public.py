@@ -150,18 +150,12 @@ LABELS = ("표준직무(NCS)", "근무분야", "채용구분", "고용형태", "
 
 
 def alio_detail(html):
-    """상세 화면의 '이름 칸 → 값 칸' 중 필요한 것만. 표가 아닌 자리에 있으면 글자 순서로 찾음"""
+    """상세 화면 표의 '이름 칸 → 값 칸' 중 필요한 것만"""
     out = {}
     for row in cells(html):
         for (t1, name, _), (t2, value, _) in zip(row, row[1:]):
             if t1 == "th" and t2 == "td" and name.replace(" ", "") in LABELS:
                 out.setdefault(name.replace(" ", ""), value)
-    if not out:
-        text = re.sub(r"(?s)<(script|style)\b.*?</\1>", " ", html)
-        parts = [p.strip() for p in re.split(r"<[^>]+>", text) if p.strip()]
-        for a, b in zip(parts, parts[1:]):
-            if a.replace(" ", "") in LABELS and b.replace(" ", "") not in LABELS:
-                out.setdefault(a.replace(" ", ""), re.sub(r"\s+", " ", b))
     return out
 
 
@@ -178,26 +172,26 @@ def newbie(kind, title=""):
 
 
 def row(pid, src, org, title, url, loc, hire, start, end, kind="", ncs="", field=""):
-    it = C.public_it(title, ncs, field)
-    roles = C.roles(title, field.replace("전산직", "") if field else "")
     return {
         "id": pid,
         "src": src,
         "co": org,
         "title": title,
         "url": url,
-        "roles": roles,
+        "roles": C.public_roles(title),
         "stacks": [x for x in re.split(r"\s*,\s*", hire or "") if x][:3],  # 공공 공고는 기술 대신 고용형태를 보여 줌
         "loc": loc or "",
         "newbie": newbie(kind, title),
         "start": start,
         "end": end,
-        "tech": it,
+        "tech": C.public_it(title, ncs, field),
     }
 
 
 def wanted(org, title, ncs="", field=""):
     """모을 공고: 데이터·IT 자리이거나, 에너지 분야이면서 이 달력과 거리가 먼 자리가 아닌 것"""
+    if C.INVITED.search(title):
+        return False
     if C.public_it(title, ncs, field):
         return not re.search(r"일용|단기\s?노무", title)
     return C.energy(org, title) and not C.OFF_TOPIC.search(title)
@@ -206,12 +200,22 @@ def wanted(org, title, ncs="", field=""):
 # ---------- 받기 ----------
 
 
-def from_alio(today, days=60, max_pages=60, known=None, fetch=get, pause=1.0):
-    """잡알리오 목록을 최근 등록 순으로 days 일 전까지 → 마감 전 공고. 고른 공고만 상세 화면을 한 번 더 봄.
+FULL_DAYS, DAILY_DAYS = 60, 10
+
+
+def window(today, known):
+    """처음과 월요일에는 60일치를 다(마감 연장 확인), 다른 날은 최근 10일치만 봄. 전에 받은 공고는 마감일까지 남음"""
+    first = not any(k.startswith("alio:") for k in known or {})
+    return FULL_DAYS if first or today.weekday() == 0 else DAILY_DAYS
+
+
+def from_alio(today, days=None, max_pages=60, known=None, fetch=get, pause=1.0):
+    """잡알리오 목록을 최근 등록 순으로 days 일 전까지(기본: window) → 마감 전 공고. 고른 공고만 상세 화면을 한 번 더 봄.
 
     known = {id: 전에 받은 공고}: 이미 상세까지 본 공고는 다시 받지 않음.
     """
     known = known or {}
+    days = days or window(today, known)
     since = (today - dt.timedelta(days=days)).isoformat()
     rows, seen, scanned = [], set(), 0
     for page in range(1, max_pages + 1):

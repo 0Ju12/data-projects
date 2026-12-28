@@ -136,9 +136,10 @@ ENERGY_TITLE = re.compile(
 
 # 공공기관 공고 중 이 달력과 거리가 먼 자리 (데이터·IT 가 아니면 모으지 않음)
 OFF_TOPIC = re.compile(
-    r"단기\s?노무|일용|노무원|미화|청소|경비|조리|영양사|간호|의사|전임의|보건직|요양|운전원|주차|검침|세탁|"
-    r"임원|이사장|사외이사|비상임|감사\s?(공개)?\s?모집|시설\s?관리원|보육|어린이집"
+    r"단기\s?노무|일용|노무원|미화|청소|경비|조리|영양사|간호|의사|전공의|전임의|보건직|요양|운전원|주차|검침|세탁|"
+    r"임원|이사장|사외이사|비상임|감사\s?(공개)?\s?모집|시설\s?관리원|보육|어린이집|감독|선수"
 )
+INVITED = re.compile(r"초빙|단장|본부장")  # 신입·경력 채용이 아니라 특정 직위를 모시는 공고
 
 
 def _norm(s):
@@ -150,17 +151,30 @@ _ORGS = {_norm(o) for o in ENERGY_ORGS}
 
 def energy(co, title=""):
     """에너지 분야 공고인지: 에너지 공공기관이거나, 회사 이름·제목에 에너지 사업을 뜻하는 말이 있음"""
+    if "의학원" in (co or ""):  # 원자력의학원은 병원
+        return False
     return _norm(co) in _ORGS or bool(ENERGY_CO.search(co or "")) or bool(ENERGY_TITLE.search(title or ""))
 
 
-IT_NCS = "정보통신"
-IT_TITLE = re.compile(
-    rf"전산|정보\s?(기술|시스템|화|보안|보호)|소프트웨어|디지털|빅\s?데이터|{_A}(IT|ICT|SW|DX|GIS){_Z}", re.I
+# 공공기관 공고는 '보안'이 경비, '침해'가 저작권 침해일 수 있어 민간 공고보다 좁게 봅니다.
+PUBLIC_IT = re.compile(
+    r"데이터|전산|정보\s?(기술|시스템|화|보안|보호|통신|전략)|개인정보|보안\s?관제|사이버|소프트웨어|디지털|인공지능|머신\s?러닝|"
+    r"프로그래머|개발자|클라우드|네트워크|서버|스마트\s?그리드|배전자동화|"
+    rf"{_A}(IT|ICT|SW|DX|AX|AI|GIS|AMI|DB|LLM){_Z}",
+    re.I,
 )
 
 
 def public_it(title, ncs="", field=""):
-    """공공기관 공고가 데이터·IT 자리인지. 제목, 표준직무(NCS), 근무분야(전산직)로 봄"""
-    if IT_TITLE.search(title or "") or roles(title) != [OTHER]:
-        return True
-    return IT_NCS in (ncs or "") or "전산직" in (field or "")
+    """공공기관 공고가 데이터·IT 자리인지. 제목, 표준직무(NCS)의 정보통신, 근무분야의 전산직으로 봄"""
+    return bool(PUBLIC_IT.search(title or "")) or "정보통신" in (ncs or "") or "전산직" in (field or "")
+
+
+def public_roles(title):
+    """공공기관 공고의 직무. 제목이 데이터·IT 를 뜻할 때만 나누고, 직군을 묶은 공채는 '기타'"""
+    if not PUBLIC_IT.search(title or ""):
+        return [OTHER]
+    found = roles(title)
+    if "보안" in found and not re.search(r"정보\s?(보안|보호)|보안\s?관제|사이버|security", title, re.I):
+        found = [r for r in found if r != "보안"] or [OTHER]
+    return found
