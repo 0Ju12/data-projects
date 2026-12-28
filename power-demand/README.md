@@ -76,7 +76,7 @@ flowchart LR
 
 ### 한국 PC 에서 시작하기 (한 번만)
 
-공공데이터포털은 해외 서버의 호출을 막아 GitHub Actions 에서는 받지 못합니다. PC 는 실제 수요를 받아 올리기만 하고, 추가로 설치할 파이썬 패키지는 없습니다.
+이 API 는 그날 자료만 주므로 밤 11시대에 정확히 받아야 합니다. GitHub Actions 의 예약 실행은 이 저장소에서 예정보다 2시간 반~18시간 늦게 시작해(2026년 12월 `geo daily update` 25회) 시각을 맞출 수 없습니다. 그래서 받는 일만 PC 의 작업 스케줄러가 하고, 나머지는 PC 가 올린 push 로 바로 시작되는 Actions 가 합니다. PC 에 추가로 설치할 파이썬 패키지는 없습니다.
 
 1. 공공데이터포털에서 [한국전력거래소_오늘전력수급현황조회_GW](https://www.data.go.kr/data/15158703/openapi.do)를 활용 신청합니다(개발계정 자동승인, 하루 100번).
 2. Windows 의 '계정의 환경 변수 편집'에서 사용자 변수 `DATA_GO_KR_KEY` 에 일반 인증키를 넣습니다. 키는 저장소·로그·오류 문구 어디에도 쓰지 않습니다.
@@ -88,7 +88,7 @@ flowchart LR
    schtasks /Create /SC DAILY /ST 23:12 /RI 15 /DU 0000:50 /TN power-live /TR "\"%CD%\live_daily.cmd\""
    ```
 
-실제 수요가 8일 모이면 첫 예측을 올립니다. 이 API 는 그날 자료만 주므로 23시대에 PC 가 꺼져 있던 날은 빠집니다.
+실제 수요가 8일 모이면 첫 예측을 올립니다. 23시대에 PC 가 꺼져 있던 날은 빠집니다.
 지난 자료는 전력거래소의 [전력수급현황 내려받기](https://openapi.kpx.or.kr/sukub.do)(3개월 단위) CSV 를 `python -m powerfc.collect --dir ..\..\power-live --file 받은파일.csv --push` 로 넣을 수 있습니다. 실제 수요만 채워지고, 지나간 날의 예측은 생기지 않습니다.
 
 **직접 보기 → [전력 수요 예측 탐색기](https://0ju12.github.io/data-projects/power/)** — 시험 구간(10~12월) 날짜를 골라 실제 수요와 모델 4종의 시간별 예측을 비교하고, 날짜별 오차 달력·가장 많이 틀린 날을 볼 수 있습니다 (`python -m powerfc.run` 이 `explorer/predictions.json` 을 만듦).
