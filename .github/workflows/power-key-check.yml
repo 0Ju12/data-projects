@@ -17,28 +17,33 @@ jobs:
           import os, re, urllib.error, urllib.parse, urllib.request
           raw = os.environ.get("DATA_GO_KR_KEY", "")
           key = raw.strip()
-          print("앞뒤 공백 있음:", raw != key, "/ 안쪽 공백 있음:", bool(re.search(r"\s", key)))
-          shape = ("16진수 64자" if re.fullmatch(r"[0-9a-fA-F]{64}", key) else
-                   "Decoding 88자" if re.fullmatch(r"[A-Za-z0-9+/]{86}==", key) else
-                   "Encoding" if re.fullmatch(r"[A-Za-z0-9%]+%3D%3D", key) else "알려진 꼴이 아님")
-          print("키 꼴:", shape)
-          dec = urllib.parse.unquote(key) if "%" in key else key
+          parts = key.split()
+          one = "".join(parts)
+          print("조각 수:", len(parts), "/ 줄바꿈:", "\n" in key, "/ 한글 섞임:", bool(re.search("[가-힣]", key)))
+          PAT = {"16진수 64자": r"(?<![0-9a-fA-F])[0-9a-fA-F]{64}(?![0-9a-fA-F])", "Decoding 88자": r"[A-Za-z0-9+/]{86}==", "Encoding": r"(?:[A-Za-z0-9]|%2[BF]){86}%3D%3D"}
+          cands = {}
+          for where, text in (("원문", key), ("공백 뺀 글", one)):
+              for name, pat in PAT.items():
+                  got = set(re.findall(pat, text))
+                  print(where, name, "찾은 수:", len(got))
+                  for g in got: cands.setdefault(urllib.parse.unquote(g), f"{where} {name}")
+          cands.setdefault(urllib.parse.unquote(one), "공백만 뺌")
+          print("영문·숫자·기호만으로 됨:", bool(re.fullmatch(r"[A-Za-z0-9+/=%]+", one)), "/ 길이 구간:", "64 미만" if len(one) < 64 else "64" if len(one) == 64 else "65~87" if len(one) < 88 else "88" if len(one) == 88 else "88 초과")
           def hide(s):
-              for k in {raw, key, dec, urllib.parse.quote(dec, safe="")}:
-                  if k: s = s.replace(k, "[키]")
+              for k in [raw, key, one, *parts, *cands, *(urllib.parse.quote(c, safe="") for c in cands)]:
+                  if len(k) > 5: s = s.replace(k, "[키]")
               return s
           P = "https://apis.data.go.kr/B552115/Sukub5mToday/getSukub5mToday"
           J = "https://apis.data.go.kr/1051000/recruitment/list"
-          for name, url, k, extra in [
-              ("전력 실제 키", P, dec, {"dataType": "xml"}), ("전력 가짜 키", P, "x" * 64, {"dataType": "xml"}),
-              ("채용정보 실제 키", J, dec, {"resultType": "json"}), ("채용정보 가짜 키", J, "x" * 64, {"resultType": "json"})]:
-              q = urllib.parse.urlencode({"serviceKey": k, "pageNo": 1, "numOfRows": 2, **extra})
-              try:
-                  with urllib.request.urlopen(urllib.request.Request(url + "?" + q, headers={"User-Agent": "power-demand-live"}), timeout=20) as r:
-                      st, b, h = r.status, r.read(), r.headers
-              except urllib.error.HTTPError as e:
-                  st, b, h = e.code, e.read(), e.headers
-              except Exception as e:
-                  print(name, "연결 실패", type(e).__name__); continue
-              print(name, st, h.get("Content-Type"), h.get("Server"), "|", hide(b.decode("utf-8", "replace"))[:350].replace("\n", " "))
+          for k, label in list(cands.items())[:4]:
+              for name, url, extra in (("전력", P, {"dataType": "xml"}), ("채용정보", J, {"resultType": "json"})):
+                  q = urllib.parse.urlencode({"serviceKey": k, "pageNo": 1, "numOfRows": 1, **extra})
+                  try:
+                      with urllib.request.urlopen(urllib.request.Request(url + "?" + q, headers={"User-Agent": "power-demand-live"}), timeout=20) as r:
+                          st, b = r.status, r.read()
+                  except urllib.error.HTTPError as e:
+                      st, b = e.code, e.read()
+                  except Exception as e:
+                      print(label, name, "연결 실패", type(e).__name__); continue
+                  print(label, "|", name, st, "|", re.sub(r"\s+", " ", hide(b.decode("utf-8", "replace")))[:500])
           PY
