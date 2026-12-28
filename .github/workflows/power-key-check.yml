@@ -19,8 +19,10 @@ jobs:
           import json, os, re, subprocess, sys
           key = "".join(os.environ["DATA_GO_KR_KEY"].split())
           print("::add-mask::" + key); sys.stdout.flush()
+          seen = {}
           def api(p):
-              r = subprocess.run(["gh", "api", p], capture_output=True)
+              r = subprocess.run(["curl", "-sSfL", "-H", "Authorization: Bearer " + os.environ["GH_TOKEN"], "https://api.github.com/" + p], capture_output=True)
+              if r.returncode and p.endswith("/logs") and not seen.get(p): seen[p] = 1; print("  오류", r.stderr.decode()[:160].replace(key, "***"))
               return r.stdout if r.returncode == 0 else None
           R = "repos/0Ju12/data-projects/actions"
           runs = json.loads(api(R + "/runs?per_page=100&created=%3E%3D2026-12-28T14:15:00Z"))["workflow_runs"]
