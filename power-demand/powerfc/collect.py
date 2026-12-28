@@ -1,12 +1,11 @@
-"""전력거래소 '오늘 전력수급현황'(5분 단위) → 시간별 실제 수요. 한국 PC 에서 돕니다. 표준 라이브러리만 씁니다.
+"""전력거래소 '오늘 전력수급현황'(5분 단위) → 시간별 실제 수요. 표준 라이브러리만 씁니다. 매일 받는 일은 GitHub Actions 가 합니다(powerfc.nightly).
 
-    python -m powerfc.collect --dir ..\\..\\power-live --push     # 받기 → actual_hourly.csv → 커밋·푸시
-    python -m powerfc.collect --dir ..\\..\\power-live --file 받은파일.csv   # 전력거래소에서 받은 지난 자료 넣기
+    python -m powerfc.collect --dir power-live                    # 지금까지의 오늘 자료 받기
+    python -m powerfc.collect --dir power-live --file 받은파일.csv --push   # 전력거래소에서 받은 지난 자료 넣기
 
 - 자료: 공공데이터포털 '한국전력거래소_오늘전력수급현황조회_GW'(15158703). 그날 0시부터 지금까지의 5분 값을 줍니다.
   지난 날짜는 다시 받을 수 없어서, 하루가 끝나기 직전(23시대)에 받아야 그날이 온전히 남습니다.
-- 인증키: 환경변수 DATA_GO_KR_KEY 로만 받습니다. 화면·파일·오류 문구 어디에도 쓰지 않습니다.
-- PC 는 실제 수요만 올립니다. 예측과 채점은 GitHub Actions 가 합니다(powerfc.live) — 예측 시각이 GitHub 의 시계로 남습니다.
+- 인증키: 환경변수 DATA_GO_KR_KEY 로만 받습니다. 붙여 넣을 때 섞인 줄바꿈·공백은 지우고, 화면·파일·오류 문구 어디에도 쓰지 않습니다.
 """
 
 from __future__ import annotations
@@ -135,9 +134,20 @@ def merge_actual(new: dict[datetime, tuple[float, int]], path: Path) -> int:
     return changed
 
 
+def read_key() -> str:
+    """환경변수의 인증키. 섞인 줄바꿈·공백을 지우고 Encoding 키는 풀어 줌.
+    GitHub 는 저장된 비밀값 그대로만 가리므로, 다듬은 키와 주소에 들어가는 꼴도 가리게 함."""
+    key = urllib.parse.unquote("".join(os.environ.get(KEY_ENV, "").split()))
+    if not key:
+        raise SystemExit(f"환경변수 {KEY_ENV} 이 없습니다.")
+    if "GITHUB_ACTIONS" in os.environ:
+        for k in sorted({key, urllib.parse.quote(key, safe=""), urllib.parse.quote_plus(key)}):
+            print(f"::add-mask::{k}", flush=True)
+    return key
+
+
 def fetch(key: str, opener=urllib.request.urlopen) -> list[dict]:
     """오늘 0시부터 지금까지의 5분 자료. 한 번에 다 오지 않으면 다음 쪽을 이어 받음."""
-    key = urllib.parse.unquote(key.strip()) if "%" in key else key.strip()  # Encoding 키를 넣어도 동작
     rows: list[dict] = []
     for page in range(1, 8):
         q = urllib.parse.urlencode({"serviceKey": key, "pageNo": page, "numOfRows": PAGE_ROWS, "dataType": "xml"})
@@ -147,7 +157,9 @@ def fetch(key: str, opener=urllib.request.urlopen) -> list[dict]:
                 got = parse_items(r.read())
         except urllib.error.HTTPError as e:
             raise PortalError(f"HTTP {e.code} (401·403 이면 키나 활용신청을 확인)") from None
-        except (urllib.error.URLError, TimeoutError) as e:
+        except PortalError as e:
+            raise PortalError(str(e).replace(key, "***")) from None
+        except Exception as e:  # 오류 글에 요청 주소(키 포함)가 섞일 수 있어 종류만 남김
             raise PortalError(f"연결 실패 {type(getattr(e, 'reason', e)).__name__}") from None
         seen = {str(_pick(r, TIME_KEYS)) for r in rows}
         fresh = [r for r in got if str(_pick(r, TIME_KEYS)) not in seen]
@@ -181,9 +193,9 @@ def git(d: Path, *args: str) -> str:
     return r.stdout
 
 
-def commit_push(d: Path, message: str, tries: int = 3, wait: float = 5) -> bool:
-    """actual_hourly.csv 만 커밋해서 올림. Actions 가 그 사이 올린 예측 커밋 위에 다시 얹음. 바뀐 게 없으면 False."""
-    git(d, "add", ACTUAL)
+def commit_push(d: Path, message: str, files: tuple[str, ...] = (ACTUAL,), tries: int = 3, wait: float = 5) -> bool:
+    """files 만 커밋해서 올림. 그 사이 올라온 커밋이 있으면 그 위에 다시 얹음. 바뀐 게 없으면 False."""
+    git(d, "add", *(f for f in files if (d / f).exists()))
     if git(d, "diff", "--cached", "--name-only").strip():
         git(d, "commit", "-q", "-m", message)
     for i in range(tries):
@@ -209,9 +221,7 @@ def main(argv: list[str] | None = None) -> int:
     if a.file:
         rows = [r for p in a.file for r in read_file(p)]
     else:
-        key = os.environ.get(KEY_ENV)
-        if not key:
-            raise SystemExit(f"환경변수 {KEY_ENV} 이 없습니다. README '매일 실전 채점'의 1단계를 보세요.")
+        key = read_key()
         try:
             rows = fetch(key)
         except PortalError as e:
