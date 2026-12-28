@@ -1,0 +1,31 @@
+name: jobcal trial
+on: { push: { branches: [claude/energy-postings-trial] } }
+permissions: { contents: write, actions: read }
+jobs:
+  trial:
+    if: ${{ !contains(github.event.head_commit.message, '[trial result]') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    defaults: { run: { working-directory: job-calendar } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - env: { DATA_GO_KR_KEY: "${{ secrets.DATA_GO_KR_KEY }}" }
+        run: python -m jobcal.cli collect 2>&1 | tee trial/log.txt; python trial/orgs.py
+      - run: |
+          sudo apt-get install -y -q fonts-noto-cjk > /dev/null
+          npm i --no-save --silent playwright@1 && npx playwright install --with-deps chromium > /dev/null
+          mkdir -p /tmp/site && cp -r docs /tmp/site/jobs && cp ../geo-data-pipeline/docs/sitebar.js /tmp/site/
+          (python -m http.server 8123 -d /tmp/site > /dev/null 2>&1 &) ; sleep 2
+          node trial/shots.cjs || echo "화면 시험 실패" >> trial/ui.txt
+          rm -rf node_modules
+      - if: always()
+        env: { DATA_GO_KR_KEY: "${{ secrets.DATA_GO_KR_KEY }}", GH_TOKEN: "${{ github.token }}" }
+        run: python trial/leak.py
+      - if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -qm "[trial result] $(date -u +%FT%TZ)" && git push
