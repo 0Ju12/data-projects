@@ -32,10 +32,11 @@ jobs:
           python -m wh.cli run --date "$(date -u +%F)" | grep -v '"error"' ; rc=${PIPESTATUS[0]}
           python -m wh.cli report || true
           exit $rc
-      - name: 신입 IT 공고 달력 — 점핏·카카오·Greenhouse 공개 공고 수집 (실패해도 다른 갱신은 계속, 실패한 출처는 이전 공고 유지)
+      - name: 신입 IT 공고 달력 — 점핏·카카오·Greenhouse·공공기관(에너지·데이터) 공고 수집과 지난 공고 기록 (실패해도 다른 갱신은 계속, 실패한 출처는 이전 공고 유지)
         id: jobs
         continue-on-error: true
         working-directory: job-calendar
+        env: { DATA_GO_KR_KEY: "${{ secrets.DATA_GO_KR_KEY }}" }   # 없어도 됨: 비어 있으면 잡알리오 공개 목록에서 받음
         run: python -m pytest -q && python -m jobcal.cli collect
       - name: 전력 전환 분석 — Ember·OWID 공개 자료 갱신 (실패해도 다른 갱신은 계속, 받기 실패 시 이전 파일 유지)
         id: energy

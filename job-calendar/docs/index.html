@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>신입 IT 공고 달력</title>
-<meta name="description" content="점핏·카카오·Greenhouse 공개 공고판에서 매일 모은 신입·개발 공고를 마감일 달력으로 보고, 직무·경력·지역으로 거르는 페이지">
+<meta name="description" content="점핏·카카오·Greenhouse 공개 공고판과 공공기관 채용정보에서 매일 모은 신입·개발·에너지 분야 공고를 마감일 달력으로 보고, 직무·경력·지역으로 거르는 페이지">
 <style>
 :root{--bg:#f4f3f0;--card:#fcfcfb;--text:#0b0b0b;--muted:#52514e;--faint:#6b6a66;--line:#e4e2dc;--soft:#ecebe6;--acc:#2a78d6;--acc-ink:#226dc4;--hot:#c2410c;--warm:#8a5a0a;--today:#e8f0fb;
   --r1:#2a78d6;--r2:#7c4dcc;--r3:#0f8a6a;--r4:#c2410c;--r5:#5b6b7a;--r6:#b4235a;--r7:#8a5a0a;--r8:#3b7d23;--r9:#9b3fb8;--r0:#8a8780}
@@ -59,6 +59,9 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
 .tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
 .tag{font-size:11.5px;border-radius:6px;padding:1px 7px;background:var(--soft);color:var(--muted)}
 .tag.r{color:var(--card);font-weight:700}
+.tag.en{background:color-mix(in srgb,var(--r8) 18%,transparent);color:var(--r8);font-weight:700}
+.chip.en i{background:var(--r8)}
+.weeks{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--muted);margin:0 0 12px}.weeks b{color:var(--text)}
 .star{border:0;background:none;font-size:20px;line-height:1;cursor:pointer;color:var(--faint);padding:2px 4px}
 .star[aria-pressed="true"]{color:#e0a800}
 .empty{color:var(--muted);padding:18px;text-align:center;background:var(--card);border:1px dashed var(--line);border-radius:12px}
@@ -73,7 +76,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
 <body>
 <div class="w">
   <h1>신입 IT 공고 달력</h1>
-  <p class="lead">공개 공고판에서 매일 아침 모은 개발·데이터 공고를 <b>마감일</b> 기준 달력으로 봅니다. 날짜를 누르면 그날 마감하는 공고가 아래에 나옵니다. 지원 전에는 반드시 원래 공고에서 조건과 마감을 다시 확인하세요.</p>
+  <p class="lead">공개 공고판에서 매일 아침 모은 개발·데이터 공고와 <b>에너지 분야</b> 공고를 <b>마감일</b> 기준 달력으로 봅니다. 날짜를 누르면 그날 마감하는 공고가 아래에 나옵니다. 지원 전에는 반드시 원래 공고에서 조건과 마감을 다시 확인하세요.</p>
   <div class="meta" id="meta">불러오는 중…</div>
 
   <div class="panel" role="group" aria-label="공고 거르기">
@@ -84,6 +87,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
       <span class="lbl" style="margin-left:8px">지역</span><select id="loc" aria-label="지역"><option value="">전체</option></select>
     </div>
     <div class="row"><input type="search" id="q" placeholder="회사·제목·기술 검색 (예: Python, 데이터, 카카오)" aria-label="검색">
+      <button class="chip en" id="energyOnly" aria-pressed="false"><i></i>에너지 분야만 <small id="enN"></small></button>
       <button class="chip" id="techOnly" aria-pressed="true">개발 직군만</button>
       <button class="chip" id="starOnly" aria-pressed="false">★ 관심 공고만</button>
       <button class="btn" id="reset">초기화</button>
@@ -92,7 +96,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
 
   <div class="tools">
     <div class="mnav"><button class="btn" id="prev" aria-label="이전 5주">‹</button><h2 id="mtitle"></h2><button class="btn" id="next" aria-label="다음 5주">›</button><button class="btn" id="todayBtn">오늘</button></div>
-    <div class="row" style="margin:0"><div class="seg" id="view"><button data-v="cal">달력</button><button data-v="list">마감 순 목록</button></div>
+    <div class="row" style="margin:0"><div class="seg" id="view"><button data-v="cal">달력</button><button data-v="list">마감 순 목록</button><button data-v="past">지난 공고</button></div>
       <button class="btn" id="ics" title="★ 표시한 공고의 마감일을 휴대폰·구글 캘린더에 넣는 파일">관심 공고 캘린더(.ics)</button></div>
   </div>
 
@@ -100,8 +104,8 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
   <div class="list" id="dayList"></div>
   <div class="list" id="always"></div>
 
-  <p class="foot">출처: 점핏(신입 공고 목록), 카카오 채용(공개 API), Greenhouse 공개 채용 API(쿠팡·당근·크래프톤·몰로코·센드버드·퓨리오사AI). robots.txt 가 막지 않는 공개 API만 하루 한 번 받고, 제목·회사·마감일·링크만 저장합니다.
-    직무와 신입 여부는 제목·분류 글자로 자동 추정한 값이라 틀릴 수 있습니다. 관심 공고(★)와 거르기 설정은 이 브라우저에만 저장됩니다.
+  <p class="foot">출처: 점핏(신입 공고 목록), 카카오 채용(공개 API), Greenhouse 공개 채용 API(쿠팡·당근·크래프톤·몰로코·센드버드·퓨리오사AI), 잡알리오(재정경제부 공공기관 채용정보: 에너지 공공기관과 데이터·IT 자리만). robots.txt 가 막지 않는 공개 API만 하루 한 번 받고, 제목·회사·마감일·링크만 저장합니다.
+    직무·신입 여부·에너지 분야는 회사 이름과 제목·분류 글자로 자동 추정한 값이라 틀릴 수 있습니다. 관심 공고(★)와 거르기 설정은 이 브라우저에만 저장됩니다.
     · <a href="https://github.com/0Ju12/data-projects/tree/main/job-calendar">코드</a></p>
 </div>
 <script src="../sitebar.js" defer></script>
@@ -112,9 +116,10 @@ var RC={'백엔드':'--r1','프론트엔드':'--r2','모바일':'--r3','데이�
 var $=function(s){return document.querySelector(s)};
 var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
 var store={get:function(k,d){try{var v=localStorage.getItem('jobcal:'+k);return v?JSON.parse(v):d}catch(_){return d}},set:function(k,v){try{localStorage.setItem('jobcal:'+k,JSON.stringify(v))}catch(_){}}};
-var DEF={roles:[],career:'new+',src:'',loc:'',q:'',tech:true,star:false,view:'cal'};
+var DEF={roles:[],career:'new+',src:'',loc:'',q:'',tech:true,energy:false,star:false,view:'cal'};
 var F=Object.assign({},DEF,store.get('f',{}));F.q='';
 var STAR=store.get('star',{});
+var H=null,Hbusy=false,pastN=60;
 var D=null,today=null,cur=null,sel=null;
 function ymd(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
 function parse(s){var p=s.split('-');return new Date(+p[0],+p[1]-1,+p[2])}
@@ -123,6 +128,7 @@ function region(l){if(!l)return '';var m=l.match(/서울|경기|판교|성남|�
 
 function pass(p,ignoreRole){
   if(F.tech&&!p.tech)return false;
+  if(F.energy&&!p.energy)return false;
   if(F.career==='new'&&p.newbie!==true)return false;
   if(F.career==='new+'&&p.newbie===false)return false;
   if(F.src&&p.src!==F.src)return false;
@@ -133,16 +139,28 @@ function pass(p,ignoreRole){
   return true;
 }
 function card(p){
-  var d=dday(p.end),n=p.end?Math.round((parse(p.end)-today)/864e5):99,cls=p.end&&n>=0&&n<=3?' hot':p.end&&n>=0&&n<=7?' warm':'';
+  var d=p.closed?'마감':dday(p.end),n=p.end?Math.round((parse(p.end)-today)/864e5):99,cls=p.closed?'':p.end&&n>=0&&n<=3?' hot':p.end&&n>=0&&n<=7?' warm':'';
   return '<div class="post"><span class="dd'+cls+'">'+esc(d)+'</span><div><a class="t" href="'+esc(p.url)+'" target="_blank" rel="noopener">'+esc(p.title)+'</a>'+
-    '<div class="c">'+esc(p.co)+(p.loc?' · '+esc(p.loc):'')+' · '+esc(p.src)+(p.end?' · 마감 '+esc(p.end.slice(5).replace('-','/')):'')+(p.start?' · 등록 '+esc(p.start.slice(5).replace('-','/')):'')+'</div>'+
-    '<div class="tags">'+p.roles.map(function(r){return '<span class="tag r" style="background:var('+RC[r]+')">'+esc(r)+'</span>'}).join('')+
+    '<div class="c">'+esc(p.co)+(p.loc?' · '+esc(p.loc):'')+' · '+esc(p.src)+(p.end?' · 마감 '+esc(p.end.slice(5).replace('-','/')):'')+(p.closed&&p.closed!==p.end?' · '+esc(p.closed.slice(5).replace('-','/'))+'까지 게시':'')+(p.start?' · 등록 '+esc(p.start.slice(5).replace('-','/')):'')+'</div>'+
+    '<div class="tags">'+(p.energy?'<span class="tag en">에너지</span>':'')+p.roles.map(function(r){return '<span class="tag r" style="background:var('+RC[r]+')">'+esc(r)+'</span>'}).join('')+
     (p.newbie===true?'<span class="tag">신입 가능</span>':p.newbie===false?'<span class="tag">경력</span>':'')+
     (p.stacks||[]).slice(0,6).map(function(s){return '<span class="tag">'+esc(s)+'</span>'}).join('')+'</div></div>'+
     '<button class="star" data-star="'+esc(p.id)+'" aria-pressed="'+(STAR[p.id]?'true':'false')+'" aria-label="관심 공고 '+(STAR[p.id]?'해제':'표시')+'">'+(STAR[p.id]?'★':'☆')+'</button></div>';
 }
+function pool(){return F.view==='past'?(H?H.postings:[]):D.postings}
+function loadPast(){
+  if(H||Hbusy)return;Hbusy=true;
+  fetch('history.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(h){H=h;draw()}).catch(function(){Hbusy=false;$('#dayList').innerHTML='<div class="empty">지난 공고(history.json)를 불러오지 못했습니다. 다시 누르면 한 번 더 받아 봅니다.</div>'});
+}
+function drawPast(){
+  var P=H.postings.filter(function(p){return pass(p)}),w=H.weeks.slice(-1)[0];
+  $('#meta').innerHTML='<span>기록 시작 <b>'+esc(H.since)+'</b></span><span>끝난 공고 <b>'+P.length+'</b>건 / 전체 '+H.count+'건</span><span>지금까지 모은 공고 <b>'+H.total+'</b>건</span>'+(w?'<span>이번 주 새 공고 <b>'+w.all+'</b>건 · 에너지 '+w.energy+'건</span>':'');
+  var g={},order=[];P.slice(0,pastN).forEach(function(p){var k=p.closed;if(!g[k]){g[k]=[];order.push(k)}g[k].push(p)});
+  $('#dayList').innerHTML=order.length?order.map(function(k){var d=parse(k);return '<h3>'+d.getFullYear()+'년 '+(d.getMonth()+1)+'월 '+d.getDate()+'일에 끝남 <small>'+g[k].length+'건</small></h3>'+g[k].map(card).join('')}).join('')+(P.length>pastN?'<button class="btn" id="morePast">'+(P.length-pastN)+'건 더 보기</button>':''):'<div class="empty">조건에 맞는 지난 공고가 없습니다.</div>';
+  $('#always').innerHTML='';
+}
 function rolesUI(){
-  var base=D.postings.filter(function(p){return pass(p,true)});
+  var base=pool().filter(function(p){return pass(p,true)});
   $('#roles').innerHTML=ROLES.map(function(r){var c=base.filter(function(p){return p.roles.indexOf(r)>=0}).length;
     return '<button class="chip" data-role="'+r+'" aria-pressed="'+(F.roles.indexOf(r)>=0)+'"><i style="background:var('+RC[r]+')"></i>'+r+' <small>'+c+'</small></button>'}).join('');
 }
@@ -150,15 +168,17 @@ function draw(){
   store.set('f',Object.assign({},F,{q:''}));
   document.querySelectorAll('#career button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===F.career)});
   document.querySelectorAll('#view button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===F.view)});
-  $('#techOnly').setAttribute('aria-pressed',F.tech);$('#starOnly').setAttribute('aria-pressed',F.star);
+  $('#techOnly').setAttribute('aria-pressed',F.tech);$('#starOnly').setAttribute('aria-pressed',F.star);$('#energyOnly').setAttribute('aria-pressed',F.energy);
+  $('#enN').textContent=pool().filter(function(p){return p.energy&&(F.view==='past'||!p.past)}).length;
   rolesUI();
+  $('#calWrap').classList.toggle('hide',F.view!=='cal');
+  document.querySelector('.mnav').classList.toggle('hide',F.view!=='cal');
+  if(F.view==='past'){if(H)drawPast();else{$('#dayList').innerHTML='<div class="empty">지난 공고를 불러오는 중…</div>';$('#always').innerHTML='';loadPast()}return}
   var P=D.postings.filter(function(p){return pass(p)}),byEnd={};
   P.forEach(function(p){if(p.end)(byEnd[p.end]=byEnd[p.end]||[]).push(p)});
   var dated=P.filter(function(p){return p.end&&p.end>=ymd(today)}).length;
   $('#meta').innerHTML='<span>갱신 <b>'+esc(D.updated)+'</b></span><span>거른 결과 <b>'+P.length+'</b>건 / 전체 '+D.count+'건</span><span>마감일 있는 공고 <b>'+dated+'</b>건 · 상시 '+P.filter(function(p){return !p.end}).length+'건</span>'+
     (D.sources||[]).filter(function(s){return !s.ok}).map(function(s){return '<span class="src-bad">'+esc(s.src)+' 수집 실패</span>'}).join('');
-  $('#calWrap').classList.toggle('hide',F.view!=='cal');
-  document.querySelector('.mnav').classList.toggle('hide',F.view!=='cal');
   if(F.view==='cal'){
     // 이번 주 일요일부터 5주 (지난 주를 비워 두지 않으려고) — ‹ › 는 5주씩 이동
     var start=new Date(today.getFullYear(),today.getMonth(),today.getDate()-today.getDay()+cur*35),last=new Date(start.getFullYear(),start.getMonth(),start.getDate()+34),h='';
@@ -199,8 +219,11 @@ document.addEventListener('click',function(e){
   if(t.dataset.day){sel=sel===t.dataset.day?null:t.dataset.day;draw();if(sel)$('#dayList').scrollIntoView({behavior:'smooth',block:'nearest'});return}
   if(t.dataset.star){var id=t.dataset.star;STAR[id]?delete STAR[id]:STAR[id]=1;store.set('star',STAR);draw();return}
   if(t.parentNode.id==='career'){F.career=t.dataset.v;draw();return}
-  if(t.parentNode.id==='view'){F.view=t.dataset.v;draw();return}
-  if(t.id==='techOnly'){F.tech=!F.tech;draw()}else if(t.id==='starOnly'){F.star=!F.star;draw()}
+  if(t.parentNode.id==='view'){F.view=t.dataset.v;pastN=60;draw();return}
+  if(t.id==='techOnly'){F.tech=!F.tech;draw()}
+  else if(t.id==='energyOnly'){F.energy=!F.energy;F.tech=!F.energy;draw()}   // 에너지 회사는 직군을 나누지 않은 공채가 많아 개발 직군 거르기를 함께 풂
+  else if(t.id==='morePast'){pastN+=100;draw()}
+ else if(t.id==='starOnly'){F.star=!F.star;draw()}
   else if(t.id==='reset'){F=Object.assign({},DEF);$('#q').value='';$('#src').value='';$('#loc').value='';draw()}
   else if(t.id==='prev'||t.id==='next'){cur+=t.id==='prev'?-1:1;draw()}
   else if(t.id==='todayBtn'){cur=0;sel=ymd(today);draw()}
