@@ -409,6 +409,7 @@ npm,@angular/core,2026-12-22,1660799
 npm,@angular/core,2026-12-23,1586084
 npm,@angular/core,2026-12-24,1082390
 npm,@angular/core,2026-12-25,691621
+npm,@angular/core,2026-12-26,642342
 npm,express,2025-11-11,8629201
 npm,express,2025-11-12,9367046
 npm,express,2025-11-13,9263125
@@ -819,6 +820,7 @@ npm,express,2026-12-22,39911471
 npm,express,2026-12-23,38290017
 npm,express,2026-12-24,30719021
 npm,express,2026-12-25,23703930
+npm,express,2026-12-26,20673109
 npm,react,2025-11-11,8324250
 npm,react,2025-11-12,9096063
 npm,react,2025-11-13,9010510
@@ -1229,6 +1231,7 @@ npm,react,2026-12-22,53963229
 npm,react,2026-12-23,52546062
 npm,react,2026-12-24,43493988
 npm,react,2026-12-25,35254697
+npm,react,2026-12-26,32183478
 npm,typescript,2025-11-11,16834198
 npm,typescript,2025-11-12,18673205
 npm,typescript,2025-11-13,18408951
@@ -1639,6 +1642,7 @@ npm,typescript,2026-12-22,89245262
 npm,typescript,2026-12-23,86634411
 npm,typescript,2026-12-24,70490092
 npm,typescript,2026-12-25,56165827
+npm,typescript,2026-12-26,50656689
 npm,vue,2025-11-11,1256803
 npm,vue,2025-11-12,1376579
 npm,vue,2025-11-13,1350315
@@ -2049,6 +2053,7 @@ npm,vue,2026-12-22,5163016
 npm,vue,2026-12-23,4929812
 npm,vue,2026-12-24,3895665
 npm,vue,2026-12-25,3080448
+npm,vue,2026-12-26,2577418
 pypi,apache-airflow,2026-05-16,597020
 pypi,apache-airflow,2026-05-17,572080
 pypi,apache-airflow,2026-05-18,812338
@@ -2273,6 +2278,7 @@ pypi,apache-airflow,2026-12-22,198875
 pypi,apache-airflow,2026-12-23,203842
 pypi,apache-airflow,2026-12-24,152927
 pypi,apache-airflow,2026-12-25,108721
+pypi,apache-airflow,2026-12-26,89991
 pypi,azure-core,2026-05-16,5261221
 pypi,azure-core,2026-05-17,5115781
 pypi,azure-core,2026-05-18,7614311
@@ -2497,6 +2503,7 @@ pypi,azure-core,2026-12-22,7326458
 pypi,azure-core,2026-12-23,7030024
 pypi,azure-core,2026-12-24,5861184
 pypi,azure-core,2026-12-25,4717922
+pypi,azure-core,2026-12-26,4436578
 pypi,boto3,2026-05-16,91640453
 pypi,boto3,2026-05-17,92320929
 pypi,boto3,2026-05-18,113751521
@@ -2721,6 +2728,7 @@ pypi,boto3,2026-12-22,83345243
 pypi,boto3,2026-12-23,84151038
 pypi,boto3,2026-12-24,78807979
 pypi,boto3,2026-12-25,69186419
+pypi,boto3,2026-12-26,66985845
 pypi,confluent-kafka,2026-05-16,1508983
 pypi,confluent-kafka,2026-05-17,1453668
 pypi,confluent-kafka,2026-05-18,2061519
@@ -2945,6 +2953,7 @@ pypi,confluent-kafka,2026-12-22,1843116
 pypi,confluent-kafka,2026-12-23,1759395
 pypi,confluent-kafka,2026-12-24,1481500
 pypi,confluent-kafka,2026-12-25,1152033
+pypi,confluent-kafka,2026-12-26,1040235
 pypi,databricks-sdk,2026-05-16,3408487
 pypi,databricks-sdk,2026-05-17,2954645
 pypi,databricks-sdk,2026-05-18,4508000
@@ -3169,6 +3178,7 @@ pypi,databricks-sdk,2026-12-22,2936132
 pypi,databricks-sdk,2026-12-23,2758972
 pypi,databricks-sdk,2026-12-24,2342011
 pypi,databricks-sdk,2026-12-25,1946116
+pypi,databricks-sdk,2026-12-26,1769140
 pypi,dbt-core,2026-05-16,3253695
 pypi,dbt-core,2026-05-17,3171845
 pypi,dbt-core,2026-05-18,4291477
@@ -3393,6 +3403,7 @@ pypi,dbt-core,2026-12-22,949453
 pypi,dbt-core,2026-12-23,904410
 pypi,dbt-core,2026-12-24,691160
 pypi,dbt-core,2026-12-25,544118
+pypi,dbt-core,2026-12-26,489943
 pypi,django,2026-05-16,824092
 pypi,django,2026-05-17,803784
 pypi,django,2026-05-18,1722892
@@ -3617,6 +3628,7 @@ pypi,django,2026-12-22,2391535
 pypi,django,2026-12-23,2298685
 pypi,django,2026-12-24,1789423
 pypi,django,2026-12-25,1274292
+pypi,django,2026-12-26,1165127
 pypi,docker,2026-05-16,6024554
 pypi,docker,2026-05-17,6103480
 pypi,docker,2026-05-18,8932458
@@ -3841,6 +3853,7 @@ pypi,docker,2026-12-22,6043041
 pypi,docker,2026-12-23,5875702
 pypi,docker,2026-12-24,4683871
 pypi,docker,2026-12-25,3390080
+pypi,docker,2026-12-26,3133806
 pypi,google-cloud-bigquery,2026-05-16,3230711
 pypi,google-cloud-bigquery,2026-05-17,3224541
 pypi,google-cloud-bigquery,2026-05-18,4796519
@@ -4065,6 +4078,7 @@ pypi,google-cloud-bigquery,2026-12-22,6008246
 pypi,google-cloud-bigquery,2026-12-23,6018348
 pypi,google-cloud-bigquery,2026-12-24,5262692
 pypi,google-cloud-bigquery,2026-12-25,4590366
+pypi,google-cloud-bigquery,2026-12-26,4377009
 pypi,kubernetes,2026-05-16,5322191
 pypi,kubernetes,2026-05-17,5445569
 pypi,kubernetes,2026-05-18,7151774
@@ -4289,6 +4303,7 @@ pypi,kubernetes,2026-12-22,3099789
 pypi,kubernetes,2026-12-23,2973485
 pypi,kubernetes,2026-12-24,2375917
 pypi,kubernetes,2026-12-25,1827122
+pypi,kubernetes,2026-12-26,1636784
 pypi,langchain,2026-05-16,7361255
 pypi,langchain,2026-05-17,7085551
 pypi,langchain,2026-05-18,9022728
@@ -4513,6 +4528,7 @@ pypi,langchain,2026-12-22,6221068
 pypi,langchain,2026-12-23,6360634
 pypi,langchain,2026-12-24,5958950
 pypi,langchain,2026-12-25,5725391
+pypi,langchain,2026-12-26,5653468
 pypi,openai,2026-05-16,7524295
 pypi,openai,2026-05-17,7408476
 pypi,openai,2026-05-18,11552271
@@ -4737,6 +4753,7 @@ pypi,openai,2026-12-22,16305254
 pypi,openai,2026-12-23,16083078
 pypi,openai,2026-12-24,14321010
 pypi,openai,2026-12-25,12172584
+pypi,openai,2026-12-26,11271143
 pypi,psycopg2-binary,2026-05-16,5744747
 pypi,psycopg2-binary,2026-05-17,5785842
 pypi,psycopg2-binary,2026-05-18,9059179
@@ -4961,6 +4978,7 @@ pypi,psycopg2-binary,2026-12-22,9137236
 pypi,psycopg2-binary,2026-12-23,8831427
 pypi,psycopg2-binary,2026-12-24,7355386
 pypi,psycopg2-binary,2026-12-25,5688427
+pypi,psycopg2-binary,2026-12-26,5203850
 pypi,pyspark,2026-05-16,1340354
 pypi,pyspark,2026-05-17,1320850
 pypi,pyspark,2026-05-18,1747987
@@ -5185,6 +5203,7 @@ pypi,pyspark,2026-12-22,1689661
 pypi,pyspark,2026-12-23,1662737
 pypi,pyspark,2026-12-24,1502158
 pypi,pyspark,2026-12-25,1310745
+pypi,pyspark,2026-12-26,1224109
 pypi,scikit-learn,2026-05-16,4938879
 pypi,scikit-learn,2026-05-17,4951107
 pypi,scikit-learn,2026-05-18,7132725
@@ -5409,6 +5428,7 @@ pypi,scikit-learn,2026-12-22,8278272
 pypi,scikit-learn,2026-12-23,8033121
 pypi,scikit-learn,2026-12-24,7597744
 pypi,scikit-learn,2026-12-25,5909501
+pypi,scikit-learn,2026-12-26,5853288
 pypi,snowflake-connector-python,2026-05-16,4610774
 pypi,snowflake-connector-python,2026-05-17,4493798
 pypi,snowflake-connector-python,2026-05-18,6175639
@@ -5633,6 +5653,7 @@ pypi,snowflake-connector-python,2026-12-22,4034256
 pypi,snowflake-connector-python,2026-12-23,3759057
 pypi,snowflake-connector-python,2026-12-24,3220033
 pypi,snowflake-connector-python,2026-12-25,2782989
+pypi,snowflake-connector-python,2026-12-26,2468240
 pypi,torch,2026-05-16,2296146
 pypi,torch,2026-05-17,2317587
 pypi,torch,2026-05-18,3018122
@@ -5857,3 +5878,4 @@ pypi,torch,2026-12-22,2169836
 pypi,torch,2026-12-23,2094474
 pypi,torch,2026-12-24,1907886
 pypi,torch,2026-12-25,1852968
+pypi,torch,2026-12-26,1720904
