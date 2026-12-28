@@ -15,7 +15,7 @@
  "웨어하우스 모델 수": 44,
  "dbt 테스트 수": 129,
  "데이터 직무 공고": {
-  "건수": 512,
+  "건수": 513,
   "시작": "2026-11-13",
   "끝": "2026-12-28",
   "직무": {
@@ -63,6 +63,40 @@
      "Vue": 0.5
     }
    },
+   "Data Scientist": {
+    "건수": 166,
+    "기술": {
+     "Python": 84.3,
+     "Machine Learning": 59.0,
+     "SQL": 54.2,
+     "AI / LLM": 38.6,
+     "AWS": 17.5,
+     "Airflow": 14.5,
+     "dbt": 12.0,
+     "GCP": 10.8,
+     "Spark": 10.8,
+     "Docker": 10.2,
+     "Azure": 9.0,
+     "Databricks": 9.0,
+     "Tableau": 9.0,
+     "Snowflake": 7.2,
+     "Kubernetes": 6.6,
+     "BigQuery": 4.8,
+     "Power BI": 3.0,
+     "C#/.NET": 2.4,
+     "Go": 1.2,
+     "Linux": 1.2,
+     "PostgreSQL": 1.2,
+     "Terraform": 1.2,
+     "Java": 0.6,
+     "JavaScript": 0.6,
+     "Kafka": 0.6,
+     "Node.js": 0.6,
+     "Rust": 0.6,
+     "Salesforce": 0.6,
+     "Scala": 0.6
+    }
+   },
    "Data Analyst": {
     "건수": 165,
     "기술": {
@@ -88,40 +122,6 @@
      "Java": 0.6,
      "PostgreSQL": 0.6,
      "Swift": 0.6
-    }
-   },
-   "Data Scientist": {
-    "건수": 165,
-    "기술": {
-     "Python": 84.8,
-     "Machine Learning": 58.8,
-     "SQL": 54.5,
-     "AI / LLM": 38.8,
-     "AWS": 17.6,
-     "Airflow": 14.5,
-     "dbt": 12.1,
-     "GCP": 10.9,
-     "Spark": 10.9,
-     "Docker": 10.3,
-     "Azure": 9.1,
-     "Databricks": 9.1,
-     "Tableau": 9.1,
-     "Snowflake": 7.3,
-     "Kubernetes": 6.7,
-     "BigQuery": 4.8,
-     "Power BI": 3.0,
-     "C#/.NET": 2.4,
-     "Go": 1.2,
-     "Linux": 1.2,
-     "PostgreSQL": 1.2,
-     "Terraform": 1.2,
-     "Java": 0.6,
-     "JavaScript": 0.6,
-     "Kafka": 0.6,
-     "Node.js": 0.6,
-     "Rust": 0.6,
-     "Salesforce": 0.6,
-     "Scala": 0.6
     }
    }
   }
