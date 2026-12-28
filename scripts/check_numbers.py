@@ -197,6 +197,27 @@ def facts() -> dict:
         b, s = today()
         out[name] = f"{b} ± {s}"
     out["프로젝트 수"] = len(projects())
+    counts = readme_test_counts()
+    out["자동 테스트 수"] = sum(counts.values())
+    out["테스트가 있는 폴더 수"] = len(counts)
+    return out | warehouse_facts()
+
+
+def warehouse_facts() -> dict:
+    """웨어하우스가 매일 새로 만드는 요약(warehouse/docs/summary.json)에서 포트폴리오가 인용하는 숫자."""
+    f = ROOT / "warehouse/docs/summary.json"
+    if not f.exists():
+        return {}
+    w = json.loads(f.read_text(encoding="utf-8"))
+    out = {"웨어하우스 모델 수": w["models"], "dbt 테스트 수": w["dbt_tests"]}
+    roles = w["roles"]
+    if roles:
+        out["데이터 직무 공고"] = {
+            "건수": sum(r["postings"] for r in roles.values()),
+            "시작": min(r["first_seen"] for r in roles.values()),
+            "끝": max(r["last_seen"] for r in roles.values()),
+            "직무": {k: {"건수": r["postings"], "기술": r["share_pct"]} for k, r in roles.items()},
+        }
     return out
 
 
@@ -219,7 +240,7 @@ def main(argv: list[str]) -> int:
     return 1 if errors else 0
 
 
-LIVE_NAMES = {name for name, *_ in LIVE}
+LIVE_NAMES = {name for name, *_ in LIVE} | {"데이터 직무 공고"}  # 공고는 매일 쌓여 바뀜
 
 if __name__ == "__main__":
     raise SystemExit(main(sys.argv[1:]))

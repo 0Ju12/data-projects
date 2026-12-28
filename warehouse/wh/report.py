@@ -319,6 +319,23 @@ def collect_data(db: Path) -> dict:
     return d
 
 
+def summarize(data: dict) -> dict:
+    """대시보드 숫자 중 다른 곳(포트폴리오·facts.json)에서 인용하는 것만 모은 작은 표."""
+    skills: dict[str, dict[str, float]] = {}
+    for role, skill, _, share, *_ in data.get("ana_role_skills") or []:
+        skills.setdefault(role, {})[skill] = share
+    roles = {
+        r[0]: {"postings": r[1], "first_seen": r[5], "last_seen": r[6], "share_pct": skills.get(r[0], {})}
+        for r in data.get("ana_roles") or []
+    }
+    return {
+        "generated": data["generated"],
+        "models": data["models"],
+        "dbt_tests": len(data["tests"]),
+        "roles": roles,
+    }
+
+
 def build_report(root: Path = ROOT, out: Path | None = None, db: Path | None = None) -> Path:
     target = root / "target"
     manifest = json.loads((target / "manifest.json").read_text(encoding="utf-8"))
@@ -358,4 +375,7 @@ def build_report(root: Path = ROOT, out: Path | None = None, db: Path | None = N
     out = out or root / "docs" / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(doc, encoding="utf-8")
+    models = sum(n["kind"] not in ("source", "seed", "snapshot") for n in nodes)
+    summary = json.dumps(summarize(data | {"models": models}), ensure_ascii=False, indent=1)
+    (out.parent / "summary.json").write_text(summary + "\n", encoding="utf-8")
     return out
