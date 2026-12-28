@@ -79,7 +79,7 @@
 "end": "2026-12-29",
 "tech": true,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "alio:308045": {
 "id": "alio:308045",
@@ -99,7 +99,7 @@
 "end": "2026-12-29",
 "tech": true,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "alio:308057": {
 "id": "alio:308057",
@@ -160,7 +160,7 @@
 "end": "2026-12-29",
 "tech": true,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "alio:308079": {
 "id": "alio:308079",
@@ -180,7 +180,7 @@
 "end": "2026-12-30",
 "tech": false,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "alio:308125": {
 "id": "alio:308125",
@@ -200,7 +200,7 @@
 "end": "2026-12-31",
 "tech": true,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "alio:308156": {
 "id": "alio:308156",
@@ -221,7 +221,7 @@
 "end": "2026-12-31",
 "tech": true,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "alio:308166": {
 "id": "alio:308166",
@@ -241,7 +241,7 @@
 "end": "2027-01-04",
 "tech": false,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "alio:308168": {
 "id": "alio:308168",
@@ -261,7 +261,7 @@
 "end": "2027-01-03",
 "tech": false,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "alio:308170": {
 "id": "alio:308170",
@@ -281,7 +281,7 @@
 "end": "2027-01-03",
 "tech": true,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "alio:308171": {
 "id": "alio:308171",
@@ -301,7 +301,7 @@
 "end": "2026-12-31",
 "tech": false,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "alio:308180": {
 "id": "alio:308180",
@@ -321,7 +321,7 @@
 "end": "2027-01-06",
 "tech": true,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "alio:308200": {
 "id": "alio:308200",
@@ -341,7 +341,7 @@
 "end": "2027-01-01",
 "tech": true,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "alio:308234": {
 "id": "alio:308234",
@@ -361,7 +361,7 @@
 "end": "2027-01-05",
 "tech": false,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "alio:308236": {
 "id": "alio:308236",
@@ -382,7 +382,7 @@
 "end": "2027-01-05",
 "tech": true,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "alio:308250": {
 "id": "alio:308250",
@@ -402,7 +402,7 @@
 "end": "2027-01-07",
 "tech": false,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "alio:308285": {
 "id": "alio:308285",
@@ -422,7 +422,7 @@
 "end": "2027-01-07",
 "tech": false,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "alio:308291": {
 "id": "alio:308291",
@@ -442,7 +442,7 @@
 "end": "2027-01-06",
 "tech": true,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "alio:308316": {
 "id": "alio:308316",
@@ -462,7 +462,7 @@
 "end": "2027-01-06",
 "tech": true,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "alio:308334": {
 "id": "alio:308334",
@@ -482,7 +482,7 @@
 "end": "2027-01-07",
 "tech": true,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "alio:308404": {
 "id": "alio:308404",
@@ -502,7 +502,7 @@
 "end": "2027-01-11",
 "tech": true,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "alio:308408": {
 "id": "alio:308408",
@@ -522,7 +522,7 @@
 "end": "2027-01-11",
 "tech": true,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "alio:308413": {
 "id": "alio:308413",
@@ -543,7 +543,27 @@
 "end": "2027-01-11",
 "tech": true,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
+},
+"alio:308418": {
+"id": "alio:308418",
+"src": "잡알리오",
+"co": "정보통신기획평가원",
+"title": "2026년 정보통신기획평가원 직원채용(전문위원(정보보안전문가)) 공고",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308418",
+"roles": [
+"보안"
+],
+"stacks": [
+"비정규직"
+],
+"loc": "대전",
+"newbie": false,
+"start": "2026-12-29",
+"end": "2027-01-13",
+"tech": true,
+"first_seen": "2026-12-29",
+"last_seen": "2026-12-29"
 },
 "alio:308419": {
 "id": "alio:308419",
@@ -563,7 +583,7 @@
 "end": "2027-01-11",
 "tech": true,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "alio:308425": {
 "id": "alio:308425",
@@ -583,7 +603,7 @@
 "end": "2027-01-15",
 "tech": true,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "alio:308431": {
 "id": "alio:308431",
@@ -603,7 +623,7 @@
 "end": "2027-01-11",
 "tech": true,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:3937538": {
 "id": "gh:coupang:3937538",
@@ -621,7 +641,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:4765951": {
 "id": "gh:coupang:4765951",
@@ -639,7 +659,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:5621241": {
 "id": "gh:coupang:5621241",
@@ -657,7 +677,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:5848138": {
 "id": "gh:coupang:5848138",
@@ -675,7 +695,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:5923444": {
 "id": "gh:coupang:5923444",
@@ -693,7 +713,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:5923445": {
 "id": "gh:coupang:5923445",
@@ -711,7 +731,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:5981148": {
 "id": "gh:coupang:5981148",
@@ -729,7 +749,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:6137112": {
 "id": "gh:coupang:6137112",
@@ -747,7 +767,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:6765223": {
 "id": "gh:coupang:6765223",
@@ -765,7 +785,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:6850588": {
 "id": "gh:coupang:6850588",
@@ -783,7 +803,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:7002081": {
 "id": "gh:coupang:7002081",
@@ -801,7 +821,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:7058240": {
 "id": "gh:coupang:7058240",
@@ -819,7 +839,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:7182210": {
 "id": "gh:coupang:7182210",
@@ -837,7 +857,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:7351532": {
 "id": "gh:coupang:7351532",
@@ -855,7 +875,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:7446451": {
 "id": "gh:coupang:7446451",
@@ -873,7 +893,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:7948448": {
 "id": "gh:coupang:7948448",
@@ -891,7 +911,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:7998444": {
 "id": "gh:coupang:7998444",
@@ -909,7 +929,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8012236": {
 "id": "gh:coupang:8012236",
@@ -927,7 +947,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8025503": {
 "id": "gh:coupang:8025503",
@@ -945,7 +965,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8027805": {
 "id": "gh:coupang:8027805",
@@ -963,7 +983,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8048155": {
 "id": "gh:coupang:8048155",
@@ -981,7 +1001,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8054705": {
 "id": "gh:coupang:8054705",
@@ -999,7 +1019,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8068903": {
 "id": "gh:coupang:8068903",
@@ -1017,7 +1037,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8076371": {
 "id": "gh:coupang:8076371",
@@ -1035,7 +1055,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8078707": {
 "id": "gh:coupang:8078707",
@@ -1053,7 +1073,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8078891": {
 "id": "gh:coupang:8078891",
@@ -1071,7 +1091,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8083154": {
 "id": "gh:coupang:8083154",
@@ -1089,7 +1109,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8104777": {
 "id": "gh:coupang:8104777",
@@ -1126,7 +1146,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8118772": {
 "id": "gh:coupang:8118772",
@@ -1144,7 +1164,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8118791": {
 "id": "gh:coupang:8118791",
@@ -1162,7 +1182,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8118957": {
 "id": "gh:coupang:8118957",
@@ -1180,7 +1200,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8123195": {
 "id": "gh:coupang:8123195",
@@ -1198,7 +1218,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8124210": {
 "id": "gh:coupang:8124210",
@@ -1216,7 +1236,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8127212": {
 "id": "gh:coupang:8127212",
@@ -1234,7 +1254,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8130040": {
 "id": "gh:coupang:8130040",
@@ -1252,7 +1272,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8130045": {
 "id": "gh:coupang:8130045",
@@ -1270,7 +1290,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8138484": {
 "id": "gh:coupang:8138484",
@@ -1288,7 +1308,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8146344": {
 "id": "gh:coupang:8146344",
@@ -1306,7 +1326,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8146512": {
 "id": "gh:coupang:8146512",
@@ -1324,7 +1344,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8146685": {
 "id": "gh:coupang:8146685",
@@ -1342,7 +1362,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8152191": {
 "id": "gh:coupang:8152191",
@@ -1360,7 +1380,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8155714": {
 "id": "gh:coupang:8155714",
@@ -1378,7 +1398,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8155846": {
 "id": "gh:coupang:8155846",
@@ -1396,7 +1416,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8156011": {
 "id": "gh:coupang:8156011",
@@ -1414,7 +1434,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8158581": {
 "id": "gh:coupang:8158581",
@@ -1432,7 +1452,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8163725": {
 "id": "gh:coupang:8163725",
@@ -1450,7 +1470,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8166210": {
 "id": "gh:coupang:8166210",
@@ -1468,7 +1488,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8168825": {
 "id": "gh:coupang:8168825",
@@ -1504,7 +1524,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8172668": {
 "id": "gh:coupang:8172668",
@@ -1522,7 +1542,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8175803": {
 "id": "gh:coupang:8175803",
@@ -1540,7 +1560,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8175882": {
 "id": "gh:coupang:8175882",
@@ -1558,7 +1578,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8176315": {
 "id": "gh:coupang:8176315",
@@ -1576,7 +1596,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8178960": {
 "id": "gh:coupang:8178960",
@@ -1594,7 +1614,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8179127": {
 "id": "gh:coupang:8179127",
@@ -1630,7 +1650,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8184200": {
 "id": "gh:coupang:8184200",
@@ -1648,7 +1668,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8184692": {
 "id": "gh:coupang:8184692",
@@ -1666,7 +1686,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8185456": {
 "id": "gh:coupang:8185456",
@@ -1702,7 +1722,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8188914": {
 "id": "gh:coupang:8188914",
@@ -1720,7 +1740,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-07",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8189960": {
 "id": "gh:coupang:8189960",
@@ -1738,7 +1758,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8194212": {
 "id": "gh:coupang:8194212",
@@ -1756,7 +1776,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8194393": {
 "id": "gh:coupang:8194393",
@@ -1774,7 +1794,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8200018": {
 "id": "gh:coupang:8200018",
@@ -1792,7 +1812,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8200352": {
 "id": "gh:coupang:8200352",
@@ -1810,7 +1830,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8200379": {
 "id": "gh:coupang:8200379",
@@ -1828,7 +1848,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8200680": {
 "id": "gh:coupang:8200680",
@@ -1846,7 +1866,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8203041": {
 "id": "gh:coupang:8203041",
@@ -1864,7 +1884,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8203451": {
 "id": "gh:coupang:8203451",
@@ -1882,7 +1902,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8203471": {
 "id": "gh:coupang:8203471",
@@ -1901,7 +1921,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8203473": {
 "id": "gh:coupang:8203473",
@@ -1919,7 +1939,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8203551": {
 "id": "gh:coupang:8203551",
@@ -1937,7 +1957,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8209965": {
 "id": "gh:coupang:8209965",
@@ -1955,7 +1975,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8210246": {
 "id": "gh:coupang:8210246",
@@ -1973,7 +1993,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8210347": {
 "id": "gh:coupang:8210347",
@@ -1991,7 +2011,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8212610": {
 "id": "gh:coupang:8212610",
@@ -2027,7 +2047,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8222171": {
 "id": "gh:coupang:8222171",
@@ -2045,7 +2065,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8222173": {
 "id": "gh:coupang:8222173",
@@ -2063,7 +2083,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8222444": {
 "id": "gh:coupang:8222444",
@@ -2081,7 +2101,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8222485": {
 "id": "gh:coupang:8222485",
@@ -2099,7 +2119,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-18",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8236111": {
 "id": "gh:coupang:8236111",
@@ -2117,7 +2137,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8236155": {
 "id": "gh:coupang:8236155",
@@ -2135,7 +2155,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8239014": {
 "id": "gh:coupang:8239014",
@@ -2153,7 +2173,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8239021": {
 "id": "gh:coupang:8239021",
@@ -2171,7 +2191,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8239072": {
 "id": "gh:coupang:8239072",
@@ -2189,7 +2209,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8242169": {
 "id": "gh:coupang:8242169",
@@ -2207,7 +2227,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8245005": {
 "id": "gh:coupang:8245005",
@@ -2225,7 +2245,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8245169": {
 "id": "gh:coupang:8245169",
@@ -2243,7 +2263,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8245219": {
 "id": "gh:coupang:8245219",
@@ -2261,7 +2281,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8245318": {
 "id": "gh:coupang:8245318",
@@ -2279,7 +2299,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8257912": {
 "id": "gh:coupang:8257912",
@@ -2297,7 +2317,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8258098": {
 "id": "gh:coupang:8258098",
@@ -2315,7 +2335,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8258124": {
 "id": "gh:coupang:8258124",
@@ -2333,7 +2353,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8260312": {
 "id": "gh:coupang:8260312",
@@ -2351,7 +2371,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8260755": {
 "id": "gh:coupang:8260755",
@@ -2369,7 +2389,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8261495": {
 "id": "gh:coupang:8261495",
@@ -2405,7 +2425,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8273102": {
 "id": "gh:coupang:8273102",
@@ -2441,7 +2461,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8273424": {
 "id": "gh:coupang:8273424",
@@ -2459,7 +2479,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8275763": {
 "id": "gh:coupang:8275763",
@@ -2477,7 +2497,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8275773": {
 "id": "gh:coupang:8275773",
@@ -2495,7 +2515,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8275775": {
 "id": "gh:coupang:8275775",
@@ -2513,7 +2533,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-18",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8275777": {
 "id": "gh:coupang:8275777",
@@ -2531,7 +2551,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8275785": {
 "id": "gh:coupang:8275785",
@@ -2549,7 +2569,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-18",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8275787": {
 "id": "gh:coupang:8275787",
@@ -2567,7 +2587,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8275933": {
 "id": "gh:coupang:8275933",
@@ -2585,7 +2605,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8275940": {
 "id": "gh:coupang:8275940",
@@ -2604,7 +2624,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8280199": {
 "id": "gh:coupang:8280199",
@@ -2622,7 +2642,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8280308": {
 "id": "gh:coupang:8280308",
@@ -2640,7 +2660,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8280895": {
 "id": "gh:coupang:8280895",
@@ -2676,7 +2696,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-18",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8283901": {
 "id": "gh:coupang:8283901",
@@ -2694,7 +2714,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8284157": {
 "id": "gh:coupang:8284157",
@@ -2712,7 +2732,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8287891": {
 "id": "gh:coupang:8287891",
@@ -2730,7 +2750,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8288302": {
 "id": "gh:coupang:8288302",
@@ -2748,7 +2768,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8299900": {
 "id": "gh:coupang:8299900",
@@ -2766,7 +2786,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8302569": {
 "id": "gh:coupang:8302569",
@@ -2784,7 +2804,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8302678": {
 "id": "gh:coupang:8302678",
@@ -2802,7 +2822,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8302736": {
 "id": "gh:coupang:8302736",
@@ -2821,7 +2841,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8305359": {
 "id": "gh:coupang:8305359",
@@ -2839,7 +2859,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8311772": {
 "id": "gh:coupang:8311772",
@@ -2857,7 +2877,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8311802": {
 "id": "gh:coupang:8311802",
@@ -2875,7 +2895,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8311965": {
 "id": "gh:coupang:8311965",
@@ -2893,7 +2913,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8312121": {
 "id": "gh:coupang:8312121",
@@ -2911,7 +2931,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8323929": {
 "id": "gh:coupang:8323929",
@@ -2929,7 +2949,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8326697": {
 "id": "gh:coupang:8326697",
@@ -2947,7 +2967,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8330366": {
 "id": "gh:coupang:8330366",
@@ -2965,7 +2985,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8330368": {
 "id": "gh:coupang:8330368",
@@ -2983,7 +3003,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8332798": {
 "id": "gh:coupang:8332798",
@@ -3001,7 +3021,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8332949": {
 "id": "gh:coupang:8332949",
@@ -3019,7 +3039,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8333296": {
 "id": "gh:coupang:8333296",
@@ -3037,7 +3057,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8333328": {
 "id": "gh:coupang:8333328",
@@ -3055,7 +3075,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8333342": {
 "id": "gh:coupang:8333342",
@@ -3073,7 +3093,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8333651": {
 "id": "gh:coupang:8333651",
@@ -3091,7 +3111,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8335872": {
 "id": "gh:coupang:8335872",
@@ -3109,7 +3129,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8344977": {
 "id": "gh:coupang:8344977",
@@ -3127,7 +3147,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8344979": {
 "id": "gh:coupang:8344979",
@@ -3145,7 +3165,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8344981": {
 "id": "gh:coupang:8344981",
@@ -3163,7 +3183,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8344993": {
 "id": "gh:coupang:8344993",
@@ -3181,7 +3201,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8344995": {
 "id": "gh:coupang:8344995",
@@ -3199,7 +3219,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8345064": {
 "id": "gh:coupang:8345064",
@@ -3217,7 +3237,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8345102": {
 "id": "gh:coupang:8345102",
@@ -3235,7 +3255,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8345259": {
 "id": "gh:coupang:8345259",
@@ -3253,7 +3273,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8345448": {
 "id": "gh:coupang:8345448",
@@ -3271,7 +3291,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8345610": {
 "id": "gh:coupang:8345610",
@@ -3289,7 +3309,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8349086": {
 "id": "gh:coupang:8349086",
@@ -3307,7 +3327,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8351477": {
 "id": "gh:coupang:8351477",
@@ -3325,7 +3345,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8352092": {
 "id": "gh:coupang:8352092",
@@ -3343,7 +3363,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8352094": {
 "id": "gh:coupang:8352094",
@@ -3362,7 +3382,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8354733": {
 "id": "gh:coupang:8354733",
@@ -3380,7 +3400,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8354786": {
 "id": "gh:coupang:8354786",
@@ -3398,7 +3418,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8354858": {
 "id": "gh:coupang:8354858",
@@ -3416,7 +3436,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8357697": {
 "id": "gh:coupang:8357697",
@@ -3434,7 +3454,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8357760": {
 "id": "gh:coupang:8357760",
@@ -3452,7 +3472,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8358185": {
 "id": "gh:coupang:8358185",
@@ -3470,7 +3490,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8358203": {
 "id": "gh:coupang:8358203",
@@ -3488,7 +3508,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8358351": {
 "id": "gh:coupang:8358351",
@@ -3506,7 +3526,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8358475": {
 "id": "gh:coupang:8358475",
@@ -3524,7 +3544,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8364545": {
 "id": "gh:coupang:8364545",
@@ -3542,7 +3562,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8364669": {
 "id": "gh:coupang:8364669",
@@ -3560,7 +3580,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-25",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8370284": {
 "id": "gh:coupang:8370284",
@@ -3578,7 +3598,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8370427": {
 "id": "gh:coupang:8370427",
@@ -3596,7 +3616,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8370832": {
 "id": "gh:coupang:8370832",
@@ -3614,7 +3634,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8375920": {
 "id": "gh:coupang:8375920",
@@ -3632,7 +3652,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8376969": {
 "id": "gh:coupang:8376969",
@@ -3650,7 +3670,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8376973": {
 "id": "gh:coupang:8376973",
@@ -3668,7 +3688,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8376979": {
 "id": "gh:coupang:8376979",
@@ -3686,7 +3706,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8376985": {
 "id": "gh:coupang:8376985",
@@ -3704,7 +3724,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8376991": {
 "id": "gh:coupang:8376991",
@@ -3722,7 +3742,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8377643": {
 "id": "gh:coupang:8377643",
@@ -3740,7 +3760,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8381980": {
 "id": "gh:coupang:8381980",
@@ -3758,7 +3778,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8381993": {
 "id": "gh:coupang:8381993",
@@ -3794,7 +3814,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8382219": {
 "id": "gh:coupang:8382219",
@@ -3812,7 +3832,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8382373": {
 "id": "gh:coupang:8382373",
@@ -3831,7 +3851,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8391824": {
 "id": "gh:coupang:8391824",
@@ -3849,7 +3869,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8391900": {
 "id": "gh:coupang:8391900",
@@ -3867,7 +3887,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8392164": {
 "id": "gh:coupang:8392164",
@@ -3885,7 +3905,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8392834": {
 "id": "gh:coupang:8392834",
@@ -3903,7 +3923,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-07",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8394571": {
 "id": "gh:coupang:8394571",
@@ -3921,7 +3941,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8394703": {
 "id": "gh:coupang:8394703",
@@ -3939,7 +3959,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8394795": {
 "id": "gh:coupang:8394795",
@@ -3957,7 +3977,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8394819": {
 "id": "gh:coupang:8394819",
@@ -3975,7 +3995,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8394834": {
 "id": "gh:coupang:8394834",
@@ -3993,7 +4013,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8394940": {
 "id": "gh:coupang:8394940",
@@ -4011,7 +4031,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8395025": {
 "id": "gh:coupang:8395025",
@@ -4029,7 +4049,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8397940": {
 "id": "gh:coupang:8397940",
@@ -4047,7 +4067,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-25",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8397958": {
 "id": "gh:coupang:8397958",
@@ -4065,7 +4085,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8398429": {
 "id": "gh:coupang:8398429",
@@ -4083,7 +4103,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8398456": {
 "id": "gh:coupang:8398456",
@@ -4101,7 +4121,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8398473": {
 "id": "gh:coupang:8398473",
@@ -4119,7 +4139,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8398520": {
 "id": "gh:coupang:8398520",
@@ -4137,7 +4157,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8398537": {
 "id": "gh:coupang:8398537",
@@ -4155,7 +4175,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8401523": {
 "id": "gh:coupang:8401523",
@@ -4173,7 +4193,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8404550": {
 "id": "gh:coupang:8404550",
@@ -4191,7 +4211,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8410580": {
 "id": "gh:coupang:8410580",
@@ -4209,7 +4229,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8410758": {
 "id": "gh:coupang:8410758",
@@ -4227,7 +4247,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8412845": {
 "id": "gh:coupang:8412845",
@@ -4245,7 +4265,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8412871": {
 "id": "gh:coupang:8412871",
@@ -4263,7 +4283,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-04",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8412883": {
 "id": "gh:coupang:8412883",
@@ -4281,7 +4301,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8412994": {
 "id": "gh:coupang:8412994",
@@ -4299,7 +4319,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8413054": {
 "id": "gh:coupang:8413054",
@@ -4317,7 +4337,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8413325": {
 "id": "gh:coupang:8413325",
@@ -4335,7 +4355,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8413349": {
 "id": "gh:coupang:8413349",
@@ -4353,7 +4373,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8413373": {
 "id": "gh:coupang:8413373",
@@ -4371,7 +4391,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8413375": {
 "id": "gh:coupang:8413375",
@@ -4389,7 +4409,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-25",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8413572": {
 "id": "gh:coupang:8413572",
@@ -4407,7 +4427,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-25",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8413602": {
 "id": "gh:coupang:8413602",
@@ -4425,7 +4445,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-25",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8415731": {
 "id": "gh:coupang:8415731",
@@ -4443,7 +4463,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8416015": {
 "id": "gh:coupang:8416015",
@@ -4461,7 +4481,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8416338": {
 "id": "gh:coupang:8416338",
@@ -4479,7 +4499,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8416340": {
 "id": "gh:coupang:8416340",
@@ -4497,7 +4517,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8416351": {
 "id": "gh:coupang:8416351",
@@ -4515,7 +4535,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8416462": {
 "id": "gh:coupang:8416462",
@@ -4533,7 +4553,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8418350": {
 "id": "gh:coupang:8418350",
@@ -4551,7 +4571,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8418381": {
 "id": "gh:coupang:8418381",
@@ -4569,7 +4589,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8418383": {
 "id": "gh:coupang:8418383",
@@ -4587,7 +4607,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8418434": {
 "id": "gh:coupang:8418434",
@@ -4605,7 +4625,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8418436": {
 "id": "gh:coupang:8418436",
@@ -4623,7 +4643,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8418448": {
 "id": "gh:coupang:8418448",
@@ -4641,7 +4661,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8418540": {
 "id": "gh:coupang:8418540",
@@ -4659,7 +4679,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8418706": {
 "id": "gh:coupang:8418706",
@@ -4677,7 +4697,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8418785": {
 "id": "gh:coupang:8418785",
@@ -4695,7 +4715,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-30",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8419009": {
 "id": "gh:coupang:8419009",
@@ -4713,7 +4733,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8419787": {
 "id": "gh:coupang:8419787",
@@ -4731,7 +4751,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8420025": {
 "id": "gh:coupang:8420025",
@@ -4749,7 +4769,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8420251": {
 "id": "gh:coupang:8420251",
@@ -4767,7 +4787,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8420257": {
 "id": "gh:coupang:8420257",
@@ -4785,7 +4805,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8421685": {
 "id": "gh:coupang:8421685",
@@ -4803,7 +4823,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8428592": {
 "id": "gh:coupang:8428592",
@@ -4821,7 +4841,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8428609": {
 "id": "gh:coupang:8428609",
@@ -4839,7 +4859,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8428864": {
 "id": "gh:coupang:8428864",
@@ -4857,7 +4877,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8431889": {
 "id": "gh:coupang:8431889",
@@ -4875,7 +4895,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8432145": {
 "id": "gh:coupang:8432145",
@@ -4893,7 +4913,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-04",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8432215": {
 "id": "gh:coupang:8432215",
@@ -4911,7 +4931,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8432357": {
 "id": "gh:coupang:8432357",
@@ -4929,7 +4949,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8432376": {
 "id": "gh:coupang:8432376",
@@ -4947,7 +4967,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-04",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8432475": {
 "id": "gh:coupang:8432475",
@@ -4965,7 +4985,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8432580": {
 "id": "gh:coupang:8432580",
@@ -4983,7 +5003,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8432746": {
 "id": "gh:coupang:8432746",
@@ -5001,7 +5021,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8432783": {
 "id": "gh:coupang:8432783",
@@ -5019,7 +5039,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8433221": {
 "id": "gh:coupang:8433221",
@@ -5037,7 +5057,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8435788": {
 "id": "gh:coupang:8435788",
@@ -5055,7 +5075,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8435865": {
 "id": "gh:coupang:8435865",
@@ -5073,7 +5093,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-04",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8436068": {
 "id": "gh:coupang:8436068",
@@ -5091,7 +5111,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8436289": {
 "id": "gh:coupang:8436289",
@@ -5109,7 +5129,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-04",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8436683": {
 "id": "gh:coupang:8436683",
@@ -5127,7 +5147,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8440541": {
 "id": "gh:coupang:8440541",
@@ -5145,7 +5165,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-07",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8441015": {
 "id": "gh:coupang:8441015",
@@ -5163,7 +5183,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-04",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8442190": {
 "id": "gh:coupang:8442190",
@@ -5181,7 +5201,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-04",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8445081": {
 "id": "gh:coupang:8445081",
@@ -5199,7 +5219,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8445107": {
 "id": "gh:coupang:8445107",
@@ -5217,7 +5237,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-04",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8455787": {
 "id": "gh:coupang:8455787",
@@ -5235,7 +5255,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8455797": {
 "id": "gh:coupang:8455797",
@@ -5253,7 +5273,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8455811": {
 "id": "gh:coupang:8455811",
@@ -5289,7 +5309,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8455824": {
 "id": "gh:coupang:8455824",
@@ -5307,7 +5327,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8455844": {
 "id": "gh:coupang:8455844",
@@ -5325,7 +5345,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-13",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8455855": {
 "id": "gh:coupang:8455855",
@@ -5343,7 +5363,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8455867": {
 "id": "gh:coupang:8455867",
@@ -5361,7 +5381,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8460942": {
 "id": "gh:coupang:8460942",
@@ -5379,7 +5399,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8460992": {
 "id": "gh:coupang:8460992",
@@ -5397,7 +5417,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8461084": {
 "id": "gh:coupang:8461084",
@@ -5415,7 +5435,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8461088": {
 "id": "gh:coupang:8461088",
@@ -5433,7 +5453,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8461093": {
 "id": "gh:coupang:8461093",
@@ -5451,7 +5471,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8461244": {
 "id": "gh:coupang:8461244",
@@ -5469,7 +5489,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8461332": {
 "id": "gh:coupang:8461332",
@@ -5487,7 +5507,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-09",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8461647": {
 "id": "gh:coupang:8461647",
@@ -5505,7 +5525,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-09",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8461778": {
 "id": "gh:coupang:8461778",
@@ -5523,7 +5543,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-18",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8462064": {
 "id": "gh:coupang:8462064",
@@ -5541,7 +5561,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-09",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8462430": {
 "id": "gh:coupang:8462430",
@@ -5559,7 +5579,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-09",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8465793": {
 "id": "gh:coupang:8465793",
@@ -5577,7 +5597,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8465941": {
 "id": "gh:coupang:8465941",
@@ -5595,7 +5615,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-19",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8466033": {
 "id": "gh:coupang:8466033",
@@ -5613,7 +5633,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-09",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8466057": {
 "id": "gh:coupang:8466057",
@@ -5631,7 +5651,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-09",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8466099": {
 "id": "gh:coupang:8466099",
@@ -5649,7 +5669,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-09",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8466204": {
 "id": "gh:coupang:8466204",
@@ -5669,7 +5689,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8466414": {
 "id": "gh:coupang:8466414",
@@ -5687,7 +5707,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-14",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8471659": {
 "id": "gh:coupang:8471659",
@@ -5705,7 +5725,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8471665": {
 "id": "gh:coupang:8471665",
@@ -5723,7 +5743,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8471900": {
 "id": "gh:coupang:8471900",
@@ -5741,7 +5761,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8472578": {
 "id": "gh:coupang:8472578",
@@ -5759,7 +5779,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-19",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8472619": {
 "id": "gh:coupang:8472619",
@@ -5777,7 +5797,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8472675": {
 "id": "gh:coupang:8472675",
@@ -5796,7 +5816,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-14",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8472776": {
 "id": "gh:coupang:8472776",
@@ -5814,7 +5834,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8472789": {
 "id": "gh:coupang:8472789",
@@ -5832,7 +5852,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8472791": {
 "id": "gh:coupang:8472791",
@@ -5850,7 +5870,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8475678": {
 "id": "gh:coupang:8475678",
@@ -5868,7 +5888,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8475741": {
 "id": "gh:coupang:8475741",
@@ -5886,7 +5906,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8475743": {
 "id": "gh:coupang:8475743",
@@ -5904,7 +5924,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8475745": {
 "id": "gh:coupang:8475745",
@@ -5922,7 +5942,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8475876": {
 "id": "gh:coupang:8475876",
@@ -5940,7 +5960,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8475878": {
 "id": "gh:coupang:8475878",
@@ -5958,7 +5978,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8475880": {
 "id": "gh:coupang:8475880",
@@ -5976,7 +5996,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8475882": {
 "id": "gh:coupang:8475882",
@@ -5994,7 +6014,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8475912": {
 "id": "gh:coupang:8475912",
@@ -6012,7 +6032,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8476043": {
 "id": "gh:coupang:8476043",
@@ -6030,7 +6050,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-18",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8476222": {
 "id": "gh:coupang:8476222",
@@ -6049,7 +6069,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-12",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8484159": {
 "id": "gh:coupang:8484159",
@@ -6067,7 +6087,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-14",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8484170": {
 "id": "gh:coupang:8484170",
@@ -6085,7 +6105,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-14",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8484178": {
 "id": "gh:coupang:8484178",
@@ -6103,7 +6123,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-14",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8484181": {
 "id": "gh:coupang:8484181",
@@ -6121,7 +6141,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8484361": {
 "id": "gh:coupang:8484361",
@@ -6139,7 +6159,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8484517": {
 "id": "gh:coupang:8484517",
@@ -6157,7 +6177,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8484557": {
 "id": "gh:coupang:8484557",
@@ -6175,7 +6195,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8486661": {
 "id": "gh:coupang:8486661",
@@ -6193,7 +6213,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8486705": {
 "id": "gh:coupang:8486705",
@@ -6211,7 +6231,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8486715": {
 "id": "gh:coupang:8486715",
@@ -6229,7 +6249,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8486844": {
 "id": "gh:coupang:8486844",
@@ -6247,7 +6267,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8486989": {
 "id": "gh:coupang:8486989",
@@ -6265,7 +6285,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8490825": {
 "id": "gh:coupang:8490825",
@@ -6283,7 +6303,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8490827": {
 "id": "gh:coupang:8490827",
@@ -6301,7 +6321,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8491029": {
 "id": "gh:coupang:8491029",
@@ -6319,7 +6339,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-18",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8491755": {
 "id": "gh:coupang:8491755",
@@ -6337,7 +6357,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8491763": {
 "id": "gh:coupang:8491763",
@@ -6355,7 +6375,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8492362": {
 "id": "gh:coupang:8492362",
@@ -6373,7 +6393,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-18",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8492364": {
 "id": "gh:coupang:8492364",
@@ -6391,7 +6411,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8497245": {
 "id": "gh:coupang:8497245",
@@ -6409,7 +6429,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-18",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8497298": {
 "id": "gh:coupang:8497298",
@@ -6427,7 +6447,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-18",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8497393": {
 "id": "gh:coupang:8497393",
@@ -6445,7 +6465,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8497402": {
 "id": "gh:coupang:8497402",
@@ -6463,7 +6483,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-18",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8497415": {
 "id": "gh:coupang:8497415",
@@ -6481,7 +6501,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-18",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8497417": {
 "id": "gh:coupang:8497417",
@@ -6499,7 +6519,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-18",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8497496": {
 "id": "gh:coupang:8497496",
@@ -6517,7 +6537,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-18",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8497498": {
 "id": "gh:coupang:8497498",
@@ -6535,7 +6555,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-19",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8497504": {
 "id": "gh:coupang:8497504",
@@ -6553,7 +6573,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-18",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8497505": {
 "id": "gh:coupang:8497505",
@@ -6571,7 +6591,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-18",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8497699": {
 "id": "gh:coupang:8497699",
@@ -6589,7 +6609,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-19",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8497701": {
 "id": "gh:coupang:8497701",
@@ -6607,7 +6627,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8500005": {
 "id": "gh:coupang:8500005",
@@ -6625,7 +6645,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8500026": {
 "id": "gh:coupang:8500026",
@@ -6643,7 +6663,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-19",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8500057": {
 "id": "gh:coupang:8500057",
@@ -6661,7 +6681,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-19",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8500265": {
 "id": "gh:coupang:8500265",
@@ -6679,7 +6699,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-19",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8505658": {
 "id": "gh:coupang:8505658",
@@ -6697,7 +6717,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8505668": {
 "id": "gh:coupang:8505668",
@@ -6715,7 +6735,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8505686": {
 "id": "gh:coupang:8505686",
@@ -6733,7 +6753,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-25",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8505821": {
 "id": "gh:coupang:8505821",
@@ -6751,7 +6771,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8505835": {
 "id": "gh:coupang:8505835",
@@ -6769,7 +6789,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8505850": {
 "id": "gh:coupang:8505850",
@@ -6787,7 +6807,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8505857": {
 "id": "gh:coupang:8505857",
@@ -6805,7 +6825,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8505987": {
 "id": "gh:coupang:8505987",
@@ -6823,7 +6843,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8508307": {
 "id": "gh:coupang:8508307",
@@ -6841,7 +6861,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8508371": {
 "id": "gh:coupang:8508371",
@@ -6859,7 +6879,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8508459": {
 "id": "gh:coupang:8508459",
@@ -6877,7 +6897,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8508462": {
 "id": "gh:coupang:8508462",
@@ -6895,7 +6915,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8508464": {
 "id": "gh:coupang:8508464",
@@ -6913,7 +6933,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8508471": {
 "id": "gh:coupang:8508471",
@@ -6931,7 +6951,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8508583": {
 "id": "gh:coupang:8508583",
@@ -6949,7 +6969,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8508626": {
 "id": "gh:coupang:8508626",
@@ -6967,7 +6987,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8508668": {
 "id": "gh:coupang:8508668",
@@ -6985,7 +7005,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8508706": {
 "id": "gh:coupang:8508706",
@@ -7003,7 +7023,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8510399": {
 "id": "gh:coupang:8510399",
@@ -7021,7 +7041,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8510942": {
 "id": "gh:coupang:8510942",
@@ -7039,7 +7059,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8510944": {
 "id": "gh:coupang:8510944",
@@ -7057,7 +7077,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-25",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8511085": {
 "id": "gh:coupang:8511085",
@@ -7075,7 +7095,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8512520": {
 "id": "gh:coupang:8512520",
@@ -7093,7 +7113,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-25",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:coupang:8516999": {
 "id": "gh:coupang:8516999",
@@ -7111,7 +7131,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:4288939003": {
 "id": "gh:daangn:4288939003",
@@ -7129,7 +7149,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:4300801003": {
 "id": "gh:daangn:4300801003",
@@ -7147,7 +7167,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:5004587003": {
 "id": "gh:daangn:5004587003",
@@ -7165,7 +7185,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:5046757003": {
 "id": "gh:daangn:5046757003",
@@ -7184,7 +7204,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:5120737003": {
 "id": "gh:daangn:5120737003",
@@ -7202,7 +7222,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:5248527003": {
 "id": "gh:daangn:5248527003",
@@ -7220,7 +7240,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:5296522003": {
 "id": "gh:daangn:5296522003",
@@ -7238,7 +7258,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:5458903003": {
 "id": "gh:daangn:5458903003",
@@ -7256,7 +7276,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:5737120003": {
 "id": "gh:daangn:5737120003",
@@ -7274,7 +7294,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:5781885003": {
 "id": "gh:daangn:5781885003",
@@ -7292,7 +7312,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:6025085003": {
 "id": "gh:daangn:6025085003",
@@ -7310,7 +7330,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:6043519003": {
 "id": "gh:daangn:6043519003",
@@ -7329,7 +7349,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:6081125003": {
 "id": "gh:daangn:6081125003",
@@ -7347,7 +7367,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:6279926003": {
 "id": "gh:daangn:6279926003",
@@ -7365,7 +7385,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-25",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:6285317003": {
 "id": "gh:daangn:6285317003",
@@ -7383,7 +7403,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:6338693003": {
 "id": "gh:daangn:6338693003",
@@ -7419,7 +7439,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:6610455003": {
 "id": "gh:daangn:6610455003",
@@ -7438,7 +7458,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:6640363003": {
 "id": "gh:daangn:6640363003",
@@ -7456,7 +7476,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:6640388003": {
 "id": "gh:daangn:6640388003",
@@ -7474,7 +7494,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:6645636003": {
 "id": "gh:daangn:6645636003",
@@ -7492,7 +7512,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:6652141003": {
 "id": "gh:daangn:6652141003",
@@ -7511,7 +7531,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:6682245003": {
 "id": "gh:daangn:6682245003",
@@ -7529,7 +7549,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:7498021003": {
 "id": "gh:daangn:7498021003",
@@ -7548,7 +7568,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:7507320003": {
 "id": "gh:daangn:7507320003",
@@ -7566,7 +7586,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:7568233003": {
 "id": "gh:daangn:7568233003",
@@ -7584,7 +7604,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:7611095003": {
 "id": "gh:daangn:7611095003",
@@ -7602,7 +7622,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:7644271003": {
 "id": "gh:daangn:7644271003",
@@ -7621,7 +7641,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:7667450003": {
 "id": "gh:daangn:7667450003",
@@ -7639,7 +7659,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:7668837003": {
 "id": "gh:daangn:7668837003",
@@ -7657,7 +7677,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:7673064003": {
 "id": "gh:daangn:7673064003",
@@ -7675,7 +7695,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:7675338003": {
 "id": "gh:daangn:7675338003",
@@ -7693,7 +7713,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:7762062003": {
 "id": "gh:daangn:7762062003",
@@ -7711,7 +7731,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:7774455003": {
 "id": "gh:daangn:7774455003",
@@ -7729,7 +7749,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:7804386003": {
 "id": "gh:daangn:7804386003",
@@ -7747,7 +7767,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:7995038003": {
 "id": "gh:daangn:7995038003",
@@ -7765,7 +7785,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:7997859003": {
 "id": "gh:daangn:7997859003",
@@ -7783,7 +7803,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:8155959003": {
 "id": "gh:daangn:8155959003",
@@ -7801,7 +7821,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:8220771003": {
 "id": "gh:daangn:8220771003",
@@ -7856,7 +7876,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:8235601003": {
 "id": "gh:daangn:8235601003",
@@ -7874,7 +7894,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:daangn:8238366003": {
 "id": "gh:daangn:8238366003",
@@ -7910,7 +7930,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4005371201": {
 "id": "gh:furiosaai:4005371201",
@@ -7928,7 +7948,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4005375201": {
 "id": "gh:furiosaai:4005375201",
@@ -7946,7 +7966,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4005376201": {
 "id": "gh:furiosaai:4005376201",
@@ -7964,7 +7984,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4005768201": {
 "id": "gh:furiosaai:4005768201",
@@ -7982,7 +8002,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4005770201": {
 "id": "gh:furiosaai:4005770201",
@@ -8000,7 +8020,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4005771201": {
 "id": "gh:furiosaai:4005771201",
@@ -8019,7 +8039,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4005772201": {
 "id": "gh:furiosaai:4005772201",
@@ -8037,7 +8057,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4005773201": {
 "id": "gh:furiosaai:4005773201",
@@ -8055,7 +8075,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4005774201": {
 "id": "gh:furiosaai:4005774201",
@@ -8073,7 +8093,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4005776201": {
 "id": "gh:furiosaai:4005776201",
@@ -8091,7 +8111,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4005779201": {
 "id": "gh:furiosaai:4005779201",
@@ -8109,7 +8129,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4005781201": {
 "id": "gh:furiosaai:4005781201",
@@ -8127,7 +8147,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4005782201": {
 "id": "gh:furiosaai:4005782201",
@@ -8145,7 +8165,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4005784201": {
 "id": "gh:furiosaai:4005784201",
@@ -8164,7 +8184,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4005786201": {
 "id": "gh:furiosaai:4005786201",
@@ -8182,7 +8202,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4005790201": {
 "id": "gh:furiosaai:4005790201",
@@ -8200,7 +8220,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4005792201": {
 "id": "gh:furiosaai:4005792201",
@@ -8218,7 +8238,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4005793201": {
 "id": "gh:furiosaai:4005793201",
@@ -8236,7 +8256,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4005795201": {
 "id": "gh:furiosaai:4005795201",
@@ -8254,7 +8274,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4005808201": {
 "id": "gh:furiosaai:4005808201",
@@ -8272,7 +8292,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4005953201": {
 "id": "gh:furiosaai:4005953201",
@@ -8290,7 +8310,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4005964201": {
 "id": "gh:furiosaai:4005964201",
@@ -8308,7 +8328,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4006969201": {
 "id": "gh:furiosaai:4006969201",
@@ -8326,7 +8346,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4006986201": {
 "id": "gh:furiosaai:4006986201",
@@ -8344,7 +8364,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4008597201": {
 "id": "gh:furiosaai:4008597201",
@@ -8362,7 +8382,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4008598201": {
 "id": "gh:furiosaai:4008598201",
@@ -8381,7 +8401,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4008608201": {
 "id": "gh:furiosaai:4008608201",
@@ -8400,7 +8420,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4008609201": {
 "id": "gh:furiosaai:4008609201",
@@ -8418,7 +8438,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4008610201": {
 "id": "gh:furiosaai:4008610201",
@@ -8436,7 +8456,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4008612201": {
 "id": "gh:furiosaai:4008612201",
@@ -8454,7 +8474,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4008681201": {
 "id": "gh:furiosaai:4008681201",
@@ -8472,7 +8492,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4008709201": {
 "id": "gh:furiosaai:4008709201",
@@ -8490,7 +8510,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4008710201": {
 "id": "gh:furiosaai:4008710201",
@@ -8508,7 +8528,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4008769201": {
 "id": "gh:furiosaai:4008769201",
@@ -8526,7 +8546,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4008775201": {
 "id": "gh:furiosaai:4008775201",
@@ -8544,7 +8564,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:furiosaai:4009548201": {
 "id": "gh:furiosaai:4009548201",
@@ -8562,7 +8582,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8146868002": {
 "id": "gh:krafton:8146868002",
@@ -8580,7 +8600,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8339620002": {
 "id": "gh:krafton:8339620002",
@@ -8598,7 +8618,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8360146002": {
 "id": "gh:krafton:8360146002",
@@ -8616,7 +8636,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8401231002": {
 "id": "gh:krafton:8401231002",
@@ -8634,7 +8654,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8434572002": {
 "id": "gh:krafton:8434572002",
@@ -8652,7 +8672,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8465450002": {
 "id": "gh:krafton:8465450002",
@@ -8688,7 +8708,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8503503002": {
 "id": "gh:krafton:8503503002",
@@ -8706,7 +8726,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8503567002": {
 "id": "gh:krafton:8503567002",
@@ -8724,7 +8744,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8503653002": {
 "id": "gh:krafton:8503653002",
@@ -8778,7 +8798,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8514459002": {
 "id": "gh:krafton:8514459002",
@@ -8814,7 +8834,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8514533002": {
 "id": "gh:krafton:8514533002",
@@ -8832,7 +8852,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8524447002": {
 "id": "gh:krafton:8524447002",
@@ -8887,7 +8907,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8581502002": {
 "id": "gh:krafton:8581502002",
@@ -8907,7 +8927,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8581568002": {
 "id": "gh:krafton:8581568002",
@@ -8926,7 +8946,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8602195002": {
 "id": "gh:krafton:8602195002",
@@ -8962,7 +8982,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8622007002": {
 "id": "gh:krafton:8622007002",
@@ -8980,7 +9000,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8632414002": {
 "id": "gh:krafton:8632414002",
@@ -8998,7 +9018,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8636227002": {
 "id": "gh:krafton:8636227002",
@@ -9016,7 +9036,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8682261002": {
 "id": "gh:krafton:8682261002",
@@ -9035,7 +9055,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8698665002": {
 "id": "gh:krafton:8698665002",
@@ -9053,7 +9073,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8698992002": {
 "id": "gh:krafton:8698992002",
@@ -9071,7 +9091,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8728809002": {
 "id": "gh:krafton:8728809002",
@@ -9089,7 +9109,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8754001002": {
 "id": "gh:krafton:8754001002",
@@ -9107,7 +9127,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8783587002": {
 "id": "gh:krafton:8783587002",
@@ -9125,7 +9145,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8783635002": {
 "id": "gh:krafton:8783635002",
@@ -9143,7 +9163,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8794666002": {
 "id": "gh:krafton:8794666002",
@@ -9179,7 +9199,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8815857002": {
 "id": "gh:krafton:8815857002",
@@ -9253,7 +9273,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8904989002": {
 "id": "gh:krafton:8904989002",
@@ -9271,7 +9291,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8904993002": {
 "id": "gh:krafton:8904993002",
@@ -9289,7 +9309,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8908220002": {
 "id": "gh:krafton:8908220002",
@@ -9343,7 +9363,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8921074002": {
 "id": "gh:krafton:8921074002",
@@ -9582,7 +9602,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8958226002": {
 "id": "gh:krafton:8958226002",
@@ -9600,7 +9620,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8963186002": {
 "id": "gh:krafton:8963186002",
@@ -9618,7 +9638,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:krafton:8963319002": {
 "id": "gh:krafton:8963319002",
@@ -9654,7 +9674,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:moloco:6245366003": {
 "id": "gh:moloco:6245366003",
@@ -9672,7 +9692,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:moloco:7452525003": {
 "id": "gh:moloco:7452525003",
@@ -9690,7 +9710,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:moloco:7711666003": {
 "id": "gh:moloco:7711666003",
@@ -9708,7 +9728,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:moloco:7720325003": {
 "id": "gh:moloco:7720325003",
@@ -9726,7 +9746,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:moloco:8002090003": {
 "id": "gh:moloco:8002090003",
@@ -9744,7 +9764,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:moloco:8007407003": {
 "id": "gh:moloco:8007407003",
@@ -9762,7 +9782,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:sendbird:8276047002": {
 "id": "gh:sendbird:8276047002",
@@ -9780,7 +9800,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-04",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "gh:sendbird:8949518002": {
 "id": "gh:sendbird:8949518002",
@@ -9798,7 +9818,151 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-04",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
+},
+"gojobs:402071": {
+"id": "gojobs:402071",
+"src": "나라일터",
+"co": "국가과학기술연구회",
+"title": "[국가과학기술연구회] 2026년도 정규직(행정전문화) 2-1차 채용(신규-정보보안) 공고",
+"url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402071",
+"roles": [
+"보안"
+],
+"stacks": [],
+"loc": "세종",
+"newbie": null,
+"start": "2026-12-14",
+"end": "2026-12-29",
+"tech": true,
+"first_seen": "2026-12-29",
+"last_seen": "2026-12-29"
+},
+"gojobs:402074": {
+"id": "gojobs:402074",
+"src": "나라일터",
+"co": "국가과학기술연구회",
+"title": "[국가과학기술연구회] 2026년도 정규직(행정전문화) 2-1차 채용(경력-정보보안) 공고",
+"url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402074",
+"roles": [
+"보안"
+],
+"stacks": [],
+"loc": "세종",
+"newbie": false,
+"start": "2026-12-14",
+"end": "2026-12-29",
+"tech": true,
+"first_seen": "2026-12-29",
+"last_seen": "2026-12-29"
+},
+"gojobs:402360": {
+"id": "gojobs:402360",
+"src": "나라일터",
+"co": "서울특별시 은평구",
+"title": "서울특별시 은평구 시간선택제임기제공무원(AI빅데이터 분야) 채용 공고",
+"url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402360",
+"roles": [
+"데이터·AI"
+],
+"stacks": [],
+"loc": "서울",
+"newbie": null,
+"start": "2026-12-15",
+"end": "2027-01-07",
+"tech": true,
+"first_seen": "2026-12-29",
+"last_seen": "2026-12-29"
+},
+"gojobs:402554": {
+"id": "gojobs:402554",
+"src": "나라일터",
+"co": "경상북도교육청",
+"title": "2027년도 제1회 경상북도교육청 일반임기제공무원(사회복지, 학교폭력전담지원, 수학체험지도, 발명체험지도, 인공지능전시체험) 임용시험 계획 공고",
+"url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402554",
+"roles": [
+"데이터·AI"
+],
+"stacks": [],
+"loc": "경북",
+"newbie": null,
+"start": "2026-12-21",
+"end": "2027-01-06",
+"tech": true,
+"first_seen": "2026-12-29",
+"last_seen": "2026-12-29"
+},
+"gojobs:402611": {
+"id": "gojobs:402611",
+"src": "나라일터",
+"co": "국가정보원",
+"title": "2026년도 국가정보원 AI경력직(특정직 5~7급) 채용 공고",
+"url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402611",
+"roles": [
+"데이터·AI"
+],
+"stacks": [],
+"loc": "",
+"newbie": false,
+"start": "2026-12-21",
+"end": "2027-01-18",
+"tech": true,
+"first_seen": "2026-12-29",
+"last_seen": "2026-12-29"
+},
+"gojobs:402984": {
+"id": "gojobs:402984",
+"src": "나라일터",
+"co": "경기도 안양시",
+"title": "2026년 제9회 안양시 지방임기제공무원 임용시험 시행계획 공고(역학조사관, 네트워크관리, 공장·창고 화재안전 실태조사, 방문간호사, 예방접종사업 간호사, 사회적경제, 스마트도시 관제·운영, 불법주정차 단속)",
+"url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402984",
+"roles": [
+"인프라·클라우드"
+],
+"stacks": [],
+"loc": "경기",
+"newbie": null,
+"start": "2026-12-23",
+"end": "2027-01-07",
+"tech": true,
+"first_seen": "2026-12-29",
+"last_seen": "2026-12-29"
+},
+"gojobs:403100": {
+"id": "gojobs:403100",
+"src": "나라일터",
+"co": "공정거래위원회",
+"title": "공정거래위원회 일반임기제 7급(디지털포렌식) 공무원 경력경쟁채용시험 공고",
+"url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403100",
+"roles": [
+"기타"
+],
+"stacks": [],
+"loc": "세종",
+"newbie": false,
+"start": "2026-12-28",
+"end": "2027-01-07",
+"tech": true,
+"first_seen": "2026-12-29",
+"last_seen": "2026-12-29"
+},
+"gojobs:403148": {
+"id": "gojobs:403148",
+"src": "나라일터",
+"co": "농림축산식품부",
+"title": "(농림축산식품부) 인공지능 보좌역 전문임기제 나급 공무원 경력경쟁채용시험 공고",
+"url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403148",
+"roles": [
+"데이터·AI"
+],
+"stacks": [],
+"loc": "세종",
+"newbie": false,
+"start": "2026-12-28",
+"end": "2027-01-07",
+"tech": true,
+"first_seen": "2026-12-29",
+"last_seen": "2026-12-29"
 },
 "jumpit:55449910": {
 "id": "jumpit:55449910",
@@ -11094,7 +11258,7 @@
 "end": "2027-01-06",
 "tech": true,
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55682213": {
 "id": "jumpit:55682213",
@@ -11145,7 +11309,7 @@
 "end": "2026-12-30",
 "tech": true,
 "first_seen": "2026-11-30",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55688458": {
 "id": "jumpit:55688458",
@@ -11199,7 +11363,7 @@
 "end": "2027-01-03",
 "tech": true,
 "first_seen": "2026-12-05",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55689719": {
 "id": "jumpit:55689719",
@@ -11226,7 +11390,7 @@
 "end": "2027-01-03",
 "tech": true,
 "first_seen": "2026-12-05",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55690434": {
 "id": "jumpit:55690434",
@@ -11395,7 +11559,7 @@
 "end": "2026-12-29",
 "tech": true,
 "first_seen": "2026-11-30",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55706174": {
 "id": "jumpit:55706174",
@@ -11422,7 +11586,7 @@
 "end": "2026-12-29",
 "tech": true,
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55706571": {
 "id": "jumpit:55706571",
@@ -11443,7 +11607,7 @@
 "end": "2026-12-29",
 "tech": true,
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55706657": {
 "id": "jumpit:55706657",
@@ -11464,7 +11628,7 @@
 "end": "2026-12-29",
 "tech": true,
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55707850": {
 "id": "jumpit:55707850",
@@ -11490,7 +11654,7 @@
 "end": "2026-12-30",
 "tech": true,
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55728233": {
 "id": "jumpit:55728233",
@@ -11514,7 +11678,7 @@
 "end": "2026-12-31",
 "tech": true,
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55730455": {
 "id": "jumpit:55730455",
@@ -11541,7 +11705,7 @@
 "end": "2026-12-31",
 "tech": true,
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55731343": {
 "id": "jumpit:55731343",
@@ -11561,7 +11725,7 @@
 "end": "2026-12-31",
 "tech": true,
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55752072": {
 "id": "jumpit:55752072",
@@ -11583,7 +11747,7 @@
 "end": "2027-01-04",
 "tech": true,
 "first_seen": "2026-12-06",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55795669": {
 "id": "jumpit:55795669",
@@ -11603,7 +11767,7 @@
 "end": "2027-01-07",
 "tech": true,
 "first_seen": "2026-12-09",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55815836": {
 "id": "jumpit:55815836",
@@ -11625,7 +11789,7 @@
 "end": "2027-01-11",
 "tech": true,
 "first_seen": "2026-12-13",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55816088": {
 "id": "jumpit:55816088",
@@ -11651,7 +11815,7 @@
 "end": "2027-01-11",
 "tech": true,
 "first_seen": "2026-12-13",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55817724": {
 "id": "jumpit:55817724",
@@ -11678,7 +11842,7 @@
 "end": "2027-01-10",
 "tech": true,
 "first_seen": "2026-12-14",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55817799": {
 "id": "jumpit:55817799",
@@ -11705,7 +11869,7 @@
 "end": "2027-01-10",
 "tech": true,
 "first_seen": "2026-12-12",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55817865": {
 "id": "jumpit:55817865",
@@ -11733,7 +11897,7 @@
 "end": "2027-01-10",
 "tech": true,
 "first_seen": "2026-12-12",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55835642": {
 "id": "jumpit:55835642",
@@ -11757,7 +11921,7 @@
 "end": "2027-01-12",
 "tech": true,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55842088": {
 "id": "jumpit:55842088",
@@ -11778,7 +11942,7 @@
 "end": "2027-01-13",
 "tech": true,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55845299": {
 "id": "jumpit:55845299",
@@ -11801,7 +11965,7 @@
 "end": "2027-01-13",
 "tech": true,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55855125": {
 "id": "jumpit:55855125",
@@ -11825,7 +11989,7 @@
 "end": "2027-01-15",
 "tech": true,
 "first_seen": "2026-12-17",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55855807": {
 "id": "jumpit:55855807",
@@ -11848,7 +12012,7 @@
 "end": "2027-01-14",
 "tech": true,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55864447": {
 "id": "jumpit:55864447",
@@ -11874,7 +12038,7 @@
 "end": "2027-01-15",
 "tech": true,
 "first_seen": "2026-12-17",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55865788": {
 "id": "jumpit:55865788",
@@ -11899,7 +12063,7 @@
 "end": "2027-01-15",
 "tech": true,
 "first_seen": "2026-12-18",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55867928": {
 "id": "jumpit:55867928",
@@ -11926,7 +12090,7 @@
 "end": "2027-01-15",
 "tech": true,
 "first_seen": "2026-12-18",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55868032": {
 "id": "jumpit:55868032",
@@ -11952,7 +12116,7 @@
 "end": "2027-01-15",
 "tech": true,
 "first_seen": "2026-12-18",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55869422": {
 "id": "jumpit:55869422",
@@ -11977,7 +12141,7 @@
 "end": "2027-01-15",
 "tech": true,
 "first_seen": "2026-12-18",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55875191": {
 "id": "jumpit:55875191",
@@ -12001,7 +12165,7 @@
 "end": "2027-01-17",
 "tech": true,
 "first_seen": "2026-12-19",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55878623": {
 "id": "jumpit:55878623",
@@ -12022,7 +12186,7 @@
 "end": "2027-01-16",
 "tech": true,
 "first_seen": "2026-12-19",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55878992": {
 "id": "jumpit:55878992",
@@ -12051,7 +12215,7 @@
 "end": "2027-01-25",
 "tech": true,
 "first_seen": "2026-12-27",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55880118": {
 "id": "jumpit:55880118",
@@ -12075,7 +12239,7 @@
 "end": "2027-01-17",
 "tech": true,
 "first_seen": "2026-12-19",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55880137": {
 "id": "jumpit:55880137",
@@ -12097,7 +12261,7 @@
 "end": "2027-01-18",
 "tech": true,
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55881535": {
 "id": "jumpit:55881535",
@@ -12125,7 +12289,7 @@
 "end": "2027-01-23",
 "tech": true,
 "first_seen": "2026-12-25",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55891689": {
 "id": "jumpit:55891689",
@@ -12148,7 +12312,7 @@
 "end": "2027-01-19",
 "tech": true,
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55891745": {
 "id": "jumpit:55891745",
@@ -12169,7 +12333,7 @@
 "end": "2027-01-19",
 "tech": true,
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55894375": {
 "id": "jumpit:55894375",
@@ -12191,7 +12355,7 @@
 "end": "2027-01-19",
 "tech": true,
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55905677": {
 "id": "jumpit:55905677",
@@ -12212,7 +12376,7 @@
 "end": "2027-01-21",
 "tech": true,
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55906151": {
 "id": "jumpit:55906151",
@@ -12234,7 +12398,7 @@
 "end": "2027-01-20",
 "tech": true,
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55913751": {
 "id": "jumpit:55913751",
@@ -12258,7 +12422,7 @@
 "end": "2027-01-21",
 "tech": true,
 "first_seen": "2026-12-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55914916": {
 "id": "jumpit:55914916",
@@ -12281,7 +12445,7 @@
 "end": "2027-01-21",
 "tech": true,
 "first_seen": "2026-12-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55916169": {
 "id": "jumpit:55916169",
@@ -12306,7 +12470,7 @@
 "end": "2027-01-21",
 "tech": true,
 "first_seen": "2026-12-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55916209": {
 "id": "jumpit:55916209",
@@ -12326,7 +12490,7 @@
 "end": "2027-01-21",
 "tech": true,
 "first_seen": "2026-12-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55916299": {
 "id": "jumpit:55916299",
@@ -12349,7 +12513,7 @@
 "end": "2027-01-22",
 "tech": true,
 "first_seen": "2026-12-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55925935": {
 "id": "jumpit:55925935",
@@ -12370,7 +12534,7 @@
 "end": "2027-01-24",
 "tech": true,
 "first_seen": "2026-12-26",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55926336": {
 "id": "jumpit:55926336",
@@ -12398,7 +12562,7 @@
 "end": "2027-01-25",
 "tech": true,
 "first_seen": "2026-12-27",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55926587": {
 "id": "jumpit:55926587",
@@ -12425,7 +12589,7 @@
 "end": "2027-01-23",
 "tech": true,
 "first_seen": "2026-12-25",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "jumpit:55942752": {
 "id": "jumpit:55942752",
@@ -12452,7 +12616,7 @@
 "end": "2027-01-26",
 "tech": true,
 "first_seen": "2026-12-28",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:P-14276": {
 "id": "kakao:P-14276",
@@ -12470,7 +12634,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:P-14324": {
 "id": "kakao:P-14324",
@@ -12488,7 +12652,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:P-14402": {
 "id": "kakao:P-14402",
@@ -12506,7 +12670,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:P-14519": {
 "id": "kakao:P-14519",
@@ -12524,7 +12688,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:P-14558": {
 "id": "kakao:P-14558",
@@ -12542,7 +12706,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:P-14559": {
 "id": "kakao:P-14559",
@@ -12560,7 +12724,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:P-14581": {
 "id": "kakao:P-14581",
@@ -12578,7 +12742,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:P-14593": {
 "id": "kakao:P-14593",
@@ -12596,7 +12760,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:P-14595": {
 "id": "kakao:P-14595",
@@ -12614,7 +12778,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-27",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:P-14616": {
 "id": "kakao:P-14616",
@@ -12632,7 +12796,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4306": {
 "id": "kakao:S-4306",
@@ -12650,7 +12814,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4680": {
 "id": "kakao:S-4680",
@@ -12668,7 +12832,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4681": {
 "id": "kakao:S-4681",
@@ -12686,7 +12850,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4706": {
 "id": "kakao:S-4706",
@@ -12704,7 +12868,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4712": {
 "id": "kakao:S-4712",
@@ -12722,7 +12886,7 @@
 "end": "2027-02-01",
 "tech": true,
 "first_seen": "2026-12-25",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4725": {
 "id": "kakao:S-4725",
@@ -12740,7 +12904,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4730": {
 "id": "kakao:S-4730",
@@ -12758,7 +12922,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4737": {
 "id": "kakao:S-4737",
@@ -12776,7 +12940,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4740": {
 "id": "kakao:S-4740",
@@ -12794,7 +12958,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4748": {
 "id": "kakao:S-4748",
@@ -12812,7 +12976,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4750": {
 "id": "kakao:S-4750",
@@ -12831,7 +12995,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4752": {
 "id": "kakao:S-4752",
@@ -12849,7 +13013,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4754": {
 "id": "kakao:S-4754",
@@ -12867,7 +13031,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4757": {
 "id": "kakao:S-4757",
@@ -12885,7 +13049,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4761": {
 "id": "kakao:S-4761",
@@ -12903,7 +13067,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4771": {
 "id": "kakao:S-4771",
@@ -12921,7 +13085,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4775": {
 "id": "kakao:S-4775",
@@ -12939,7 +13103,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4777": {
 "id": "kakao:S-4777",
@@ -12957,7 +13121,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4778": {
 "id": "kakao:S-4778",
@@ -12975,7 +13139,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4781": {
 "id": "kakao:S-4781",
@@ -12993,7 +13157,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4784": {
 "id": "kakao:S-4784",
@@ -13011,7 +13175,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4785": {
 "id": "kakao:S-4785",
@@ -13029,7 +13193,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4786": {
 "id": "kakao:S-4786",
@@ -13047,7 +13211,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4787": {
 "id": "kakao:S-4787",
@@ -13065,7 +13229,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4788": {
 "id": "kakao:S-4788",
@@ -13083,7 +13247,7 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4789": {
 "id": "kakao:S-4789",
@@ -13101,7 +13265,7 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4807": {
 "id": "kakao:S-4807",
@@ -13119,7 +13283,7 @@
 "end": "2027-03-19",
 "tech": false,
 "first_seen": "2026-12-19",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4809": {
 "id": "kakao:S-4809",
@@ -13137,7 +13301,7 @@
 "end": "2027-03-19",
 "tech": true,
 "first_seen": "2026-12-19",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4810": {
 "id": "kakao:S-4810",
@@ -13156,7 +13320,7 @@
 "end": "2027-03-19",
 "tech": true,
 "first_seen": "2026-12-19",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 },
 "kakao:S-4811": {
 "id": "kakao:S-4811",
@@ -13174,6 +13338,6 @@
 "end": "2027-02-01",
 "tech": true,
 "first_seen": "2026-12-24",
-"last_seen": "2026-12-28"
+"last_seen": "2026-12-29"
 }
 }
