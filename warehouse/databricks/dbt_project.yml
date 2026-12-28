@@ -1,0 +1,37 @@
+# 같은 웨어하우스를 Databricks(Delta Lake)에서 도는 SQL 로 옮긴 dbt 프로젝트.
+# 원본(DuckDB)은 ../ 에 그대로 있고, 두 결과가 같은지는 cloud/compare.py 가 표마다 대조합니다.
+name: warehouse_databricks
+version: "1.0"
+profile: warehouse_databricks
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+seed-paths: ["../seeds"]            # 사전·공휴일과 이력 정의는 복사하지 않고 원본을 그대로 씀
+snapshot-paths: ["../snapshots"]
+target-path: "target"
+clean-targets: ["target"]
+
+vars:
+  raw_schema: raw                   # cloud/load_raw.py 가 원본 CSV 를 글자 그대로 넣어 두는 곳
+  quake_fresh_days: 14
+
+models:
+  +file_format: delta
+  warehouse_databricks:
+    staging:      {+materialized: view}
+    intermediate: {+materialized: view}
+    marts:        {+materialized: table}
+    analysis:     {+materialized: table}
+
+snapshots:
+  +file_format: delta
+
+seeds:
+  +file_format: delta
+  warehouse_databricks:
+    skills:
+      +column_types: {skill: string, category: string, scope: string, pattern: string}
+    packages:
+      +column_types: {registry: string, package: string, skill: string}
+    holidays_kr:
+      +column_types: {holiday_date: date, holiday_name: string}

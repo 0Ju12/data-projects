@@ -1,0 +1,79 @@
+version: 2
+models:
+  - name: stg_quakes
+    description: "USGS 지진 목록 (geo-data-pipeline 이 매일 갱신)"
+    columns:
+      - name: quake_id
+        data_tests: [unique, not_null]
+      - name: occurred_at_utc
+        data_tests: [not_null]
+      - name: mag
+        data_tests:
+          - not_null
+          - accepted_range: {arguments: {min_value: 0, max_value: 10}}
+      - name: lat
+        data_tests: [{accepted_range: {arguments: {min_value: -90, max_value: 90}}}]
+      - name: lon
+        data_tests: [{accepted_range: {arguments: {min_value: -180, max_value: 180}}}]
+      - name: depth_km
+        data_tests: [{accepted_range: {arguments: {min_value: -10, max_value: 800}}}]
+      - name: status
+        data_tests: [{accepted_values: {arguments: {values: ["reviewed", "automatic"]}}}]
+  - name: stg_weather
+    columns:
+      - name: observed_at_kst
+        data_tests: [unique, not_null]
+      - name: temp_mean
+        data_tests: [{accepted_range: {arguments: {min_value: -40, max_value: 45}}}]
+  - name: stg_jobs
+    description: "채용 공고 (Remote OK · Arbeitnow). 본문 없이 집계용 항목만"
+    columns:
+      - name: job_key
+        description: "출처:공고ID — 두 출처의 ID 가 겹쳐도 구분되도록"
+        data_tests: [unique, not_null]
+      - name: source
+        data_tests: [{accepted_values: {arguments: {values: ["remoteok", "arbeitnow"]}}}]
+      - name: title
+        data_tests: [not_null]
+      - name: posted_at_utc
+        data_tests: [not_null]
+      - name: skills_dict
+        description: "기술 이름을 뽑을 때 쓴 사전의 판 (seeds/skills.csv 내용 해시)"
+        data_tests: [not_null]
+  - name: stg_jobs_fetch_log
+    columns:
+      - name: run_date
+        data_tests: [not_null]
+  - name: stg_candles
+    description: "거래소 일봉 (업비트 KRW · 코인베이스 USD), 하루 경계 UTC 0시"
+    columns:
+      - name: exchange
+        data_tests: [{accepted_values: {arguments: {values: ["upbit", "coinbase"]}}}]
+      - name: close
+        data_tests: [not_null, {accepted_range: {arguments: {min_value: 0.000001}}}]
+      - name: volume
+        data_tests: [{accepted_range: {arguments: {min_value: 0}}}]
+  - name: stg_fx
+    columns:
+      - name: rate
+        data_tests: [not_null, {accepted_range: {arguments: {min_value: 0.000001}}}]
+      - name: quote
+        data_tests: [{accepted_values: {arguments: {values: ["KRW", "JPY", "EUR"]}}}]
+  - name: stg_pkg_downloads
+    columns:
+      - name: registry
+        data_tests: [{accepted_values: {arguments: {values: ["pypi", "npm"]}}}]
+      - name: downloads
+        data_tests: [not_null, {accepted_range: {arguments: {min_value: 0}}}]
+  - name: stg_disasters
+    columns:
+      - name: event_key
+        data_tests: [unique, not_null]
+      - name: event_type
+        data_tests: [{accepted_values: {arguments: {values: ["TC", "FL", "VO", "DR"]}}}]
+      - name: alert_level
+        data_tests: [{accepted_values: {arguments: {values: ["Green", "Orange", "Red"]}}}]
+      - name: lat
+        data_tests: [{accepted_range: {arguments: {min_value: -90, max_value: 90}}}]
+      - name: lon
+        data_tests: [{accepted_range: {arguments: {min_value: -180, max_value: 180}}}]

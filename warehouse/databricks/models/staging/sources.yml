@@ -1,0 +1,16 @@
+version: 2
+sources:
+  - name: raw
+    description: "원본 CSV 를 글자(string) 그대로 넣은 표. 형 변환은 staging 에서만 함"
+    schema: "{{ var('raw_schema') }}"
+    tables:
+      - name: quakes
+      - name: demand
+      - name: weather
+      - name: solar
+      - name: jobs
+      - name: jobs_fetch
+      - name: candles
+      - name: fx
+      - name: pkg
+      - name: disasters

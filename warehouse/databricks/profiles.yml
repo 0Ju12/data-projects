@@ -1,0 +1,20 @@
+# local  = 이 컴퓨터의 Spark + Delta Lake (계정 없이 문법과 결과를 확인)
+# cloud  = Databricks SQL 웨어하우스 (주소와 토큰은 환경변수로만 받음 — 파일에 적지 않음)
+warehouse_databricks:
+  target: local
+  outputs:
+    local:
+      type: spark
+      method: session
+      host: NA
+      schema: warehouse
+      threads: 4
+    cloud:
+      type: databricks
+      host: "{{ env_var('DATABRICKS_HOST', '') }}"
+      http_path: "{{ env_var('DATABRICKS_HTTP_PATH', '') }}"
+      token: "{{ env_var('DATABRICKS_TOKEN', '') }}"
+      catalog: "{{ env_var('DATABRICKS_CATALOG', 'workspace') }}"
+      schema: warehouse
+      threads: 4
+      session_properties: {timezone: UTC}
