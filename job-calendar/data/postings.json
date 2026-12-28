@@ -19,6 +19,48 @@
 "first_seen": "2026-12-28",
 "last_seen": "2026-12-28"
 },
+"alio:308017": {
+"id": "alio:308017",
+"src": "잡알리오",
+"co": "재단법인 한국장기조직기증원",
+"title": "(재)한국장기조직기증원 2026년 제5차 공개채용",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308017",
+"roles": [
+"기타"
+],
+"stacks": [
+"정규직",
+"비정규직"
+],
+"loc": "서울",
+"newbie": true,
+"start": "2026-12-14",
+"end": "2026-12-28",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"alio:308024": {
+"id": "alio:308024",
+"src": "잡알리오",
+"co": "한국수목원정원관리원",
+"title": "한국수목원정원관리원 2026년 제4차 신규직원 채용 공고",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308024",
+"roles": [
+"기타"
+],
+"stacks": [
+"정규직",
+"무기계약직"
+],
+"loc": "세종 외 4",
+"newbie": true,
+"start": "2026-12-11",
+"end": "2026-12-28",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
 "alio:308044": {
 "id": "alio:308044",
 "src": "잡알리오",
@@ -55,6 +97,27 @@
 "newbie": true,
 "start": "2026-12-15",
 "end": "2026-12-29",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"alio:308057": {
+"id": "alio:308057",
+"src": "잡알리오",
+"co": "선박해양플랜트연구소",
+"title": "2026년 하반기 정규직(연구직, 기술직, 행정직) 및 무기계약직(관리원) 공개채용",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308057",
+"roles": [
+"기타"
+],
+"stacks": [
+"정규직",
+"무기계약직"
+],
+"loc": "부산 외 4",
+"newbie": true,
+"start": "2026-12-14",
+"end": "2026-12-28",
 "tech": true,
 "first_seen": "2026-12-28",
 "last_seen": "2026-12-28"
@@ -139,6 +202,27 @@
 "first_seen": "2026-12-28",
 "last_seen": "2026-12-28"
 },
+"alio:308156": {
+"id": "alio:308156",
+"src": "잡알리오",
+"co": "국가생명윤리정책원",
+"title": "제2026-5차 직원 채용 공고",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308156",
+"roles": [
+"기타"
+],
+"stacks": [
+"정규직",
+"비정규직"
+],
+"loc": "서울",
+"newbie": true,
+"start": "2026-12-17",
+"end": "2026-12-31",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
 "alio:308166": {
 "id": "alio:308166",
 "src": "잡알리오",
@@ -156,6 +240,46 @@
 "start": "2026-12-18",
 "end": "2027-01-04",
 "tech": false,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"alio:308168": {
+"id": "alio:308168",
+"src": "잡알리오",
+"co": "대한석탄공사",
+"title": "2026년 한시적계약직 특별채용 공고(팀장급)",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308168",
+"roles": [
+"기타"
+],
+"stacks": [
+"비정규직"
+],
+"loc": "강원",
+"newbie": false,
+"start": "2026-12-17",
+"end": "2027-01-03",
+"tech": false,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"alio:308170": {
+"id": "alio:308170",
+"src": "잡알리오",
+"co": "대한석탄공사",
+"title": "2026년 한시적계약직 특별채용 공고(팀원급)",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308170",
+"roles": [
+"기타"
+],
+"stacks": [
+"비정규직"
+],
+"loc": "강원",
+"newbie": true,
+"start": "2026-12-17",
+"end": "2027-01-03",
+"tech": true,
 "first_seen": "2026-12-28",
 "last_seen": "2026-12-28"
 },
@@ -239,6 +363,27 @@
 "first_seen": "2026-12-28",
 "last_seen": "2026-12-28"
 },
+"alio:308236": {
+"id": "alio:308236",
+"src": "잡알리오",
+"co": "한국교육과정평가원",
+"title": "2027년 한국교육과정평가원 제1차 전문원 및 사무원(4급) 채용 공고",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308236",
+"roles": [
+"기타"
+],
+"stacks": [
+"정규직",
+"무기계약직"
+],
+"loc": "충북",
+"newbie": true,
+"start": "2026-12-21",
+"end": "2027-01-05",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
 "alio:308250": {
 "id": "alio:308250",
 "src": "잡알리오",
@@ -271,7 +416,7 @@
 "stacks": [
 "정규직"
 ],
-"loc": "인천 외 6",
+"loc": "부산 외 6",
 "newbie": false,
 "start": "2026-12-23",
 "end": "2027-01-07",
@@ -379,6 +524,47 @@
 "first_seen": "2026-12-28",
 "last_seen": "2026-12-28"
 },
+"alio:308413": {
+"id": "alio:308413",
+"src": "잡알리오",
+"co": "한국사학진흥재단",
+"title": "한국사학진흥재단 2026년 4차 직원 채용 (기간계약직 및 무기계약직)",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308413",
+"roles": [
+"기타"
+],
+"stacks": [
+"무기계약직",
+"비정규직"
+],
+"loc": "대구 외 1",
+"newbie": true,
+"start": "2026-12-28",
+"end": "2027-01-11",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"alio:308419": {
+"id": "alio:308419",
+"src": "잡알리오",
+"co": "국방기술진흥연구소",
+"title": "국방기술진흥연구소 2026년 하반기 채용형인턴 모집 공고",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308419",
+"roles": [
+"기타"
+],
+"stacks": [
+"청년인턴(채용형)"
+],
+"loc": "서울 외 2",
+"newbie": true,
+"start": "2026-12-28",
+"end": "2027-01-11",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
 "alio:308425": {
 "id": "alio:308425",
 "src": "잡알리오",
@@ -395,6 +581,26 @@
 "newbie": true,
 "start": "2026-12-28",
 "end": "2027-01-15",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"alio:308431": {
+"id": "alio:308431",
+"src": "잡알리오",
+"co": "한국의약품안전관리원",
+"title": "한국의약품안전관리원 2027년 1차 채용 공고(정규직)",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308431",
+"roles": [
+"기타"
+],
+"stacks": [
+"정규직"
+],
+"loc": "경기",
+"newbie": true,
+"start": "2026-12-28",
+"end": "2027-01-11",
 "tech": true,
 "first_seen": "2026-12-28",
 "last_seen": "2026-12-28"
@@ -9592,6 +9798,150 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-12-04",
+"last_seen": "2026-12-28"
+},
+"gojobs:402071": {
+"id": "gojobs:402071",
+"src": "나라일터",
+"co": "국가과학기술연구회",
+"title": "[국가과학기술연구회] 2026년도 정규직(행정전문화) 2-1차 채용(신규-정보보안) 공고",
+"url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402071",
+"roles": [
+"보안"
+],
+"stacks": [],
+"loc": "세종",
+"newbie": null,
+"start": "2026-12-14",
+"end": "2026-12-29",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"gojobs:402074": {
+"id": "gojobs:402074",
+"src": "나라일터",
+"co": "국가과학기술연구회",
+"title": "[국가과학기술연구회] 2026년도 정규직(행정전문화) 2-1차 채용(경력-정보보안) 공고",
+"url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402074",
+"roles": [
+"보안"
+],
+"stacks": [],
+"loc": "세종",
+"newbie": false,
+"start": "2026-12-14",
+"end": "2026-12-29",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"gojobs:402360": {
+"id": "gojobs:402360",
+"src": "나라일터",
+"co": "서울특별시 은평구",
+"title": "서울특별시 은평구 시간선택제임기제공무원(AI빅데이터 분야) 채용 공고",
+"url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402360",
+"roles": [
+"데이터·AI"
+],
+"stacks": [],
+"loc": "서울",
+"newbie": null,
+"start": "2026-12-15",
+"end": "2027-01-07",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"gojobs:402554": {
+"id": "gojobs:402554",
+"src": "나라일터",
+"co": "경상북도교육청",
+"title": "2027년도 제1회 경상북도교육청 일반임기제공무원(사회복지, 학교폭력전담지원, 수학체험지도, 발명체험지도, 인공지능전시체험) 임용시험 계획 공고",
+"url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402554",
+"roles": [
+"데이터·AI"
+],
+"stacks": [],
+"loc": "경북",
+"newbie": null,
+"start": "2026-12-21",
+"end": "2027-01-06",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"gojobs:402611": {
+"id": "gojobs:402611",
+"src": "나라일터",
+"co": "국가정보원",
+"title": "2026년도 국가정보원 AI경력직(특정직 5~7급) 채용 공고",
+"url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402611",
+"roles": [
+"데이터·AI"
+],
+"stacks": [],
+"loc": "",
+"newbie": false,
+"start": "2026-12-21",
+"end": "2027-01-18",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"gojobs:402984": {
+"id": "gojobs:402984",
+"src": "나라일터",
+"co": "경기도 안양시",
+"title": "2026년 제9회 안양시 지방임기제공무원 임용시험 시행계획 공고(역학조사관, 네트워크관리, 공장·창고 화재안전 실태조사, 방문간호사, 예방접종사업 간호사, 사회적경제, 스마트도시 관제·운영, 불법주정차 단속)",
+"url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402984",
+"roles": [
+"인프라·클라우드"
+],
+"stacks": [],
+"loc": "경기",
+"newbie": null,
+"start": "2026-12-23",
+"end": "2027-01-07",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"gojobs:403100": {
+"id": "gojobs:403100",
+"src": "나라일터",
+"co": "공정거래위원회",
+"title": "공정거래위원회 일반임기제 7급(디지털포렌식) 공무원 경력경쟁채용시험 공고",
+"url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403100",
+"roles": [
+"기타"
+],
+"stacks": [],
+"loc": "세종",
+"newbie": false,
+"start": "2026-12-28",
+"end": "2027-01-07",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"gojobs:403148": {
+"id": "gojobs:403148",
+"src": "나라일터",
+"co": "농림축산식품부",
+"title": "(농림축산식품부) 인공지능 보좌역 전문임기제 나급 공무원 경력경쟁채용시험 공고",
+"url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403148",
+"roles": [
+"데이터·AI"
+],
+"stacks": [],
+"loc": "세종",
+"newbie": false,
+"start": "2026-12-28",
+"end": "2027-01-07",
+"tech": true,
+"first_seen": "2026-12-28",
 "last_seen": "2026-12-28"
 },
 "jumpit:55449910": {

@@ -1,0 +1,17 @@
+::add-mask::0adb74bbbaa67beabccff81918a527078bf5cc5ace1%250Afe0478541dd65f0238597
+::add-mask::0adb74bbbaa67beabccff81918a527078bf5cc5ace1fe0478541dd65f0238597
+::add-mask::0adb74bbbaa67beabccff81918a527078bf5cc5ace1
+::add-mask::fe0478541dd65f0238597
+{"ts": "2026-12-28T14:50:03.658Z", "level": "info", "run_id": "52318747716", "logger": "jobcal", "event": "source", "source": "점핏", "ok": true, "rows": 49}
+{"ts": "2026-12-28T14:50:03.658Z", "level": "info", "run_id": "52318747716", "logger": "jobcal", "event": "source", "source": "카카오", "ok": true, "rows": 40}
+{"ts": "2026-12-28T14:50:03.658Z", "level": "info", "run_id": "52318747716", "logger": "jobcal", "event": "source", "source": "Greenhouse·쿠팡", "ok": true, "rows": 351}
+{"ts": "2026-12-28T14:50:03.658Z", "level": "info", "run_id": "52318747716", "logger": "jobcal", "event": "source", "source": "Greenhouse·당근", "ok": true, "rows": 39}
+{"ts": "2026-12-28T14:50:03.658Z", "level": "info", "run_id": "52318747716", "logger": "jobcal", "event": "source", "source": "Greenhouse·크래프톤", "ok": true, "rows": 33}
+{"ts": "2026-12-28T14:50:03.658Z", "level": "info", "run_id": "52318747716", "logger": "jobcal", "event": "source", "source": "Greenhouse·몰로코", "ok": true, "rows": 7}
+{"ts": "2026-12-28T14:50:03.658Z", "level": "info", "run_id": "52318747716", "logger": "jobcal", "event": "source", "source": "Greenhouse·센드버드", "ok": true, "rows": 2}
+{"ts": "2026-12-28T14:50:03.658Z", "level": "info", "run_id": "52318747716", "logger": "jobcal", "event": "source", "source": "Greenhouse·퓨리오사AI", "ok": true, "rows": 37}
+{"ts": "2026-12-28T14:50:03.658Z", "level": "info", "run_id": "52318747716", "logger": "jobcal", "event": "source", "source": "잡알리오", "ok": true, "rows": 30, "via": "api", "scanned": 511}
+{"ts": "2026-12-28T14:50:03.658Z", "level": "info", "run_id": "52318747716", "logger": "jobcal", "event": "source", "source": "나라일터", "ok": true, "rows": 8, "via": "api", "scanned": 2412}
+{"ts": "2026-12-28T14:50:03.665Z", "level": "info", "run_id": "52318747716", "logger": "jobcal", "event": "merge", "new": 18, "changed": 1, "pruned": 0, "total": 696}
+{"ts": "2026-12-28T14:50:03.679Z", "level": "info", "run_id": "52318747716", "logger": "jobcal", "event": "export", "file": "docs/jobs.json", "postings": 696, "energy": 18}
+{"ts": "2026-12-28T14:50:03.679Z", "level": "info", "run_id": "52318747716", "logger": "jobcal", "event": "history", "file": "docs/history.json", "total": 989, "past": 353, "added": 18}
