@@ -45,13 +45,13 @@ jobs:
       AIRFLOW_ALERT_REPO: ${{ github.repository }}
       AIRFLOW_OPEN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
       GITHUB_TOKEN: ${{ github.token }}
-      PG_EXEC: docker exec -i ${{ job.services.postgres.id }}   # 서버와 같은 판의 pg_dump
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip, cache-dependency-path: "warehouse/requirements*.*" }
       - run: |
+          echo "PG_EXEC=docker exec -i ${{ job.services.postgres.id }}" >> "$GITHUB_ENV"   # 서버와 같은 판의 pg_dump
           python -m venv .dbt && .dbt/bin/pip install -q -r requirements.lock
           pip install -q -r requirements-airflow.txt
       - name: 지난번에 저장한 메타데이터 DB 가져오기 (없으면 실행 기록의 다음 날부터 새로 시작)
