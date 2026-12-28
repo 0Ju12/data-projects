@@ -10,40 +10,18 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
-      - env:
+      - uses: actions/checkout@v4
+      - working-directory: power-demand
+        env:
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
         run: |
           python3 - <<'PY'
-          import os, re, urllib.error, urllib.parse, urllib.request
-          raw = os.environ.get("DATA_GO_KR_KEY", "")
-          key = raw.strip()
-          parts = key.split()
-          one = "".join(parts)
-          print("조각 수:", len(parts), "/ 줄바꿈:", "\n" in key, "/ 한글 섞임:", bool(re.search("[가-힣]", key)))
-          PAT = {"16진수 64자": r"(?<![0-9a-fA-F])[0-9a-fA-F]{64}(?![0-9a-fA-F])", "Decoding 88자": r"[A-Za-z0-9+/]{86}==", "Encoding": r"(?:[A-Za-z0-9]|%2[BF]){86}%3D%3D"}
-          cands = {}
-          for where, text in (("원문", key), ("공백 뺀 글", one)):
-              for name, pat in PAT.items():
-                  got = set(re.findall(pat, text))
-                  print(where, name, "찾은 수:", len(got))
-                  for g in got: cands.setdefault(urllib.parse.unquote(g), f"{where} {name}")
-          cands.setdefault(urllib.parse.unquote(one), "공백만 뺌")
-          print("영문·숫자·기호만으로 됨:", bool(re.fullmatch(r"[A-Za-z0-9+/=%]+", one)), "/ 길이 구간:", "64 미만" if len(one) < 64 else "64" if len(one) == 64 else "65~87" if len(one) < 88 else "88" if len(one) == 88 else "88 초과")
-          def hide(s):
-              for k in [raw, key, one, *parts, *cands, *(urllib.parse.quote(c, safe="") for c in cands)]:
-                  if len(k) > 5: s = s.replace(k, "[키]")
-              return s
-          P = "https://apis.data.go.kr/B552115/Sukub5mToday/getSukub5mToday"
-          J = "https://apis.data.go.kr/1051000/recruitment/list"
-          for k, label in list(cands.items())[:4]:
-              for name, url, extra in (("전력", P, {"dataType": "xml"}), ("채용정보", J, {"resultType": "json"})):
-                  q = urllib.parse.urlencode({"serviceKey": k, "pageNo": 1, "numOfRows": 1, **extra})
-                  try:
-                      with urllib.request.urlopen(urllib.request.Request(url + "?" + q, headers={"User-Agent": "power-demand-live"}), timeout=20) as r:
-                          st, b = r.status, r.read()
-                  except urllib.error.HTTPError as e:
-                      st, b = e.code, e.read()
-                  except Exception as e:
-                      print(label, name, "연결 실패", type(e).__name__); continue
-                  print(label, "|", name, st, "|", re.sub(r"\s+", " ", hide(b.decode("utf-8", "replace")))[:500])
+          import importlib.util, os
+          spec = importlib.util.spec_from_file_location("collect", "powerfc/collect.py")
+          c = importlib.util.module_from_spec(spec); spec.loader.exec_module(c)
+          rows = c.fetch("".join(os.environ["DATA_GO_KR_KEY"].split()))
+          print("행", len(rows), "열", sorted(rows[0]))
+          for r in rows[:3] + rows[-2:]: print(r)
+          print("forecastLoad 값들:", sorted({r.get("forecastLoad") for r in rows}))
+          for h, (mw, n) in sorted(c.to_hourly(rows).items()): print(h, round(mw, 1), n)
           PY
