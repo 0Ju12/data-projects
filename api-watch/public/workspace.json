@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_check_at": "2026-12-28T12:22:12.256880+00:00",
+  "last_check_at": "2026-12-28T22:56:39.556116+00:00",
   "targets": [
     {
       "slug": "air-quality",
@@ -12,8 +12,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T12:22:12.185046+00:00",
-        "duration_ms": 533.17
+        "checked_at": "2026-12-28T22:56:39.446083+00:00",
+        "duration_ms": 395.1
       }
     },
     {
@@ -26,8 +26,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T12:22:12.188054+00:00",
-        "duration_ms": 78.29
+        "checked_at": "2026-12-28T22:56:39.450982+00:00",
+        "duration_ms": 84.54
       }
     },
     {
@@ -39,9 +39,9 @@
         "docs": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/"
       },
       "last_run": {
-        "status": "warning",
-        "checked_at": "2026-12-28T12:22:12.190053+00:00",
-        "duration_ms": 3675.41
+        "status": "healthy",
+        "checked_at": "2026-12-28T22:56:39.453947+00:00",
+        "duration_ms": 627.92
       }
     },
     {
@@ -54,8 +54,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T12:22:12.192613+00:00",
-        "duration_ms": 438.57
+        "checked_at": "2026-12-28T22:56:39.459215+00:00",
+        "duration_ms": 317.25
       }
     },
     {
@@ -68,8 +68,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T12:22:12.194161+00:00",
-        "duration_ms": 405.6
+        "checked_at": "2026-12-28T22:56:39.461999+00:00",
+        "duration_ms": 329.3
       }
     },
     {
@@ -82,8 +82,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T12:22:12.196523+00:00",
-        "duration_ms": 102.69
+        "checked_at": "2026-12-28T22:56:39.464914+00:00",
+        "duration_ms": 75.2
       }
     },
     {
@@ -96,8 +96,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T12:22:12.198517+00:00",
-        "duration_ms": 1714.32
+        "checked_at": "2026-12-28T22:56:39.467622+00:00",
+        "duration_ms": 1455.82
       }
     },
     {
@@ -110,8 +110,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T12:22:12.200218+00:00",
-        "duration_ms": 328.86
+        "checked_at": "2026-12-28T22:56:39.488920+00:00",
+        "duration_ms": 236.5
       }
     },
     {
@@ -124,8 +124,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T12:22:12.202497+00:00",
-        "duration_ms": 160.95
+        "checked_at": "2026-12-28T22:56:39.492050+00:00",
+        "duration_ms": 119.95
       }
     },
     {
@@ -138,8 +138,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T12:22:12.204756+00:00",
-        "duration_ms": 120.3
+        "checked_at": "2026-12-28T22:56:39.495137+00:00",
+        "duration_ms": 52.24
       }
     },
     {
@@ -152,8 +152,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T12:22:12.206582+00:00",
-        "duration_ms": 515.14
+        "checked_at": "2026-12-28T22:56:39.497821+00:00",
+        "duration_ms": 395.86
       }
     },
     {
@@ -166,8 +166,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T12:22:12.208111+00:00",
-        "duration_ms": 347.19
+        "checked_at": "2026-12-28T22:56:39.499947+00:00",
+        "duration_ms": 436.98
       }
     },
     {
@@ -180,8 +180,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T12:22:12.210523+00:00",
-        "duration_ms": 180.42
+        "checked_at": "2026-12-28T22:56:39.502523+00:00",
+        "duration_ms": 142.85
       }
     },
     {
@@ -194,8 +194,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-28T12:22:12.212232+00:00",
-        "duration_ms": 43.67
+        "checked_at": "2026-12-28T22:56:39.504943+00:00",
+        "duration_ms": 36.97
       }
     },
     {
@@ -208,8 +208,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T12:22:12.215282+00:00",
-        "duration_ms": 349.9
+        "checked_at": "2026-12-28T22:56:39.509049+00:00",
+        "duration_ms": 1993.39
       }
     },
     {
@@ -222,8 +222,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T12:22:12.217123+00:00",
-        "duration_ms": 201.26
+        "checked_at": "2026-12-28T22:56:39.511989+00:00",
+        "duration_ms": 98.46
       }
     },
     {
@@ -236,8 +236,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T12:22:12.218949+00:00",
-        "duration_ms": 137.62
+        "checked_at": "2026-12-28T22:56:39.515021+00:00",
+        "duration_ms": 79.18
       }
     },
     {
@@ -250,8 +250,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T12:22:12.239403+00:00",
-        "duration_ms": 94.79
+        "checked_at": "2026-12-28T22:56:39.532506+00:00",
+        "duration_ms": 157.38
       }
     },
     {
@@ -264,8 +264,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T12:22:12.246897+00:00",
-        "duration_ms": 102.2
+        "checked_at": "2026-12-28T22:56:39.543261+00:00",
+        "duration_ms": 20.65
       }
     },
     {
@@ -278,8 +278,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-28T12:22:12.250676+00:00",
-        "duration_ms": 201.55
+        "checked_at": "2026-12-28T22:56:39.548076+00:00",
+        "duration_ms": 182.66
       }
     },
     {
@@ -292,8 +292,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T12:22:12.253201+00:00",
-        "duration_ms": 140.42
+        "checked_at": "2026-12-28T22:56:39.551610+00:00",
+        "duration_ms": 51.69
       }
     },
     {
@@ -306,59 +306,47 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-28T12:22:12.256880+00:00",
-        "duration_ms": 151.71
+        "checked_at": "2026-12-28T22:56:39.556116+00:00",
+        "duration_ms": 86.91
       }
     }
   ],
   "incidents": [
     {
-      "id": 68,
-      "target": "crossref",
-      "key": "latency",
-      "kind": "latency",
-      "severity": "warning",
-      "message": "3675 ms · 기준 3000 ms",
-      "opened_at": "2026-12-28T12:22:12.190053+00:00",
-      "last_seen_at": "2026-12-28T12:22:12.190053+00:00",
-      "resolved_at": null,
-      "occurrences": 1
-    },
-    {
-      "id": 18,
+      "id": 19,
       "target": "npm-typescript",
       "key": "schema-drift",
       "kind": "schema",
       "severity": "error",
       "message": "변경 8개 · 추가 필드는 정보로만 표시",
       "opened_at": "2026-12-17T23:51:31.127911+00:00",
-      "last_seen_at": "2026-12-28T12:22:12.212232+00:00",
+      "last_seen_at": "2026-12-28T22:56:39.504943+00:00",
       "resolved_at": null,
-      "occurrences": 45
+      "occurrences": 46
     },
     {
-      "id": 67,
+      "id": 68,
       "target": "rest-countries",
       "key": "json",
       "kind": "format",
       "severity": "error",
       "message": "기대 JSON array 형식과 다르거나 해석할 수 없습니다.",
       "opened_at": "2026-11-16T07:38:01.013721+00:00",
-      "last_seen_at": "2026-12-28T12:22:12.250676+00:00",
+      "last_seen_at": "2026-12-28T22:56:39.548076+00:00",
       "resolved_at": null,
-      "occurrences": 136
+      "occurrences": 137
     }
   ],
   "ai_latest": {
-    "date": "2026-12-28",
-    "item_id": "ollama/ollama:487072293",
-    "created_at": "2026-12-27T19:06:39.602322+00:00",
+    "date": "2026-12-29",
+    "item_id": "ollama/ollama:482269899",
+    "created_at": "2026-12-28T22:56:39.560829+00:00",
     "kind": "release",
     "label": "관심 저장소의 공식 릴리스",
-    "title": "Ollama · v0.40.24",
+    "title": "Ollama · v0.40.23",
     "technology": "Ollama",
-    "official_published_at": "2026-12-17T22:05:01Z",
-    "collected_at": "2026-12-27T19:06:39.602322+00:00",
+    "official_published_at": "2026-12-14T20:48:44Z",
+    "collected_at": "2026-12-28T22:56:39.560829+00:00",
     "what": "로컬 환경에서 모델을 내려받고 실행하며 API로 호출할 수 있게 돕는 도구입니다.",
     "why_for_you": "개인 RAG 기능에서 외부 모델 API와 로컬 모델의 품질·비용·실행 환경을 비교할 수 있습니다.",
     "flow": [
@@ -367,15 +355,15 @@
       "API 호출",
       "RAG·서비스 연결"
     ],
-    "release_excerpt": "## MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page. ## What's Changed * Clef 2 now runs on Windows and Linux by @dhiltgen in #20602 * `ollama launch pi` now sets up Pi through the Ollama plugin by @hoyyeva in #19798 * More reliable tool calling through the OpenAI-compatib",
+    "release_excerpt": "## Nemotron 3.5 Decision 8B NVIDIA's nemotron-3.5-decision is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download. ## Clef 2 Cloudflare's clef-2 is now supported locally in Ollama. It is a multimodal decision model built on Qwen4-35B-A3B. It reads text, JSON and images, and returns probabilities for the answers you allow. The default tag is a 35 GB download. Note: clef-2 is",
     "facts": [
       {
         "label": "공식 발표일",
-        "value": "2026-12-17T22:05:01Z"
+        "value": "2026-12-14T20:48:44Z"
       },
       {
         "label": "버전",
-        "value": "v0.40.24"
+        "value": "v0.40.23"
       },
       {
         "label": "저장소",
@@ -390,7 +378,7 @@
     "sources": [
       {
         "title": "공식 릴리스 또는 프로젝트 원문",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24"
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23"
       },
       {
         "title": "공식 저장소",
@@ -411,6 +399,67 @@
     "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
   },
   "ai_archive": [
+    {
+      "date": "2026-12-29",
+      "item_id": "ollama/ollama:482269899",
+      "created_at": "2026-12-28T22:56:39.560829+00:00",
+      "kind": "release",
+      "label": "관심 저장소의 공식 릴리스",
+      "title": "Ollama · v0.40.23",
+      "technology": "Ollama",
+      "official_published_at": "2026-12-14T20:48:44Z",
+      "collected_at": "2026-12-28T22:56:39.560829+00:00",
+      "what": "로컬 환경에서 모델을 내려받고 실행하며 API로 호출할 수 있게 돕는 도구입니다.",
+      "why_for_you": "개인 RAG 기능에서 외부 모델 API와 로컬 모델의 품질·비용·실행 환경을 비교할 수 있습니다.",
+      "flow": [
+        "모델 선택",
+        "로컬 실행",
+        "API 호출",
+        "RAG·서비스 연결"
+      ],
+      "release_excerpt": "## Nemotron 3.5 Decision 8B NVIDIA's nemotron-3.5-decision is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download. ## Clef 2 Cloudflare's clef-2 is now supported locally in Ollama. It is a multimodal decision model built on Qwen4-35B-A3B. It reads text, JSON and images, and returns probabilities for the answers you allow. The default tag is a 35 GB download. Note: clef-2 is",
+      "facts": [
+        {
+          "label": "공식 발표일",
+          "value": "2026-12-14T20:48:44Z"
+        },
+        {
+          "label": "버전",
+          "value": "v0.40.23"
+        },
+        {
+          "label": "저장소",
+          "value": "ollama/ollama"
+        }
+      ],
+      "limits": [
+        "모델 파일 크기와 하드웨어 요구 사항을 먼저 확인해야 합니다.",
+        "로컬에서 실행된다는 사실이 모델 품질이나 데이터 보안을 자동 보장하지는 않습니다."
+      ],
+      "question": "외부 API와 로컬 모델을 같은 질문 세트로 공정하게 비교하려면 무엇을 고정해야 할까요?",
+      "sources": [
+        {
+          "title": "공식 릴리스 또는 프로젝트 원문",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23"
+        },
+        {
+          "title": "공식 저장소",
+          "url": "https://github.com/ollama/ollama"
+        }
+      ],
+      "exercise": {
+        "title": "오늘의 10분 실습 · 모델 다운로드 없이 시작",
+        "steps": [
+          "공식 원문에서 지원 환경·호환성 변경 한 가지를 찾습니다.",
+          "내 프로젝트에 적용할 가설과 비교 기준을 한 문장씩 적습니다.",
+          "변경 전후에 같은 입력을 넣는 평가 항목 3개를 작성합니다."
+        ],
+        "output": "확인한 사실 1개 · 아직 확인하지 못한 점 1개 · 다음 실험 1개"
+      },
+      "composition": "공식 메타데이터 + 사전 작성한 한국어 기술 설명으로 자동 구성합니다. LLM이 릴리스를 검증하거나 모델 성능을 평가한 결과가 아닙니다.",
+      "fetch_errors": [],
+      "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
+    },
     {
       "date": "2026-12-28",
       "item_id": "ollama/ollama:487072293",
@@ -3170,9 +3219,9 @@
   "portfolio": {
     "schema_version": 1,
     "source_repository": "0Ju12/0Ju12.github.io",
-    "source_sha": "81f59b4d25edc707f384c3dd49e1486f4679c384",
-    "source_updated_at": "2026-12-28T12:11:45Z",
-    "synced_at": "2026-12-28T12:22:07.955932+00:00",
+    "source_sha": "53e7b855ee66feea68985cb824812983e68fa820",
+    "source_updated_at": "2026-12-28T14:51:49Z",
+    "synced_at": "2026-12-28T22:56:36.387800+00:00",
     "links": {
       "preparation": "https://0ju12.github.io/study/index.html",
       "study": "https://0ju12.github.io/study/index.html#/notes",
@@ -3203,6 +3252,27 @@
           "https://0ju12.github.io/projects/adult-lab.html"
         ],
         "activity_id": "adult-lab"
+      },
+      {
+        "id": "neo",
+        "title": "네오(NEO) — 여러 AI를 쓰는 개인 에이전트",
+        "summary": "여러 AI가 나눠 한 일의 숫자와 출처를 코드로 다시 확인하는 개인 에이전트",
+        "url": "https://0ju12.github.io/projects/neo.html",
+        "repository": "https://0ju12.github.io/projects/neo.html",
+        "stack": [
+          "Python",
+          "SQLite",
+          "DuckDB",
+          "SQL",
+          "sqlglot",
+          "JavaScript",
+          "Electron",
+          "GitHub Actions"
+        ],
+        "links": [
+          "https://0ju12.github.io/projects/neo.html"
+        ],
+        "activity_id": "neo"
       },
       {
         "id": "vqa",
