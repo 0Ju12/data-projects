@@ -39,39 +39,57 @@ CV 오차가 시험 오차보다 큰 것은 4~6월 검증 겹이 학습 데이�
 
 ![forecast](reports/forecast.png)
 
-## 매일 실전 채점 (`powerfc/live.py`)
+## 매일 실전 채점
 
-백테스트(2025 시험 구간)는 한 번 잰 숫자라, 운영하면 어떻게 되는지는 말해 주지 않습니다. 그래서 매일 0시 직후 그날 24시간을 예측해
-`data/live/forecasts.csv` 에 기록하고(한 번 쓴 예측은 고치지 않음), 실제 수요가 모이면 오차를 채점해 아래 표와 `reports/live.json` 에 쌓습니다.
+백테스트(2025 시험 구간)는 한 번 잰 숫자라, 운영하면 어떻게 되는지는 말해 주지 않습니다. 그래서 **내일 24시간을 오늘 밤에 예측해 먼저 기록하고**, 그날이 지나면 실제 수요로 채점합니다.
+결과는 [매일 채점 화면](https://0ju12.github.io/data-projects/power/live.html)에서 봅니다.
 
-- 모델: 기온 없는 후보 중 롤링 CV 최선인 선형 + GBM 평균(백테스트 3.44%). 매일 그날까지의 실제 수요 전체로 다시 학습합니다.
-- 경고: 최근 7일 MAPE 가 같은 7일의 '지난주 같은 시각' 기준선보다 나쁘면 drift 로 표시합니다.
-- 공휴일: 2026-12 ~ 2027-12 공휴일을 `powerfc/data.py` 에 넣었습니다(월력요항 기준, 새 공휴일 지정은 시행이 확정된 뒤 추가).
+```mermaid
+flowchart LR
+  K[전력거래소<br/>5분 단위 실제 수요] -->|23:12 부터 15분마다 4번| P[한국 PC<br/>powerfc.collect]
+  P -->|push| B[(power-live 브랜치<br/>actual_hourly.csv)]
+  B -->|push 때마다| A[GitHub Actions<br/>powerfc.live]
+  A -->|내일 예측을 끝에 덧붙임| F[(forecasts.csv)]
+  A -->|끝난 날 채점| L[(live.json)] --> W[매일 채점 화면]
+```
 
-<!-- live:start -->
-아직 채점한 날이 없습니다. 한국 PC 에서 수집을 시작하면 8일 뒤부터 예측하고, 그다음 날부터 채점합니다.
-<!-- live:end -->
+**점수를 믿을 수 있게 지키는 것**
+
+- **미리 기록**: 예측은 대상 날짜가 시작되기 전(전날 23:50 까지)에만 씁니다. 예측은 PC 가 아니라 GitHub Actions 가 하므로 만든 시각이 공개 실행 기록으로 남고, 화면의 날짜마다 그 실행으로 가는 링크가 있습니다.
+- **고치지 않음**: `powerfc.live verify` 가 매번 `forecasts.csv` 의 모든 커밋이 '끝에 덧붙이기'였는지, 커밋 시각이 대상 날짜보다 앞서는지 검사하고, 어긋나면 채점을 멈춥니다.
+- **빠진 날은 빠진 날로**: PC 가 꺼져 예측을 못 올렸거나 실제 수요가 한 시간이라도 비면 채점하지 않고 '빠진 날'로 셉니다. 나중에 예측을 채워 넣지 않습니다.
+- **기준선과 비교**: '지난주 같은 시각' 값을 모델 예측과 같은 순간에 같은 파일에 기록합니다. 최근 7일이 기준선보다 나쁘면 화면에 그대로 알립니다.
+
+**모델**: 기온 없는 후보 중 롤링 CV 최선인 선형 + GBM 평균(백테스트 3.44%). 매일 그날까지의 실제 수요로 다시 학습합니다. 예측할 때 아직 끝나지 않은 23시 구간은 '지난주 23시 × (오늘 22시 ÷ 지난주 22시)'로 어림합니다.
+
+### 연습: 2025년 자료로 다시 돌려 본 결과 (실전 점수 아님)
+
+`python -m powerfc.replay` 는 10~12월의 하루마다 전날 23시 12분에 알 수 있던 수요만 주고, 실전과 같은 함수로 예측·채점합니다.
+
+| 구간 | 모델 | 지난주 같은 시각 | 모델이 더 정확했던 날 |
+|---|---|---|---|
+| 전체 92일 | **3.18%** | 6.17% | 62일 |
+| 추석 연휴의 영향이 끝난 10/18 이후 75일 | 2.99% | 3.84% | 47일 |
+| 휴일이 없던 11월 30일 | 2.92% | 2.93% | 14일 |
+
+차이는 대부분 연휴와 추워지는 12월에서 납니다. 평범한 11월에는 기준선과 같은 수준이라, 실전에서도 그런 달이 있을 것으로 봅니다. 가장 많이 틀린 날은 긴 연휴 직후 첫 평일(10/13, 12.33%)입니다.
 
 ### 한국 PC 에서 시작하기 (한 번만)
 
-전력거래소 자료가 있는 공공데이터포털은 해외 IP 를 막아 GitHub Actions·Codespace 에서는 받지 못합니다. 그래서 받기는 한국 PC 에서 하고, 결과 파일만 커밋합니다.
+공공데이터포털은 해외 서버의 호출을 막아 GitHub Actions 에서는 받지 못합니다. PC 는 실제 수요를 받아 올리기만 하고, 추가로 설치할 파이썬 패키지는 없습니다.
 
-1. 공공데이터포털에서 '전력수급'으로 검색해 **한국전력거래소의 5분 단위 전력수급 현황 API** 를 활용 신청합니다. 승인되면 '미리보기'의 요청 주소(인증키 포함)를 복사합니다.
-2. 명령 프롬프트에서 주소를 저장하고 한 번 받아 봅니다. 시각·수요 항목을 못 찾으면 `data/live/last_response.txt` 를 보고 `setx KPX_FIELD 항목이름` 으로 수요 항목을 지정합니다.
+1. 공공데이터포털에서 [한국전력거래소_오늘전력수급현황조회_GW](https://www.data.go.kr/data/15158703/openapi.do)를 활용 신청합니다(개발계정 자동승인, 하루 100번).
+2. Windows 의 '계정의 환경 변수 편집'에서 사용자 변수 `DATA_GO_KR_KEY` 에 일반 인증키를 넣습니다. 키는 저장소·로그·오류 문구 어디에도 쓰지 않습니다.
+3. 새 명령 프롬프트에서 한 번 돌려 보고, 작업 스케줄러에 등록합니다. 처음 실행하면 저장소 옆에 `power-live` 폴더(같은 이름의 브랜치)가 생깁니다.
    ```bat
-   setx KPX_URL "복사한 요청 주소"
    cd %USERPROFILE%\data-projects\power-demand
-   pip install -r requirements.lock
-   python -m powerfc.live fetch
-   ```
-3. 작업 스케줄러에 등록합니다. 응답이 하루치 5분 자료를 다 주면 첫 줄만, 지금 값 하나만 주면 두 줄 다 등록합니다.
-   ```bat
-   schtasks /Create /SC DAILY /ST 00:20 /TN power-live /TR "%USERPROFILE%\data-projects\power-demand\live_daily.cmd"
-   schtasks /Create /SC MINUTE /MO 5 /TN power-live-fetch /TR "%USERPROFILE%\data-projects\power-demand\live_daily.cmd fetch"
+   live_daily.cmd
+   type ..\..\power-live.log
+   schtasks /Create /SC DAILY /ST 23:12 /RI 15 /DU 0000:50 /TN power-live /TR "\"%CD%\live_daily.cmd\""
    ```
 
-PC 가 꺼져 있던 시간은 비어 그날은 채점하지 않고 '대기'로 남깁니다(5분 자료 12개 중 10개 이상 있는 시간만 씀).
-
+실제 수요가 8일 모이면 첫 예측을 올립니다. 이 API 는 그날 자료만 주므로 23시대에 PC 가 꺼져 있던 날은 빠집니다.
+지난 자료는 전력거래소의 [전력수급현황 내려받기](https://openapi.kpx.or.kr/sukub.do)(3개월 단위) CSV 를 `python -m powerfc.collect --dir ..\..\power-live --file 받은파일.csv --push` 로 넣을 수 있습니다. 실제 수요만 채워지고, 지나간 날의 예측은 생기지 않습니다.
 
 **직접 보기 → [전력 수요 예측 탐색기](https://0ju12.github.io/data-projects/power/)** — 시험 구간(10~12월) 날짜를 골라 실제 수요와 모델 4종의 시간별 예측을 비교하고, 날짜별 오차 달력·가장 많이 틀린 날을 볼 수 있습니다 (`python -m powerfc.run` 이 `explorer/predictions.json` 을 만듦).
 
@@ -87,6 +105,7 @@ PC 가 꺼져 있던 시간은 비어 그날은 채점하지 않고 '대기'로 
 
 ```bash
 pip install numpy scikit-learn matplotlib pytest
+python -m powerfc.replay  # 실전과 같은 절차를 2025년 자료로 연습 → explorer/replay.json
 python -m powerfc.run     # 기온 파일이 없으면 Open-Meteo 에서 한 번 받음
-python -m pytest -q       # 10 passed (지연값 누수, 모델 선택이 시험 구간을 보지 않는지, 매일 채점의 수집·기록·채점 포함)
+python -m pytest -q       # 19 passed (지연값 누수, 모델 선택이 시험 구간을 보지 않는지, 매일 채점의 수집·기록·변조 검사·채점 포함)
 ```

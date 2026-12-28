@@ -140,7 +140,7 @@ def fetch(key: str, opener=urllib.request.urlopen) -> list[dict]:
     key = urllib.parse.unquote(key.strip()) if "%" in key else key.strip()  # Encoding 키를 넣어도 동작
     rows: list[dict] = []
     for page in range(1, 8):
-        q = urllib.parse.urlencode({"serviceKey": key, "pageNo": page, "numOfRows": PAGE_ROWS, "dataType": "json"})
+        q = urllib.parse.urlencode({"serviceKey": key, "pageNo": page, "numOfRows": PAGE_ROWS, "dataType": "xml"})
         req = urllib.request.Request(f"{URL}?{q}", headers={"User-Agent": "power-demand-live"})
         try:
             with opener(req, timeout=60) as r:

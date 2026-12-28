@@ -1,6 +1,7 @@
 @echo off
-rem 매일 실전 채점의 PC 쪽 — 전력거래소 5분 수요를 받아 power-live 브랜치에 올림 (README '매일 실전 채점')
-rem 예측과 채점은 GitHub Actions 가 합니다. 인증키는 환경변수 DATA_GO_KR_KEY 에만 있습니다.
+rem PC side of the daily live scoring. See "power-demand/README.md".
+rem Gets today's 5-minute demand from the public data portal and pushes it to the power-live branch.
+rem Forecasting and scoring run on GitHub Actions. The key stays in the user variable DATA_GO_KR_KEY.
 setlocal
 set PYTHONUTF8=1
 cd /d %~dp0
@@ -9,7 +10,8 @@ if not exist "%LIVE%\.git" (
   git fetch -q origin power-live:refs/remotes/origin/power-live || exit /b 1
   git worktree add -q --track -B power-live "%LIVE%" origin/power-live || exit /b 1
 )
+echo [%date% %time%] >> "%LIVE%\..\power-live.log"
 python -m powerfc.collect --dir "%LIVE%" --push >> "%LIVE%\..\power-live.log" 2>&1
 set RC=%errorlevel%
-rem 코드 갱신은 맨 뒤에 — 실행 중인 이 파일이 바뀌지 않게, 다음 실행부터 반영
+rem Update the code last, on one line, so this file never changes while it runs.
 git pull --ff-only -q & exit /b %RC%

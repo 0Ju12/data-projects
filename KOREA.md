@@ -36,10 +36,10 @@ python scripts\korea_check.py
 
 ## 3. 전력 수요 매일 실전 채점 (power-demand)
 
-`power-demand/README.md` 의 '매일 실전 채점' 절을 따릅니다. 요약하면 전력거래소 5분 단위 전력수급 API 를 신청해 `setx KPX_URL "요청 주소"` 로 저장하고,
-작업 스케줄러에 `power-demand\live_daily.cmd` 를 매일 0시 20분(API 가 현재 값만 주면 5분마다 `fetch` 도)으로 등록합니다. 8일 모이면 예측을 시작하고, 그다음 날부터 채점합니다.
+[power-demand/README.md](power-demand/README.md) 의 '한국 PC 에서 시작하기'를 따릅니다. 전력거래소 '오늘전력수급현황조회_GW' 를 활용 신청해 키를 사용자 환경변수 `DATA_GO_KR_KEY` 에 넣고,
+작업 스케줄러에 `power-demand\live_daily.cmd` 를 매일 23시 12분부터 15분마다 4번으로 등록합니다. PC 는 실제 수요만 `power-live` 브랜치에 올리고, 예측과 채점은 GitHub Actions 가 합니다. 8일 모이면 예측을 시작합니다.
 
 ## 지킬 것
 
-- 인증키는 환경변수로만 둡니다. 스크립트는 키를 출력하거나 파일에 쓰지 않습니다(`power-demand/data/live/last_response.txt` 는 응답 원문이고 커밋하지 않음).
+- 인증키는 환경변수로만 둡니다. 스크립트는 키를 출력하거나 파일에 쓰지 않습니다.
 - 스크립트는 커밋 전에 `git pull --rebase` 로 매일 갱신 커밋을 먼저 받아, 다른 결과를 덮어쓰지 않습니다.

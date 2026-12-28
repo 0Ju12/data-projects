@@ -31,7 +31,7 @@ def portal_reachable(timeout: float = 10) -> tuple[bool, str]:
 def checks(reach: tuple[bool, str] | None = None) -> list[tuple[str, list[tuple[str, str]], str | None]]:
     """[(작업, [(상태, 설명)], 다음 명령 또는 None)]"""
     reach = reach or portal_reachable()
-    er, crash, power = ROOT / "er-access", ROOT / "crash-hotspots", ROOT / "power-demand"
+    er, crash = ROOT / "er-access", ROOT / "crash-hotspots"
     out = []
 
     items = [
@@ -77,16 +77,17 @@ def checks(reach: tuple[bool, str] | None = None) -> list[tuple[str, list[tuple[
         nxt = None
     out.append(("교통사고 핫스팟(crash-hotspots)", items, nxt))
 
-    live = power / "data" / "live" / "actual_hourly.csv"
+    live = ROOT.parent / "power-live" / "actual_hourly.csv"
+    has_key = bool(os.environ.get("DATA_GO_KR_KEY"))
     items = [
-        (OK if os.environ.get("KPX_URL") else TODO, "KPX_URL (전력거래소 5분 단위 전력수급 API 요청 주소)"),
-        (OK if live.exists() else TODO, "모은 수요 data/live/actual_hourly.csv"),
+        (OK if has_key else TODO, "DATA_GO_KR_KEY (전력거래소 오늘전력수급현황조회_GW 를 신청한 인증키)"),
+        (OK if live.exists() else TODO, "모은 수요 ..\\power-live\\actual_hourly.csv"),
     ]
     nxt = None
-    if not os.environ.get("KPX_URL"):
-        nxt = 'setx KPX_URL "공공데이터포털 미리보기 요청 주소"'
+    if not has_key:
+        nxt = "Windows '계정의 환경 변수 편집'에서 사용자 변수 DATA_GO_KR_KEY 추가"
     elif not live.exists():
-        nxt = "cd power-demand && python -m powerfc.live fetch   (그다음 README 의 작업 스케줄러 등록)"
+        nxt = "power-demand\\live_daily.cmd   (그다음 README 의 작업 스케줄러 등록)"
     out.append(("전력 수요 매일 실전 채점(power-demand)", items, nxt))
     return out
 
