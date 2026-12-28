@@ -39,10 +39,31 @@ class FetchError(Exception):
     pass
 
 
+def api_key():
+    """환경변수의 인증키. 붙여 넣다가 가운데에 들어간 줄바꿈·공백은 지움"""
+    return re.sub(r"\s+", "", os.environ.get(KEY_ENV, ""))
+
+
+def secrets(key=None):
+    """가려야 할 글자들: 다듬은 키, 주소에 들어가는 모양, 저장된 그대로의 값과 그 줄들(긴 것부터)"""
+    raw = os.environ.get(KEY_ENV, "") if key is None else key
+    clean = re.sub(r"\s+", "", raw)
+    base = {raw.strip(), clean, urllib.parse.unquote(clean), *(x for x in raw.split() if len(x) >= 8)} - {""}
+    every = base | {urllib.parse.quote(k, safe="") for k in base} | {urllib.parse.quote_plus(k) for k in base}
+    return sorted(every, key=len, reverse=True)
+
+
+def mask():
+    """GitHub 는 비밀 값을 저장된 글자 그대로만 가리므로, 다듬은 키와 주소용 모양도 실행 기록에서 가리게 함"""
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        for k in secrets():
+            if "\n" not in k:
+                print(f"::add-mask::{k.replace('%', '%25')}", flush=True)
+
+
 def scrub(text, key=None):
-    """오류 글에서 인증키(원래 값·주소에 들어간 값)를 지움"""
-    key = key if key is not None else os.environ.get(KEY_ENV, "")
-    for k in {key, urllib.parse.quote(key, safe=""), urllib.parse.quote_plus(key)} - {""}:
+    """오류 글에서 인증키(원래 값·다듬은 값·주소에 들어간 값)를 지움"""
+    for k in secrets(key):
         text = text.replace(k, "***")
     return re.sub(r"(serviceKey=)[^&\s'\"]+", r"\1***", text)
 
@@ -369,7 +390,7 @@ def from_gojobs(today, key, fetch=get, pause=0.5, days=30, max_pages=30):
 
 def collect(today, known=None, fetch=get, pause=1.0):
     """공공 공고 → (공고 목록, 출처별 기록). 키가 있으면 API 먼저, 안 되면 잡알리오 화면."""
-    key = os.environ.get(KEY_ENV, "").strip()
+    key = api_key()
     rows, log = [], []
 
     def run(name, fn, via):

@@ -188,3 +188,16 @@ def test_backfill_from_daily_snapshots():
         [snap("2026-12-01", post(1), post(2)), {}, snap("2026-12-02", post(2)), snap("2026-12-03", post(2), post(3))],
     )
     assert arc["jumpit:1"]["closed"] == "2026-12-01" and arc["jumpit:2"]["closed"] == "" and len(arc) == 3
+
+
+def test_key_with_a_line_break_is_cleaned_and_masked(monkeypatch, capsys):
+    monkeypatch.setenv(P.KEY_ENV, "abcdefgh+12/\nijklmnop34==\n")
+    assert P.api_key() == "abcdefgh+12/ijklmnop34=="
+    for leak in ("abcdefgh+12/ijklmnop34==", "abcdefgh%2B12%2Fijklmnop34%3D%3D", "ijklmnop34==", "abcdefgh+12/"):
+        assert "***" in P.scrub(f"오류 {leak} 끝") and leak not in P.scrub(f"오류 {leak} 끝")
+    P.mask()
+    assert capsys.readouterr().out == ""  # GitHub 밖에서는 아무것도 찍지 않음
+    monkeypatch.setenv("GITHUB_ACTIONS", "true")
+    P.mask()
+    lines = capsys.readouterr().out.splitlines()
+    assert "::add-mask::abcdefgh+12/ijklmnop34==" in lines and all(x.startswith("::add-mask::") for x in lines)
