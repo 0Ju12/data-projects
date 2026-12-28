@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "source_repository": "0Ju12/0Ju12.github.io",
-  "source_sha": "81f59b4d25edc707f384c3dd49e1486f4679c384",
-  "source_updated_at": "2026-12-28T12:11:45Z",
-  "synced_at": "2026-12-28T12:22:07.955932+00:00",
+  "source_sha": "53e7b855ee66feea68985cb824812983e68fa820",
+  "source_updated_at": "2026-12-28T14:51:49Z",
+  "synced_at": "2026-12-28T22:56:36.387800+00:00",
   "links": {
     "preparation": "https://0ju12.github.io/study/index.html",
     "study": "https://0ju12.github.io/study/index.html#/notes",
@@ -34,6 +34,27 @@
         "https://0ju12.github.io/projects/adult-lab.html"
       ],
       "activity_id": "adult-lab"
+    },
+    {
+      "id": "neo",
+      "title": "네오(NEO) — 여러 AI를 쓰는 개인 에이전트",
+      "summary": "여러 AI가 나눠 한 일의 숫자와 출처를 코드로 다시 확인하는 개인 에이전트",
+      "url": "https://0ju12.github.io/projects/neo.html",
+      "repository": "https://0ju12.github.io/projects/neo.html",
+      "stack": [
+        "Python",
+        "SQLite",
+        "DuckDB",
+        "SQL",
+        "sqlglot",
+        "JavaScript",
+        "Electron",
+        "GitHub Actions"
+      ],
+      "links": [
+        "https://0ju12.github.io/projects/neo.html"
+      ],
+      "activity_id": "neo"
     },
     {
       "id": "vqa",
