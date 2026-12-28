@@ -1,27 +1,38 @@
 name: power-key-check
-# 시험용 가지에서만 씀. 인증키와 그 일부는 출력하지 않음. main 에 병합하지 않음.
+# 시험용 가지에서만 씀. 키를 넣은 뒤의 모든 실행 기록에 키나 그 일부가 찍혔는지 확인. 값은 출력하지 않음. main 에 병합하지 않음.
 on:
   push:
     branches: [claude/power-key-check]
 permissions:
   contents: read
+  actions: read
 jobs:
   check:
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
-      - uses: actions/checkout@v4
-      - working-directory: power-demand
-        env:
+      - env:
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           python3 - <<'PY'
-          import importlib.util, os
-          spec = importlib.util.spec_from_file_location("collect", "powerfc/collect.py")
-          c = importlib.util.module_from_spec(spec); spec.loader.exec_module(c)
-          rows = c.fetch("".join(os.environ["DATA_GO_KR_KEY"].split()))
-          print("행", len(rows), "열", sorted(rows[0]))
-          for r in rows[:3] + rows[-2:]: print(r)
-          print("forecastLoad 값들:", sorted({r.get("forecastLoad") for r in rows}))
-          for h, (mw, n) in sorted(c.to_hourly(rows).items()): print(h, round(mw, 1), n)
+          import json, os, re, subprocess, sys
+          key = "".join(os.environ["DATA_GO_KR_KEY"].split())
+          print("::add-mask::" + key); sys.stdout.flush()
+          def api(p):
+              r = subprocess.run(["gh", "api", p], capture_output=True)
+              return r.stdout if r.returncode == 0 else None
+          R = "repos/0Ju12/data-projects/actions"
+          runs = json.loads(api(R + "/runs?per_page=100&created=%3E%3D2026-12-28T14:15:00Z"))["workflow_runs"]
+          pieces = {key[i:i + 10].lower() for i in range(len(key) - 9)}
+          print("살핀 실행", len(runs))
+          for r in runs:
+              hits, n, missing = 0, 0, 0
+              for j in json.loads(api(f"{R}/runs/{r['id']}/jobs?per_page=100"))["jobs"]:
+                  log = api(f"{R}/jobs/{j['id']}/logs")
+                  if log is None: missing += 1; continue
+                  t = log.decode("utf-8", "replace").lower(); n += len(t)
+                  hits += any(p in t for p in pieces)
+              arts = json.loads(api(f"{R}/runs/{r['id']}/artifacts"))["total_count"]
+              print(r["id"], r["name"][:30], r["head_branch"], r["status"], "| 글자", n, "| 못 읽은 작업", missing, "| 결과 파일", arts, "| 키 조각 발견:", bool(hits))
           PY
