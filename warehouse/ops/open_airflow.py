@@ -146,20 +146,29 @@ def settings(first: str, catchup: bool) -> dict:
     return env
 
 
+def pg(env: dict, tool: str, *args: str, **io) -> None:
+    """pg_dump·pg_restore 는 서버와 판이 다르면 서로 못 읽는 일이 있어, 서버 컨테이너 안의 것을 쓸 수 있게 함
+    (PG_EXEC="docker exec -i 컨테이너"). 비어 있으면 이 컴퓨터의 것."""
+    dsn = env["AIRFLOW__DATABASE__SQL_ALCHEMY_CONN"].replace("+psycopg2", "")
+    p = subprocess.run(
+        [*env.get("PG_EXEC", "").split(), tool, "--no-owner", *args, "-d", dsn], stderr=subprocess.PIPE, **io
+    )
+    if p.returncode:
+        raise RuntimeError(f"{tool} 실패: {p.stderr.decode(errors='replace')[-800:].replace(dsn, 'DB')}")
+
+
 def restore(env: dict, dump: Path) -> bool:
     if not dump.exists():
         return False
-    dsn = env["AIRFLOW__DATABASE__SQL_ALCHEMY_CONN"].replace("+psycopg2", "")
-    subprocess.run(
-        ["pg_restore", "--no-owner", "--clean", "--if-exists", "-d", dsn, str(dump)], check=True, capture_output=True
-    )
+    with dump.open("rb") as f:
+        pg(env, "pg_restore", "--clean", "--if-exists", "--exit-on-error", stdin=f)
     return True
 
 
 def save(env: dict, dump: Path) -> int:
-    dsn = env["AIRFLOW__DATABASE__SQL_ALCHEMY_CONN"].replace("+psycopg2", "")
     tmp = dump.with_suffix(".tmp")
-    subprocess.run(["pg_dump", "--no-owner", "-Fc", "-Z", "9", "-f", str(tmp), dsn], check=True, capture_output=True)
+    with tmp.open("wb") as f:
+        pg(env, "pg_dump", "-Fc", stdout=f)
     os.replace(tmp, dump)
     return dump.stat().st_size
 
