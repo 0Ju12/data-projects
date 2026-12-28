@@ -141,6 +141,12 @@ def test_collect_actions_finds_hidden_failure_via_annotation_and_real_failure():
     assert tests["failed_steps"][0]["hidden"] is False
 
 
+def test_deleted_workflow_leaves_the_list(tmp_path):
+    write(tmp_path / ".github/workflows/tests.yml", "name: tests")  # geo-daily.yml 은 지워진 상태
+    gh = collect.GitHub("o/r", opener=FakeAPI(gh_routes()))
+    assert [w["name"] for w in collect.collect_actions(gh, root=tmp_path)] == ["tests"]
+
+
 def test_step_outcomes_from_workflow_context(monkeypatch):
     env = json.dumps(
         {

@@ -114,6 +114,7 @@ h3{font-size:13px;color:var(--muted);margin:10px 0 4px}.g2{display:grid;grid-tem
 svg.chart{width:100%;height:auto;color:var(--text)}table{width:100%;border-collapse:collapse;font-size:13px}td{padding:5px 6px;border-top:1px solid var(--line)}
 .note{font-size:12.5px;color:var(--faint)}
 .deck-tooltip{font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif !important}
+@media (hover:none){.hov{display:none}}  /* 마우스가 없는 기기에서는 '마우스를 올리면' 안내를 숨김 */
 </style></head><body>
 <section class="hero">
   <div id="map" aria-label="동아시아 3D 지진 지도"></div>
@@ -130,7 +131,7 @@ svg.chart{width:100%;height:auto;color:var(--text)}table{width:100%;border-colla
     <div class="ramp-l">__DEPTH_LABELS__</div>
     <div class="label">크기: 규모</div>
     <div class="sizes" id="sizes"></div>
-    <p class="hint">회색 틀은 깊이 100·300·500 km 높이입니다. 끌어서 이동, 오른쪽 버튼(또는 두 손가락)으로 회전·기울이기, 점에 마우스를 올리면 정보가 나옵니다.</p>
+    <p class="hint">회색 틀은 깊이 100·300·500 km 높이입니다. 끌면 이동, 오른쪽 버튼(또는 두 손가락)으로 끌면 회전·기울이기입니다.<span class="hov"> 점에 마우스를 올리면 정보가 나옵니다.</span></p>
   </div>
   <div class="stat" id="stat"></div>
 </section>

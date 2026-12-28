@@ -31,7 +31,7 @@
 ## 실행
 
 ```bash
-python -m pytest -q                                     # 7개 (가짜 API 로 실행 요약·숨은 실패·신선도·이슈 열기/고치기/닫기)
+python -m pytest -q                                     # 8개 (가짜 API 로 실행 요약·숨은 실패·신선도·이슈 열기/고치기/닫기)
 python -m status.collect --repo 0Ju12/data-projects     # docs/status.json, GITHUB_TOKEN 이 있으면 사용
 python -m status.collect --offline                      # API 없이 신선도만
 ```

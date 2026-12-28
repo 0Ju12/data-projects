@@ -13,10 +13,10 @@ from pathlib import Path
 from . import grid
 
 BASE = "https://firms.modaps.eosdis.nasa.gov/data/active_fire"
+# Suomi NPP 은 2026-11-02 에 자료 제공이 끝나 뺌 (NOAA·NASA FIRMS 공지). 같은 센서의 NOAA-20·21 만 씀
 SOURCES = {
     "N20": f"{BASE}/noaa-20-viirs-c2/csv/J1_VIIRS_C2_Russia_Asia_7d.csv",
     "N21": f"{BASE}/noaa-21-viirs-c2/csv/J2_VIIRS_C2_Russia_Asia_7d.csv",
-    "SNPP": f"{BASE}/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Russia_Asia_7d.csv",
 }
 FIELDS = ["sat", "date", "time", "lat", "lon", "frp", "confidence", "daynight"]
 

@@ -152,10 +152,16 @@ def step_outcomes(env_json: str | None, workflow: str, run_url: str | None = Non
     ]
 
 
-def collect_actions(gh: GitHub, branch: str = "main", now: datetime | None = None) -> list[dict]:
+def collect_actions(
+    gh: GitHub, branch: str = "main", now: datetime | None = None, root: Path | None = None
+) -> list[dict]:
+    """root 를 주면 그 저장소에 파일이 남아 있는 워크플로만 봄. 지운 워크플로도 API 목록에는 active 로 남는다."""
     out = []
     for wf in gh.get(f"/repos/{gh.repo}/actions/workflows?per_page=100")["workflows"]:
         if wf.get("state") != "active":
+            continue
+        path = wf.get("path") or ""
+        if root and path.startswith(".github/") and not (root / path).is_file():
             continue
         raw = gh.get(
             f"/repos/{gh.repo}/actions/workflows/{wf['id']}/runs?branch={branch}&per_page={RUNS}&exclude_pull_requests=true"
@@ -410,7 +416,7 @@ def build(repo: str, gh: GitHub | None, root: Path = ROOT, now: datetime | None 
     workflows, api_error = [], None
     if gh:
         try:
-            workflows = collect_actions(gh, now=now)
+            workflows = collect_actions(gh, now=now, root=root)
         except Exception as e:  # API 가 막혀도 신선도는 냄
             api_error = f"{type(e).__name__}: {e}"[:300]
     here = step_outcomes(

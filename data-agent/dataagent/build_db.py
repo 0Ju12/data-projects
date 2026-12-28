@@ -50,7 +50,7 @@ CATALOG = {
     "fire_detections": (
         "NASA FIRMS VIIRS 열 탐지 (한국 범위). wildfire-watch 가 매일 갱신.",
         {
-            "sat": "위성 (N20, N21, SNPP)",
+            "sat": "위성 (N20, N21)",
             "date_kst": "한국 날짜",
             "lat": "위도",
             "lon": "경도",
