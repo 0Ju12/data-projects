@@ -1,0 +1,45 @@
+name: power-key-check
+# 시험용 가지에서만 씀. 인증키는 출력하지 않고, 받은 행 수·열 이름·시간별 집계만 보여 줌. main 에 병합하지 않음.
+on:
+  push:
+    branches: [claude/power-key-check]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - working-directory: power-demand
+        env:
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+        run: |
+          python - <<'PY'
+          import importlib.util, os, sys, time
+          spec = importlib.util.spec_from_file_location("collect", "powerfc/collect.py")
+          c = importlib.util.module_from_spec(spec); spec.loader.exec_module(c)
+          key = os.environ.get("DATA_GO_KR_KEY", "")
+          print("비밀값 있음:", bool(key.strip()))
+          if not key.strip():
+              sys.exit(1)
+          for i in range(3):
+              t = time.time()
+              try:
+                  rows = c.fetch(key)
+              except c.PortalError as e:
+                  print(f"{i + 1}번째 실패 {time.time() - t:.1f}초:", e)
+                  time.sleep(20)
+                  continue
+              print(f"{i + 1}번째 성공 {time.time() - t:.1f}초, 행 {len(rows)}")
+              if rows:
+                  print("열 이름:", sorted(rows[0]))
+                  print("첫 행:", rows[0]); print("끝 행:", rows[-1])
+              for h, (mw, n) in sorted(c.to_hourly(rows).items()):
+                  print(h.strftime("%m-%d %H시"), round(mw), n)
+              sys.exit(0 if rows else 2)
+          sys.exit(1)
+          PY
