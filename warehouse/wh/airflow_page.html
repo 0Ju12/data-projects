@@ -24,7 +24,7 @@ h2{font-size:16px;margin:0 0 2px}.sub{font-size:13px;color:var(--muted);margin:0
 .ok{background:var(--ok-bg);color:var(--ok)}.re{background:var(--re-bg);color:var(--re)}.no{background:var(--no-bg);color:var(--no)}.sk{background:var(--sk-bg);color:var(--sk)}
 .lg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--text2);margin:12px 0 0}.lg i{font-style:normal;display:inline-block;width:26px;border-radius:5px;text-align:center;font-weight:700;margin-right:6px}
 .t{width:100%;border-collapse:collapse;font-size:13.5px}.t th{text-align:left;font-size:12px;color:var(--muted);padding:6px 10px 6px 0;white-space:nowrap}.t td{padding:7px 10px 7px 0;border-top:1px solid var(--line);vertical-align:top;font-variant-numeric:tabular-nums}
-.t td.e{color:var(--no);min-width:220px;overflow-wrap:anywhere}.b{display:inline-block;padding:0 8px;border-radius:99px;font-size:12px;font-weight:700;white-space:nowrap}
+.t td:not(.e){white-space:nowrap}.t td.e{color:var(--no);min-width:220px;overflow-wrap:anywhere}.b{display:inline-block;padding:0 8px;border-radius:99px;font-size:12px;font-weight:700;white-space:nowrap}
 .note{font-size:13px;color:var(--muted);margin:0}
 </style><script src="../../sitebar.js" defer></script></head><body><main>
 <h1>Airflow 실행 기록</h1>
@@ -47,7 +47,7 @@ $('g').innerHTML=R.length?`<table class="g"><thead><tr><th></th>${R.map((r,i)=>`
 function pick(i){const r=R[i];document.querySelectorAll('#g button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));
 $('dh').textContent=`${r.ds} 실행`;$('ds').textContent=`${TYPE(r)} · 한국 시각 ${kst(r.start)}에 시작 · ${r.state==='success'?'성공':'실패'}${r.drill?' · 일부러 실패시켜 본 실행이라 결과는 남기지 않음':''}`;
 const rows=D.tasks.flatMap(t=>(r.tasks[t]?.tries||[]).map(a=>[t,a]));
-$('d').innerHTML=`<table class="t"><thead><tr><th>작업</th><th>시도</th><th>결과</th><th>시작</th><th>걸린 시간</th><th>이유</th></tr></thead><tbody>${rows.map(([t,a])=>`<tr><td>${KO[t]}</td><td>${a.n}</td><td><span class="b ${a.state==='success'?'ok':a.state==='failed'?'no':'sk'}">${{success:'성공',failed:'실패',skipped:'건너뜀'}[a.state]||esc(a.state)}</span></td><td>${kst(a.at)}</td><td>${a.s==null?'':a.s+'초'}</td><td class="e">${esc(a.error)}</td></tr>`).join('')}</tbody></table>`}
+$('d').innerHTML=`<table class="t"><thead><tr><th>작업</th><th>시도</th><th>결과</th><th>시작</th><th>걸린 시간</th><th>이유</th></tr></thead><tbody>${rows.map(([t,a])=>`<tr><td>${KO[t]}</td><td>${a.n}</td><td><span class="b ${a.state==='success'?'ok':a.state==='failed'?'no':'sk'}">${{success:'성공',failed:'실패',skipped:'건너뜀'}[a.state]||esc(a.state)}</span></td><td>${kst(a.at).split(' ').pop()}</td><td>${a.s==null?'':a.s+'초'}</td><td class="e">${esc(a.error)}</td></tr>`).join('')}</tbody></table>`}
 document.querySelectorAll('#g button').forEach(b=>b.onclick=()=>pick(+b.dataset.i));if(R.length){pick(R.length-1);$('g').scrollLeft=1e6}
 const ACT={run:'예약 실행',heal:'실패한 작업 다시',backfill:'지난 날 다시',drill:'훈련'};
 $('o').innerHTML=`<table class="t"><thead><tr><th>연 시각</th><th>까닭</th><th>걸린 시간</th><th>실행 결과</th></tr></thead><tbody>${[...D.opens].reverse().map(o=>`<tr><td>${/^https:\/\/github\.com\//.test(o.url)?`<a href="${esc(o.url)}">${kst(o.at)}</a>`:kst(o.at)}</td><td>${ACT[o.action]||esc(o.action)}</td><td>${o.minutes}분</td><td>${Object.values(o.runs).filter(x=>x==='success').length}개 성공${Object.values(o.runs).some(x=>x!=='success')?', '+Object.values(o.runs).filter(x=>x!=='success').length+'개 실패':''}${o.error?' · '+esc(o.error):''}</td></tr>`).join('')}</tbody></table>`;
