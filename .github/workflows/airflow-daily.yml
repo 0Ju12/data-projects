@@ -77,6 +77,8 @@ jobs:
       - uses: actions/upload-artifact@v4   # 결과를 올린 뒤에만 저장. 순서가 바뀌면 DB 는 끝났다는데 결과가 없는 날이 생김
         if: ${{ !cancelled() && steps.push.outcome == 'success' }}
         with: { name: airflow-db, path: warehouse/airflow_home/airflow.dump, retention-days: 90 }
+      - if: ${{ !cancelled() }}   # 로그 폴더 이름에 ':' 가 들어 있어 묶어서 올림
+        run: tar czf airflow_home/logs.tgz airflow_home/logs airflow_home/services exports
       - uses: actions/upload-artifact@v4   # 작업별 로그와 그날 파티션. 이슈의 '로그' 주소에서 받을 수 있음
         if: ${{ !cancelled() }}
-        with: { name: airflow-logs, path: "warehouse/airflow_home/logs\nwarehouse/airflow_home/services\nwarehouse/exports", retention-days: 30 }
+        with: { name: airflow-logs, path: warehouse/airflow_home/logs.tgz, retention-days: 30 }
