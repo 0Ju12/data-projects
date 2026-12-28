@@ -120,6 +120,10 @@ class Session:
             time.sleep(every)
         raise TimeoutError(f"{minutes:g}분 안에 끝나지 않음: {what}")
 
+    def has_run(self, ds: str) -> bool:
+        q = "select 1 from dag_run where dag_id=%s and run_type<>'manual' and logical_date >= %s"
+        return bool(self.sql(q, (DAG_ID, ds)))
+
     def busy(self) -> int:
         return self.sql("select count(*) from dag_run where dag_id=%s and state in ('queued','running')", (DAG_ID,))[0][
             0
@@ -173,19 +177,10 @@ def save(env: dict, dump: Path) -> int:
     return dump.stat().st_size
 
 
-def open_once(a) -> int:
-    t0 = now_utc()
-    due = t0.date().isoformat()
-    runs = R.load(R.RUNS)
-    first = first_day(runs, a.dump.exists(), t0.date())
-    if a.action == "backfill":
-        first = min(first, a.start)
-    env = settings(first, catchup=a.action == "run")
-    restored = restore(env, a.dump)
+def session(env: dict, action: str, a, due: str, runs: list[dict]) -> None:
+    """서비스를 켜고, 한 가지 일을 시키고, 끝날 때까지 기다렸다 끕니다."""
     s = Session(env)
-    s.cli("db", "migrate")
-    error = None
-    since = t0 - timedelta(seconds=5)
+    since = now_utc() - timedelta(seconds=5)
     try:
         s.start()
         s.wait(
@@ -195,15 +190,9 @@ def open_once(a) -> int:
             3,
             "DAG 읽기",
         )
-        if a.action == "run":
-            s.wait(
-                lambda: s.sql(
-                    "select 1 from dag_run where dag_id=%s and run_type<>'manual' and logical_date >= %s", (DAG_ID, due)
-                ),
-                5 + a.minutes,
-                f"{due} 실행 만들어지기",
-            )
-        elif a.action == "heal":
+        if action == "run":
+            s.wait(lambda: s.has_run(due), 5 + a.minutes, f"{due} 실행 만들어지기")
+        elif action == "heal":
             ds = max(r["ds"] for r in runs if r["type"] != "manual")
             last = next(r for r in runs if r["ds"] == ds and r["type"] != "manual")
             # 수집만 실패한 날은 그 작업과 뒤만, dbt 에서 막힌 날은 받은 자료를 되돌렸으므로 처음부터
@@ -211,23 +200,43 @@ def open_once(a) -> int:
             broken = [t for t, v in last["tasks"].items() if v["state"] == "failed"]
             only = ["-t", f"^({'|'.join(broken)})$", "-d"] if last["state"] == "success" and broken else []
             s.cli("tasks", "clear", DAG_ID, "-s", ds, "-e", ds, "-y", *only)
-        elif a.action == "backfill":
+        elif action == "backfill":
             s.cli(
                 *("backfill", "create", "--dag-id", DAG_ID, "--from-date", a.start, "--to-date", a.end),
                 *("--reprocess-behavior", "completed", "--max-active-runs", "1"),
             )
-        elif a.action == "drill":
-            at = t0.replace(microsecond=0)
+        elif action == "drill":
+            at = now_utc().replace(microsecond=0)
             s.cli(
                 *("dags", "trigger", DAG_ID, "--run-id", f"drill__{at:%Y-%m-%dT%H%M%S}"),
                 *("--logical-date", at.isoformat(), "--conf", json.dumps({"drill": json.loads(a.conf)})),
             )
         s.wait(lambda: not s.busy(), a.minutes, "실행 끝나기")
+    finally:
+        s.stop()
+
+
+def open_once(a) -> int:
+    t0 = now_utc()
+    due = t0.date().isoformat()
+    runs = R.load(R.RUNS)
+    first = first_day(runs, a.dump.exists(), t0.date())
+    env = settings(first, catchup=True)
+    restored = restore(env, a.dump)
+    s = Session(env)
+    s.cli("db", "migrate")
+    error = None
+    since = t0 - timedelta(seconds=5)
+    try:
+        if a.action != "run" and not s.has_run(due):
+            # 밀린 예약 실행부터 끝냄. backfill 은 max_active_runs 를 따로 세어, 같이 두면 두 실행이 한 DB 파일을 씀
+            session(env, "run", a, due, runs)
+        if a.action == "backfill":  # DAG 시작일보다 앞선 날은 스케줄러가 돌리지 않으므로 그날로 당김
+            env = settings(min(first, a.start), catchup=False)
+        session(env, a.action, a, due, runs)
     except Exception as e:  # 여는 데 실패해도 거기까지의 상태와 기록은 남김
         error = f"{type(e).__name__}: {e}"[:800]
         print(f"::error::{error}" if "GITHUB_ACTIONS" in os.environ else error)
-    finally:
-        s.stop()
     touched = R.export(s.sql, DAG_ID, since, Path(env["AIRFLOW_EVENTS"]))
     size = save(env, a.dump)
     R.merge(R.RUNS, touched, "run_id", sort=lambda r: (r["ds"], r["start"] or ""))
