@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>전력 수요 예측, 매일 채점</title>
+<meta name="description" content="내일의 전국 전력 수요를 전날 밤에 예측해 기록하고, 다음 날 실제 수요로 매일 채점한 결과">
+<style>
+:root{--bg:#f4f3f0;--card:#fcfcfb;--text:#0b0b0b;--muted:#52514e;--faint:#6f6e69;--line:#e4e2dc;--soft:#f0f2f5;--actual:#18181b;--model:#257de0;--naive:#8b8f97;--warn-bg:#fff3d6;--warn-line:#e5b549;--r0:#e9f1fb;--r1:#b6d5f8;--r2:#84b9f3;--r3:#338ced;--r4:#1757ac}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1116;--card:#161a21;--text:#eef1f5;--muted:#a3abb7;--faint:#8b94a1;--line:#29303a;--soft:#1d222b;--actual:#eef1f5;--model:#338ced;--naive:#858d99;--warn-bg:#33290f;--warn-line:#8a6a1c;--r0:#1c2a3d;--r1:#0e3d7e;--r2:#1757ac;--r3:#338ced;--r4:#9dc8f7}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 Pretendard,"Noto Sans KR",system-ui,sans-serif;word-break:keep-all}
+.w{max-width:1040px;margin:0 auto;padding:28px 16px 48px}
+a{color:inherit}
+h1{font-size:clamp(26px,4vw,36px);letter-spacing:-.03em;margin:0 0 6px;line-height:1.2}
+h2{font-size:17px;margin:0 0 4px}
+.sub{color:var(--muted);margin:0 0 18px;max-width:68ch}
+.faint{color:var(--faint);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:14px}
+.tabs{display:inline-flex;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px}
+.tabs button{height:38px;padding:0 16px;border:0;border-radius:999px;background:none;color:var(--muted);font:inherit;font-weight:700;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--text);color:var(--card)}
+.note{border:1px solid var(--warn-line);background:var(--warn-bg);border-radius:12px;padding:10px 14px;margin-top:14px}
+.note b{margin-right:6px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:14px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.kpi b{display:block;font-size:26px;letter-spacing:-.02em;line-height:1.25}
+.kpi span{font-size:13px;color:var(--muted)}
+.row{display:flex;gap:8px 12px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+.btn{min-width:38px;height:38px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;font-weight:700;cursor:pointer}
+.btn:disabled{opacity:.35;cursor:default}
+.key{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.key i{display:inline-block;width:18px;height:0;border-top:2.5px solid;vertical-align:middle;margin-right:6px}
+.plot{position:relative;margin-top:8px}
+.plot svg{display:block;width:100%;touch-action:pan-y}
+svg text{fill:var(--muted);font-size:11.5px;font-variant-numeric:tabular-nums}
+.tip{position:absolute;pointer-events:none;background:var(--text);color:var(--card);border-radius:10px;padding:7px 10px;font-size:12.5px;line-height:1.5;white-space:nowrap;display:none;z-index:2}
+.months{display:flex;gap:18px 28px;flex-wrap:wrap;margin-top:12px}
+.cal{display:grid;grid-template-columns:repeat(7,34px);gap:4px}
+.cal div{font-size:11px;color:var(--faint);text-align:center}
+.cal button{height:32px;border:0;border-radius:7px;font:inherit;font-size:12px;cursor:pointer;color:#0b0b0b;padding:0}
+.cal button.hi{color:#fff}
+.cal button.miss{background:repeating-linear-gradient(135deg,transparent 0 4px,var(--line) 4px 6px)!important;border:1px dashed var(--faint);color:var(--text)}
+.cal button.wait{background:none!important;border:1px solid var(--line);color:var(--muted)}
+.cal button[aria-pressed=true]{outline:2px solid var(--text);outline-offset:1px}
+@media (prefers-color-scheme:dark){.cal button{color:#fff}.cal button.top{color:#0b0b0b}}
+.scale{display:flex;gap:4px 12px;flex-wrap:wrap;margin-top:12px;font-size:12.5px;color:var(--muted)}
+.scale i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:5px}
+details summary{cursor:pointer;font-weight:700}
+.tw{overflow-x:auto;max-height:420px;margin-top:8px}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+td,th{padding:6px 8px;border-top:1px solid var(--line);text-align:left;white-space:nowrap}
+th{color:var(--muted);font-weight:600;border-top:0}td.n,th.n{text-align:right}
+ol.how{margin:6px 0 0;padding-left:20px}
+:focus-visible{outline:2px solid var(--model);outline-offset:2px}
+@media (max-width:720px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.card{padding:14px}.tabs{display:flex}.tabs button{flex:1;padding:0 8px}}
+</style>
+<script src="../sitebar.js" defer></script></head>
+<body>
+<div class="w">
+  <p class="faint" style="margin:0 0 6px"><a href="./">전력 수요 예측 탐색기</a> · <a href="https://github.com/0Ju12/data-projects/tree/main/power-demand">코드</a></p>
+  <h1>전력 수요 예측, 매일 채점</h1>
+  <p class="sub">내일의 전국 전력 수요를 전날 밤에 예측해 먼저 기록하고, 그날이 지나면 실제 수요로 채점합니다. 한 번 올린 예측은 고치지 않습니다.</p>
+  <div class="tabs" role="tablist" aria-label="기록 종류">
+    <button role="tab" id="t-live" aria-controls="view">실전 기록</button>
+    <button role="tab" id="t-replay" aria-controls="view">2025년 자료로 연습</button>
+  </div>
+  <div id="view" role="tabpanel"></div>
+  <div class="card">
+    <h2>어떻게 채점하나요</h2>
+    <ol class="how">
+      <li><b>매일 밤 11시 12분:</b> 한국에 있는 PC가 전력거래소의 5분 단위 실제 수요를 받아 올립니다.</li>
+      <li><b>몇 분 뒤:</b> GitHub의 서버가 내일 24시간을 예측해 <a href="https://github.com/0Ju12/data-projects/commits/power-live/forecasts.csv">기록</a>합니다. 올린 시각은 GitHub에 남습니다.</li>
+      <li><b>다음 날 밤:</b> 실제 수요가 모이면 채점합니다. 비교 기준은 지난주 같은 시각의 수요를 그대로 쓴 값입니다.</li>
+    </ol>
+    <p class="faint" style="margin:10px 0 0">오차는 시간마다 실제 수요와 몇 % 다른지를 하루 평균한 값(MAPE)입니다. 예측을 제때 못 올렸거나 실제 수요가 빈 날은 채우지 않고 빠진 날로 둡니다. 실제 수요: 한국전력거래소(공공데이터포털).</p>
+  </div>
+</div>
+<script>
+(function(){
+var LIVE='https://raw.githubusercontent.com/0Ju12/data-projects/power-live/live.json';
+var view=document.getElementById('view'),cache={},mode,D,cur;
+var STATUS={scored:'채점함',no_forecast:'예측 없음',no_actual:'실제 수요 없음',waiting:'채점 전'};
+var STEPS=[[2,'2% 미만'],[4,'2~4%'],[6,'4~6%'],[8,'6~8%'],[1e9,'8% 이상']];
+function $(s,r){return (r||view).querySelector(s)}
+function all(s,r){return [].slice.call((r||view).querySelectorAll(s))}
+function dt(s){var a=s.split('-');return new Date(+a[0],a[1]-1,+a[2])}
+function name(s,y){var d=dt(s);return (y?d.getFullYear()+'년 ':'')+(d.getMonth()+1)+'월 '+d.getDate()+'일 ('+'일월화수목금토'[d.getDay()]+')'}
+function pc(v){return v==null?'–':v.toFixed(2)+'%'}
+function gw(v){return v==null?'–':(v/1000).toFixed(1)+' GW'}
+function step(v){for(var i=0;i<5;i++)if(v<STEPS[i][0])return i}
+function load(m){
+  return cache[m]=cache[m]||fetch(m==='live'?LIVE:'replay.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){if(d.kind!==m)throw 0;return d})
+    .catch(function(e){cache[m]=null;throw e});
+}
+function show(m){
+  mode=m;history.replaceState(null,'',m==='replay'?'#replay':'#live');
+  ['live','replay'].forEach(function(k){document.getElementById('t-'+k).setAttribute('aria-selected',k===m)});
+  view.innerHTML='<p class="faint" style="margin-top:16px">불러오는 중</p>';
+  load(m).then(function(d){if(mode===m){D=d;render()}},function(){if(mode===m)view.innerHTML='<div class="note"><b>기록을 불러오지 못했습니다.</b>잠시 뒤 새로 고쳐 주세요.</div>'});
+}
+function render(){
+  var rep=mode==='replay',h='';
+  if(rep)h+='<div class="note"><b>연습 결과이며 실전 점수가 아닙니다.</b>이미 지난 2025년 10~12월을, 하루마다 전날 밤까지의 수요만 주고 실전과 같은 절차로 다시 돌려 본 것입니다.</div>';
+  else if(!D.days.length)h+='<div class="note"><b>아직 채점한 날이 없습니다.</b>실제 수요가 8일 모이면 첫 예측을 올리고, 그다음 날부터 채점합니다. 지금까지 '+(+D.collected_days||0)+'일 모였습니다.</div>';
+  else if(D.worse_7d)h+='<div class="note"><b>최근 7일은 모델이 지난주 값보다 못했습니다.</b>모델 '+pc(D.model_mape_7d)+', 지난주 값 '+pc(D.naive_mape_7d)+'</div>';
+  if(!D.days.length){view.innerHTML=h;return}
+  var tag=rep?'연습 · ':'';
+  h+='<div class="kpis"><div class="kpi"><b>'+pc(D.model_mape)+'</b><span>'+tag+'모델 평균 오차</span></div><div class="kpi"><b>'+pc(D.naive_mape)+'</b><span>'+tag+'지난주 값 평균 오차</span></div><div class="kpi"><b>'+D.better_days+' / '+D.scored_days+'일</b><span>'+tag+'모델이 더 정확했던 날</span></div><div class="kpi"><b>'+D.missing_days+'일</b><span>'+tag+'빠진 날</span></div></div>';
+  h+='<div class="card"><div class="row"><h2 id="dt"></h2><div class="row"><button class="btn" id="prev" aria-label="전날">←</button><button class="btn" id="next" aria-label="다음 날">→</button></div></div><p class="faint" id="ds" style="margin:0 0 8px"></p><div class="key"><span><i style="border-color:var(--actual)"></i>실제 수요</span><span><i style="border-color:var(--model)"></i>모델 예측</span><span><i style="border-color:var(--naive);border-top-style:dashed"></i>지난주 값</span></div><div class="plot" id="day"></div></div>';
+  h+='<div class="card"><h2>'+(rep?'연습 ':'')+'날짜별 오차</h2><p class="faint" style="margin:0 0 8px">낮을수록 정확합니다. 끊긴 곳은 빠진 날입니다.</p><div class="key"><span><i style="border-color:var(--model)"></i>모델</span><span><i style="border-color:var(--naive);border-top-style:dashed"></i>지난주 값</span></div><div class="plot" id="err"></div></div>';
+  h+='<div class="card"><h2>달력에서 고르기</h2><p class="faint" style="margin:0">진할수록 모델이 많이 틀린 날입니다.</p><div class="months" id="cal"></div><div class="scale">'+STEPS.map(function(s,i){return '<span><i style="background:var(--r'+i+')"></i>'+s[1]+'</span>'}).join('')+'<span><i style="border:1px dashed var(--faint)"></i>빠진 날</span></div></div>';
+  h+='<div class="card"><details><summary>표로 보기</summary><div class="tw"><table><thead><tr><th>날짜</th><th>상태</th><th class="n">모델 오차</th><th class="n">지난주 값 오차</th><th>예측한 시각</th></tr></thead><tbody>'+D.days.slice().reverse().map(function(d){return '<tr><td>'+name(d.date,1)+(d.holiday?' 휴일':'')+'</td><td>'+STATUS[d.status]+'</td><td class="n">'+pc(d.model_mape)+'</td><td class="n">'+pc(d.naive_mape)+'</td><td>'+(d.made_at||'–')+'</td></tr>'}).join('')+'</tbody></table></div></details></div>';
+  view.innerHTML=h;
+  var done=D.days.map(function(d,i){return d.status==='scored'?i:-1}).filter(function(i){return i>=0});
+  cur=done.length?done[done.length-1]:D.days.length-1;
+  $('#prev').onclick=function(){pick(cur-1)};$('#next').onclick=function(){pick(cur+1)};
+  calendar();pick(cur);
+}
+function pick(i){
+  if(i<0||i>=D.days.length)return;cur=i;var d=D.days[i],s;
+  $('#prev').disabled=i===0;$('#next').disabled=i===D.days.length-1;
+  $('#dt').textContent=name(d.date,1)+(d.holiday?' · 휴일':'');
+  if(d.status==='scored')s='모델 오차 '+pc(d.model_mape)+', 지난주 값 오차 '+pc(d.naive_mape);
+  else if(d.status==='waiting')s='아직 하루가 끝나지 않아 채점 전입니다';
+  else if(d.status==='no_forecast')s='그날이 시작되기 전에 예측을 올리지 못해 채점하지 않습니다';
+  else s='실제 수요가 '+d.missing_hours+'시간 비어 채점하지 않습니다';
+  var p=$('#ds');p.textContent=s+(d.made_at?' · 예측 '+d.made_at:'');
+  if(/^\d+$/.test(d.run||'')){var a=document.createElement('a');a.href='https://github.com/0Ju12/data-projects/actions/runs/'+d.run;a.textContent='예측한 실행 기록';p.append(' · ',a)}
+  all('.cal button').forEach(function(b){b.setAttribute('aria-pressed',+b.dataset.i===i)});
+  dayChart(d);errChart();
+}
+function frame(el,H,lo,hi,st,fmt){
+  var W=Math.max(300,el.clientWidth||700),L=46,R=8,T=10,B=26,o={W:W,H:H,L:L,R:R,T:T,B:B,y:function(v){return T+(H-T-B)*(1-(v-lo)/(hi-lo))}};
+  o.g='';for(var v=lo;v<=hi+1e-9;v+=st)o.g+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+o.y(v)+'" y2="'+o.y(v)+'" stroke="var(--line)"/><text x="'+(L-7)+'" y="'+(o.y(v)+4)+'" text-anchor="end">'+fmt(v)+'</text>';
+  return o;
+}
+function path(vals,x,y,color,w,dash){
+  var p='',pen=0;vals.forEach(function(v,i){if(v==null){pen=0;return}p+=(pen?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1);pen=1});
+  return '<path d="'+p+'" fill="none" stroke="'+color+'" stroke-width="'+w+'" stroke-linejoin="round" stroke-linecap="round"'+(dash?' stroke-dasharray="4 4"':'')+'/>';
+}
+function hover(el,f,n,x,text,click){
+  var tip=document.createElement('div'),line=el.querySelector('.cross');tip.className='tip';el.appendChild(tip);
+  function at(e){var r=el.getBoundingClientRect(),px=(e.clientX-r.left)*f.W/r.width,i=Math.max(0,Math.min(n-1,Math.round((px-f.L)/(x(1)-x(0)||1))));return i}
+  el.onpointermove=function(e){var i=at(e),X=x(i);line.setAttribute('x1',X);line.setAttribute('x2',X);line.style.display='';tip.innerHTML=text(i);tip.style.display='block';var w=tip.offsetWidth;tip.style.left=Math.max(0,Math.min(f.W-w,X+(X>f.W/2?-w-10:10)))+'px';tip.style.top='6px'};
+  el.onpointerleave=function(){tip.style.display='none';line.style.display='none'};
+  if(click)el.onclick=function(e){click(at(e))};
+}
+function cross(f){return '<line class="cross" y1="'+f.T+'" y2="'+(f.H-f.B)+'" stroke="var(--faint)" style="display:none"/>'}
+function dayChart(d){
+  var el=$('#day'),v=[].concat(d.actual||[],d.model||[],d.naive||[]).filter(function(x){return x!=null});
+  if(!v.length){el.innerHTML='<p class="faint">이 날은 기록이 없습니다.</p>';el.onpointermove=el.onpointerleave=null;return}
+  var lo=Math.floor(Math.min.apply(null,v)/5000)*5000,hi=Math.ceil(Math.max.apply(null,v)/5000)*5000,f=frame(el,280,lo,hi,(hi-lo)>30000?10000:5000,function(v){return v/1000+' GW'});
+  var x=function(h){return f.L+(f.W-f.L-f.R)*h/23};
+  for(var h=0;h<24;h+=(f.W<480?6:3))f.g+='<text x="'+x(h)+'" y="'+(f.H-8)+'" text-anchor="'+(h?'middle':'start')+'">'+h+'시</text>';
+  if(d.naive)f.g+=path(d.naive,x,f.y,'var(--naive)',2,1);
+  if(d.model)f.g+=path(d.model,x,f.y,'var(--model)',2.2);
+  if(d.actual)f.g+=path(d.actual,x,f.y,'var(--actual)',2.2);
+  el.innerHTML='<svg viewBox="0 0 '+f.W+' '+f.H+'" role="img" aria-label="'+name(d.date,1)+' 시간별 실제 수요와 예측">'+f.g+cross(f)+'</svg>';
+  hover(el,f,24,x,function(h){return '<b>'+h+'시</b><br>실제 '+gw(d.actual&&d.actual[h])+'<br>모델 '+gw(d.model&&d.model[h])+'<br>지난주 값 '+gw(d.naive&&d.naive[h])});
+}
+function errChart(){
+  var el=$('#err'),n=D.days.length,m=D.days.map(function(d){return d.model_mape}),b=D.days.map(function(d){return d.naive_mape}),v=m.concat(b).filter(function(x){return x!=null});
+  if(!v.length){el.innerHTML='<p class="faint">아직 채점한 날이 없습니다.</p>';return}
+  var mx=Math.max.apply(null,v),st=mx>20?10:mx>8?5:2,f=frame(el,220,0,Math.ceil(mx/st)*st,st,function(v){return v+'%'});
+  var x=function(i){return n===1?(f.L+f.W-f.R)/2:f.L+8+(f.W-f.L-f.R-16)*i/(n-1)};
+  var last=-99;D.days.forEach(function(d,i){var t=dt(d.date);if(n<=14?(i%2===0):t.getDate()===1||(i===0&&t.getDate()<20)){if(x(i)-last>58){f.g+='<text x="'+x(i)+'" y="'+(f.H-8)+'" text-anchor="'+(x(i)-f.L<24?'start':'middle')+'">'+(t.getMonth()+1)+'월 '+t.getDate()+'일</text>';last=x(i)}}
+    if(d.status==='no_forecast'||d.status==='no_actual')f.g+='<text x="'+x(i)+'" y="'+(f.H-f.B-4)+'" text-anchor="middle">×</text>'});
+  f.g+=path(b,x,f.y,'var(--naive)',1.8,1)+path(m,x,f.y,'var(--model)',2.2);
+  if(n<=31)m.forEach(function(v,i){if(v!=null)f.g+='<circle cx="'+x(i)+'" cy="'+f.y(v)+'" r="4" fill="var(--model)" stroke="var(--card)" stroke-width="2"/>'});
+  if(m[cur]!=null)f.g+='<circle cx="'+x(cur)+'" cy="'+f.y(m[cur])+'" r="5.5" fill="var(--model)" stroke="var(--card)" stroke-width="2"/>';
+  el.innerHTML='<svg viewBox="0 0 '+f.W+' '+f.H+'" role="img" aria-label="날짜별 모델 오차와 지난주 값 오차" style="cursor:pointer">'+f.g+cross(f)+'</svg>';
+  hover(el,f,n,x,function(i){var d=D.days[i];return '<b>'+name(d.date)+(d.holiday?' 휴일':'')+'</b><br>'+(d.status==='scored'?'모델 '+pc(d.model_mape)+'<br>지난주 값 '+pc(d.naive_mape):STATUS[d.status])},pick);
+}
+function calendar(){
+  var g={};D.days.forEach(function(d,i){(g[d.date.slice(0,7)]=g[d.date.slice(0,7)]||[]).push(i)});
+  $('#cal').innerHTML=Object.keys(g).sort().reverse().slice(0,6).reverse().map(function(k){
+    var h='<div><div class="faint" style="margin-bottom:4px">'+(+k.slice(0,4))+'년 '+(+k.slice(5))+'월</div><div class="cal">'+'일월화수목금토'.split('').map(function(c){return '<div>'+c+'</div>'}).join('');
+    for(var j=0,f=dt(D.days[g[k][0]].date).getDay();j<f;j++)h+='<span></span>';
+    return h+g[k].map(function(i){var d=D.days[i],s=d.status==='scored'?step(d.model_mape):-1;
+      return '<button data-i="'+i+'" class="'+(s>=0?(s>=3?'hi':'')+(s===4?' top':''):d.status==='waiting'?'wait':'miss')+'" style="background:'+(s>=0?'var(--r'+s+')':'none')+'" aria-label="'+name(d.date)+' '+(s>=0?'오차 '+pc(d.model_mape):STATUS[d.status])+'">'+(+d.date.slice(8))+'</button>'}).join('')+'</div></div>'}).join('');
+  all('.cal button').forEach(function(b){b.onclick=function(){pick(+b.dataset.i)}});
+}
+document.getElementById('t-live').onclick=function(){show('live')};
+document.getElementById('t-replay').onclick=function(){show('replay')};
+var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){if(D&&D.days.length){dayChart(D.days[cur]);errChart()}},150)});
+show(location.hash==='#replay'?'replay':'live');
+})();
+</script>
+</body>
+</html>
