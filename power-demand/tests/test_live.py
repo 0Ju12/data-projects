@@ -7,7 +7,7 @@ from datetime import date, datetime, timedelta
 
 import pytest
 
-from powerfc import collect, data, live, replay
+from powerfc import collect, data, live, nightly, replay
 
 SERIES = dict(data.load_demand(live.ROOT / "data" / "kpx_hourly_demand_2025.csv"))
 DAY = date(2025, 12, 10)
@@ -92,8 +92,6 @@ def test_fetch_follows_pages_and_hides_key():
     got = collect.fetch(KEY, opener)
     assert len(got) == 280 and len(asked) == 4  # 100행씩 주는 포털이어도 끝까지 받음
     assert "abc%2B%2FSECRET%3D%3D" in asked[0]
-    collect.fetch("abc%2B%2FSECRET%3D%3D", opener)
-    assert "abc%2B%2FSECRET%3D%3D&" in asked[-1]  # Encoding 키를 넣어도 두 번 바뀌지 않음
 
     def refuse(req, timeout):
         raise collect.urllib.error.HTTPError(req.full_url, 401, "no", {}, None)
@@ -101,6 +99,24 @@ def test_fetch_follows_pages_and_hides_key():
     with pytest.raises(collect.PortalError) as e:
         collect.fetch(KEY, refuse)
     assert "SECRET" not in str(e.value) and "401" in str(e.value)
+
+    def broken(req, timeout):
+        raise ValueError(f"bad url {req.full_url}")
+
+    with pytest.raises(collect.PortalError) as e:
+        collect.fetch(KEY, broken)
+    assert "SECRET" not in str(e.value)
+
+
+@pytest.mark.parametrize("pasted", [KEY, f" {KEY[:5]}\n{KEY[5:]} \n", "abc%2B%2FSECRET%3D%3D"])
+def test_pasted_key_is_cleaned_and_masked(pasted, monkeypatch, capsys):
+    monkeypatch.setenv(collect.KEY_ENV, pasted)
+    monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
+    assert collect.read_key() == KEY and capsys.readouterr().out == ""
+    monkeypatch.setenv("GITHUB_ACTIONS", "true")
+    collect.read_key()
+    lines = capsys.readouterr().out.splitlines()
+    assert {f"::add-mask::{KEY}", "::add-mask::abc%2B%2FSECRET%3D%3D"} == set(lines)
 
 
 def test_merge_keeps_more_complete_hour(tmp_path):
@@ -220,3 +236,67 @@ def test_replay_is_labelled_and_hides_the_future():
     assert days[0]["status"] == "scored" and days[0]["made_at"] == "2025-12-09 23:12"
     saved = json.loads((live.ROOT / "explorer" / "replay.json").read_text(encoding="utf-8"))
     assert saved["kind"] == "replay" and saved["scored_days"] == len(saved["days"]) == 92
+
+
+# ---------- 매일 밤 순서 ----------
+
+
+def test_chain_reaches_every_night():
+    """어느 시각에 시작해도 다음 23:12 를 지키고, 그 뒤로 매일 이어짐. 넘겨받을 때마다 1~4분 늦어도 됨."""
+    for start in range(0, 24 * 60, 37):
+        now = datetime(2027, 1, 1) + timedelta(minutes=start)
+        chained, waited, scored = False, 0.0, []
+        for i in range(40):
+            action, wait = nightly.plan(now, chained, waited, False)
+            assert action != "stop" and wait <= nightly.MAX_SLEEP * 60
+            now += timedelta(seconds=wait)
+            if action == "score":
+                scored.append(now)
+                now = max(now, now.replace(hour=23, minute=58))
+            late = 1 + i % 4
+            now += timedelta(minutes=nightly.TIMER + late)
+            chained, waited = True, nightly.TIMER + late
+        days = [t.date() for t in scored]
+        assert days == [days[0] + timedelta(days=i) for i in range(len(days))] and len(days) >= 8
+        assert all((t.hour, t.minute) == (23, 12) for t in scored[1:])
+
+
+def test_chain_never_spins():
+    noon = datetime(2027, 1, 1, 12)
+    assert nightly.plan(noon, True, 0.5, False)[0] == "stop"  # 환경에 대기 시간을 넣지 않은 경우
+    assert nightly.plan(noon, False, 0, True)[0] == "stop"  # 이미 이어지는 사슬이 있음
+    assert nightly.plan(datetime(2027, 1, 1, 23, 55), False, 0, False)[0] == "hop"  # 늦었으면 다음 날로
+
+
+def test_one_night(tmp_path, monkeypatch):
+    monkeypatch.setattr(live, "tick", lambda folder, now, run_id: ticks.append(now))
+    clock, ticks, pushed, calls = [datetime(2027, 1, 1, 23, 12)], [], [], []
+
+    def fetch(key):
+        calls.append(clock[0])
+        if len(calls) == 1:
+            raise collect.PortalError("연결 실패")
+        n = int((clock[0] - datetime(2027, 1, 1)).total_seconds() // 300)
+        times = (datetime(2027, 1, 1) + timedelta(minutes=5 * i) for i in range(n + 1))
+        return [{"baseDatetime": f"{t:%Y%m%d%H%M%S}", "currPwrTot": 60000} for t in times]
+
+    def sleep(s):
+        clock[0] += timedelta(seconds=s)
+
+    assert nightly.run_night(tmp_path, KEY, lambda: clock[0], sleep, fetch, lambda d, m, f: pushed.append(m))
+    assert [f"{t:%H:%M}" for t in ticks] == ["23:15", "23:57"] and len(pushed) == 2
+    got = collect.load_actual(tmp_path / collect.ACTUAL)
+    assert got[datetime(2027, 1, 1, 22)][1] == 12 and got[datetime(2027, 1, 1, 23)][1] >= collect.MIN_SAMPLES
+
+
+def test_night_without_portal_reports_failure(tmp_path):
+    clock = [datetime(2027, 1, 1, 23, 12)]
+
+    def fetch(key):
+        raise collect.PortalError("연결 실패")
+
+    def sleep(s):
+        clock[0] += timedelta(seconds=s)
+
+    assert nightly.run_night(tmp_path, KEY, lambda: clock[0], sleep, fetch, lambda *a: 1 / 0) is False
+    assert clock[0] < datetime(2027, 1, 2)

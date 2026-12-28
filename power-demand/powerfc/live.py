@@ -1,12 +1,12 @@
 """매일 실전 채점: 내일 24시간을 오늘 밤에 예측해 남기고, 그날이 지나면 실제 수요와 견줍니다.
 
-    python -m powerfc.live tick --dir live     # 검사 → 채점 → 내일 예측 (GitHub Actions 가 실제 수요를 받을 때마다)
+    python -m powerfc.live tick --dir live     # 검사 → 채점 → 내일 예측 (매일 밤에는 powerfc.nightly 가 부름)
     python -m powerfc.live verify --dir live   # 예측을 고치거나 늦게 넣은 적이 없는지 git 이력으로 검사
 
 순서 (power-live 브랜치에 쌓임)
-1. 한국 PC 가 23시대에 실제 수요를 올림 (powerfc.collect)
-2. 그 push 로 Actions 가 돌아, 내일 0~23시 예측을 forecasts.csv 끝에 덧붙이고 커밋
-3. 다음 날 밤 실제 수요가 다 모이면 채점 → live.json
+1. GitHub Actions 가 23시 12분에 오늘 실제 수요를 받음 (powerfc.nightly, powerfc.collect)
+2. 이어서 내일 0~23시 예측을 forecasts.csv 끝에 덧붙이고 커밋
+3. 23시 57분에 한 번 더 받아 오늘을 마저 채우고 채점 → live.json
 
 지키는 것
 - 예측은 대상 날짜가 시작되기 전(전날 23:50 까지)에만 씁니다. 그 시각이 지났으면 그날은 '예측 없음'으로 남고, 뒤늦게 채우지 않습니다.
