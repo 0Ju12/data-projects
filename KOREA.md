@@ -1,7 +1,7 @@
 # 한국 PC 에서 할 일
 
 공공데이터포털(data.go.kr)은 해외 IP 를 막아, GitHub Actions·Codespace·이 저장소를 만든 실행 환경에서는 자료를 받지 못합니다.
-아래 세 가지는 한국 PC 에서 한 번(전력은 매일 자동) 돌리고 결과 파일만 커밋하면, 나머지(계산·지도·Pages 배포)는 저장소가 이어서 합니다.
+아래 두 가지는 한국 PC 에서 한 번 돌리고 결과 파일만 커밋하면, 나머지(계산·지도·Pages 배포)는 저장소가 이어서 합니다.
 
 먼저 상태부터 봅니다. 아무것도 바꾸지 않고, 할 일과 다음 명령만 알려 줍니다.
 
@@ -33,11 +33,6 @@ python scripts\korea_check.py
 2. (선택) [전국교통사고다발지역표준데이터](https://www.data.go.kr/data/15029185/fileData.do)를 `crash-hotspots/data/official_<연도>.csv` 로 저장하면 공식 다발 지역과 겹침도 셉니다.
 3. `scripts\korea_run.cmd crash` — 핫스팟 계산 → 테스트 → 커밋·푸시. 좌표 열을 못 찾으면 멈추고 찾은 열 이름을 보여 주니, 그 이름을 `crash/load.py` 의 별칭에 더하면 됩니다.
 4. `docs/data.json` 이 생기면 매일 갱신 작업이 `/crash/` 로 배포합니다. 공통 상단 막대(`geo-data-pipeline/docs/sitebar.js`) 메뉴에 한 줄 추가합니다.
-
-## 3. 전력 수요 매일 실전 채점 (power-demand)
-
-[power-demand/README.md](power-demand/README.md) 의 '한국 PC 에서 시작하기'를 따릅니다. 전력거래소 '오늘전력수급현황조회_GW' 를 활용 신청해 키를 사용자 환경변수 `DATA_GO_KR_KEY` 에 넣고,
-작업 스케줄러에 `power-demand\live_daily.cmd` 를 매일 23시 12분부터 15분마다 4번으로 등록합니다. PC 는 실제 수요만 `power-live` 브랜치에 올리고, 예측과 채점은 GitHub Actions 가 합니다. 8일 모이면 예측을 시작합니다.
 
 ## 지킬 것
 
