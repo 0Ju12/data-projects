@@ -3,7 +3,7 @@
 작업은 얇은 껍데기이고, 실제 일은 wh.pipeline 과 wh.daily 의 함수가 합니다 (명령줄·테스트와 같은 코드).
 - 실행 날짜 ds 는 UTC 0시(한국 9시). 그때 막 끝난 하루(ds − 1)를 받습니다.
 - 놓친 날: catchup=True 라, 스케줄러가 하루 이상 꺼져 있었으면 다음에 열릴 때 빠진 날을 차례로 돌립니다.
-- 재시도: 수집은 1·2·4분 간격으로 3번까지. dbt 테스트 실패는 다시 돌려도 같으므로 바로 멈춥니다.
+- 재시도: 수집은 1~2분, 2~4분, 4~8분 뒤로 간격을 벌리며 3번까지. dbt 테스트 실패는 다시 돌려도 같으므로 바로 멈춥니다.
 - 알림: 재시도를 다 쓰면 GitHub 이슈 (wh.alert)
 - 지난 날 다시 돌리기: `airflow backfill create --dag-id warehouse_daily --from-date … --to-date … --reprocess-behavior completed`
 - 훈련: `airflow dags trigger warehouse_daily --conf '{"drill": {"collect_market": 2}}'` 는 그 작업을 2번 일부러 실패시키고,
