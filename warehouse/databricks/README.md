@@ -6,7 +6,7 @@
 
 | | 상태 |
 |---|---|
-| 모델 44개 · 시드 3개 · 이력 2개가 Spark 4.3 + Delta Lake 4.5 에서 만들어짐 | 확인 (클라우드가 아닌 일반 리눅스 컴퓨터, 2026-12-28 자료) |
+| 모델 44개 · 시드 3개 · 이력 2개가 Spark 4.3 + Delta Lake 4.5 에서 만들어짐 | 확인 (클라우드가 아닌 일반 리눅스 컴퓨터와 GitHub Actions, 2026-12-28 자료) |
 | dbt 테스트: 원본 129개 전부 + 시간대 확인 1개 = 130개 통과 | 확인 |
 | DuckDB 결과와 대조: 모델·이력 표 46개, 약 118만 칸 | 42개 완전히 같음, 4개는 반올림 끝자리만 다름(33칸), 틀린 값 0 |
 | 지진 한 건을 고쳐 다시 돌리면 증분은 1행만 `MERGE`, 이력은 옛 판을 닫고 새 판 추가 | 확인 |
@@ -23,6 +23,8 @@
 | [Snowflake 체험](https://docs.snowflake.com/en/user-guide/admin-trial-account) | 필요 없음 | 체험 크레딧 | 30일 뒤 멈춤 | 되지만 30일 뒤에는 보여 줄 수 없음 |
 | [MotherDuck Lite](https://motherduck.com/product/pricing/) | 필요 없음 | 10 GB, 월 10시간 | 기간 제한 표시 없음 | DuckDB 그대로라 옮긴 경험이 거의 안 됨 |
 | [AWS 무료 플랜](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/free-tier-plans.html) | 대부분 필요 없음 | 크레딧 100~200달러 | 6개월 또는 크레딧 소진 뒤 계정이 닫힘 | 기간이 끝나면 사라짐 |
+
+[Free Edition 약관](https://www.databricks.com/legal/databricks-community-edition)은 개인·비영리 용도만 허용하고, 올린 자료를 서비스 개선과 AI 학습에 쓸 수 있다고 적습니다. 그래서 이미 공개된 원본 CSV 10개만 올리고, 개인 정보나 비공개 자료는 올리지 않습니다.
 
 ## 옮기면서 달라진 것
 
