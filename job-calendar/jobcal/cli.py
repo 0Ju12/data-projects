@@ -61,6 +61,7 @@ def main(argv=None):
     today = (
         dt.date.fromisoformat(a.today) if a.today else dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date()
     )  # 한국 날짜
+    public.mask()
     store, log = feed.load(), []
     if a.cmd == "public":
         rows, log = public.collect(today, known=store)

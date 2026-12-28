@@ -46,7 +46,7 @@ docs/index.html     달력(이번 주부터 5주) · 마감 순 목록 · 상시
 ```bash
 python -m jobcal.cli collect   # 수집 → data/postings.json · data/archive.csv · docs/jobs.json · docs/history.json
 python -m jobcal.cli public    # 공공기관 공고만 → data/public.json
-python -m pytest -q            # 테스트 20개 (네트워크 없이, 저장된 응답 일부로)
+python -m pytest -q            # 테스트 23개 (네트워크 없이, 저장된 응답 일부로)
 ```
 
 지난 공고 기록은 2026-11-24 부터입니다. 처음 한 번은 git 에 남아 있던 날마다의 `postings.json` 으로 되살렸습니다(`python -m jobcal.cli backfill`).
@@ -54,10 +54,13 @@ python -m pytest -q            # 테스트 20개 (네트워크 없이, 저장된
 ### 인증키 (선택)
 
 키가 없어도 잡알리오 공개 목록으로 받습니다. 키가 있으면 표준직무(NCS)로 찾을 수 있어, 제목에 'IT'가 없는 공채의 정보통신 직군까지 잡습니다.
+2026-12-28 에 처음 받아 보니 진행 중인 공공기관 공고 511건, 최근 30일 나라일터 공고 2,412건이었습니다. 표준직무는 기간제 공고에 넓게 적히는 일이 많아,
+제목에 IT 가 없으면 정규직·무기계약직·채용형 인턴일 때만 남깁니다. 나라일터의 합격자 알림과, 두 곳에 함께 올라온 공고는 뺍니다.
 키는 환경변수 `DATA_GO_KR_KEY`(일반 인증키 Decoding) 로만 읽고, GitHub 에서는 같은 이름의 저장소 비밀 값을 씁니다. 로그와 오류 글에서는 가립니다.
 
 ### GitHub 에서 막힐 때: 한국 PC 에서 받기
 
-해외 접속이 막히면 한국 PC 에서 `python -m jobcal.cli public` 을 돌려 `data/public.json` 만 커밋합니다. 매일 도는 `collect` 가 이틀 안에 받은 파일이면 그것을 합칩니다.
+GitHub 실행 서버에 따라 국내 사이트에 닿지 않는 날이 있습니다(2026-11-24~12-28 중 이틀은 카카오가 시간 초과). 그날은 전에 모은 공고를 그대로 두고 다음 날 다시 받습니다.
+계속 막히면 한국 PC 에서 `python -m jobcal.cli public` 을 돌려 `data/public.json` 만 커밋합니다. 매일 도는 `collect` 가 이틀 안에 받은 파일이면 그것을 합칩니다.
 
 매일 06:17(KST) `geo daily update` 워크플로가 수집하고, 같은 Pages 의 `/jobs/` 로 배포합니다.

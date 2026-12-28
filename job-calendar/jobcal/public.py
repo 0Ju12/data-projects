@@ -39,10 +39,31 @@ class FetchError(Exception):
     pass
 
 
+def api_key():
+    """환경변수의 인증키. 붙여 넣다가 가운데에 들어간 줄바꿈·공백은 지움"""
+    return re.sub(r"\s+", "", os.environ.get(KEY_ENV, ""))
+
+
+def secrets(key=None):
+    """가려야 할 글자들: 다듬은 키, 주소에 들어가는 모양, 저장된 그대로의 값과 그 줄들(긴 것부터)"""
+    raw = os.environ.get(KEY_ENV, "") if key is None else key
+    clean = re.sub(r"\s+", "", raw)
+    base = {raw.strip(), clean, urllib.parse.unquote(clean), *(x for x in raw.split() if len(x) >= 8)} - {""}
+    every = base | {urllib.parse.quote(k, safe="") for k in base} | {urllib.parse.quote_plus(k) for k in base}
+    return sorted(every, key=len, reverse=True)
+
+
+def mask():
+    """GitHub 는 비밀 값을 저장된 글자 그대로만 가리므로, 다듬은 키와 주소용 모양도 실행 기록에서 가리게 함"""
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        for k in secrets():
+            if "\n" not in k:
+                print(f"::add-mask::{k.replace('%', '%25')}", flush=True)
+
+
 def scrub(text, key=None):
-    """오류 글에서 인증키(원래 값·주소에 들어간 값)를 지움"""
-    key = key if key is not None else os.environ.get(KEY_ENV, "")
-    for k in {key, urllib.parse.quote(key, safe=""), urllib.parse.quote_plus(key)} - {""}:
+    """오류 글에서 인증키(원래 값·다듬은 값·주소에 들어간 값)를 지움"""
+    for k in secrets(key):
         text = text.replace(k, "***")
     return re.sub(r"(serviceKey=)[^&\s'\"]+", r"\1***", text)
 
@@ -171,30 +192,51 @@ def newbie(kind, title=""):
     return C.newbie(title)
 
 
+def bare(org, title):
+    """제목에서 기관 이름을 뺌. '국가데이터처'나 '개인정보보호위원회'의 모든 공고가 데이터 직무로 보이지 않게"""
+    for w in sorted((w for w in (org or "").split() if len(w) >= 4), key=len, reverse=True):
+        title = title.replace(w, " ")
+    return re.sub(r"\s+", " ", title).strip()
+
+
+def place(names):
+    """'서울,대전,경남' → '서울 외 2' (잡알리오 화면과 같은 모양)"""
+    xs = [x for x in re.split(r"\s*,\s*", (names or "").strip()) if x]
+    return "" if not xs else xs[0] if len(xs) == 1 else f"{xs[0]} 외 {len(xs) - 1}"
+
+
 def row(pid, src, org, title, url, loc, hire, start, end, kind="", ncs="", field=""):
     return {
         "id": pid,
         "src": src,
         "co": org,
-        "title": title,
+        "title": title.strip(),
         "url": url,
-        "roles": C.public_roles(title),
+        "roles": C.public_roles(bare(org, title)),
         "stacks": [x for x in re.split(r"\s*,\s*", hire or "") if x][:3],  # 공공 공고는 기술 대신 고용형태를 보여 줌
         "loc": loc or "",
         "newbie": newbie(kind, title),
         "start": start,
         "end": end,
-        "tech": C.public_it(title, ncs, field),
+        "tech": C.public_it(bare(org, title), ncs, field),
     }
 
 
-def wanted(org, title, ncs="", field=""):
+def wanted(org, title, ncs="", field="", hire=""):
     """모을 공고: 데이터·IT 자리이거나, 에너지 분야이면서 이 달력과 거리가 먼 자리가 아닌 것"""
-    if C.INVITED.search(title):
+    if C.INVITED.search(title) or C.RESULT.search(title):
         return False
-    if C.public_it(title, ncs, field):
-        return not re.search(r"일용|단기\s?노무", title)
-    return C.energy(org, title) and not C.OFF_TOPIC.search(title)
+    t = bare(org, title)
+    if C.public_it(t):
+        return not re.search(r"일용|단기\s?노무", t) and not C.NOT_IT_JOB.search(t)
+    if C.OFF_TOPIC.search(title):
+        return False
+    if C.energy(org, title):
+        return True
+    # 제목에 IT 가 없고 표준직무만 정보통신인 공고: 여러 직군을 묶은 공채는 남기고, 기간제·대체인력은 직무를 넓게 적는 일이 많아 뺌
+    return C.public_it("", ncs, field) and any(
+        "비정규직" not in h and "체험형" not in h for h in (hire or "").split(",") if h
+    )
 
 
 # ---------- 받기 ----------
@@ -203,9 +245,9 @@ def wanted(org, title, ncs="", field=""):
 FULL_DAYS, DAILY_DAYS = 60, 10
 
 
-def window(today, known):
+def window(today, known, prefix="alio:"):
     """처음과 월요일에는 60일치를 다(마감 연장 확인), 다른 날은 최근 10일치만 봄. 전에 받은 공고는 마감일까지 남음"""
-    first = not any(k.startswith("alio:") for k in known or {})
+    first = not any(k.startswith(prefix) for k in known or {})
     return FULL_DAYS if first or today.weekday() == 0 else DAILY_DAYS
 
 
@@ -278,7 +320,11 @@ def moef_rows(payload, today):
         g = lambda *ks, p=p: next((str(p[k]) for k in ks if p.get(k)), "")  # noqa: E731
         sn, title, org = g("recrutPblntSn"), g("recrutPbancTtl"), g("instNm")
         ncs, end = g("ncsCdNmLst"), ymd(g("pbancEndYmd"))
-        if not (sn and title) or (end and end < today.isoformat()) or not wanted(org, title, ncs):
+        if (
+            not (sn and title)
+            or (end and end < today.isoformat())
+            or not wanted(org, title, ncs, "", g("hireTypeNmLst"))
+        ):
             continue
         out.append(
             row(
@@ -287,7 +333,7 @@ def moef_rows(payload, today):
                 org,
                 title,
                 VIEW.format(idx=sn),
-                g("workRgnNmLst"),
+                place(g("workRgnNmLst")),
                 g("hireTypeNmLst"),
                 ymd(g("pbancBgngYmd")),
                 end,
@@ -317,6 +363,15 @@ def from_moef(today, key, fetch=get, pause=0.5, max_pages=60):
     return rows, scanned
 
 
+# 행정구역 코드 앞 두 자리
+AREA = dict(
+    zip(
+        "11 26 27 28 29 30 31 36 41 42 43 44 45 46 47 48 50 51 52".split(),
+        "서울 부산 대구 인천 광주 대전 울산 세종 경기 강원 충북 충남 전북 전남 경북 경남 제주 강원 전북".split(),
+    )
+)
+
+
 def gojobs_rows(text, today):
     """나라일터 API(XML) → 데이터·IT 공고만. 에너지 공공기관 공고는 잡알리오와 겹쳐 넣지 않음"""
     _check_api(text)
@@ -336,7 +391,7 @@ def gojobs_rows(text, today):
                 g("insttname"),
                 title,
                 "https://www.gojobs.go.kr/apmView.do?empmnsn=" + g("idx"),
-                "",
+                AREA.get(g("areacode")[:2], ""),
                 "",
                 ymd(g("regdate")),
                 end,
@@ -345,7 +400,7 @@ def gojobs_rows(text, today):
     return out, len(items)
 
 
-def from_gojobs(today, key, fetch=get, pause=0.5, days=30, max_pages=30):
+def from_gojobs(today, key, fetch=get, pause=0.5, days=30, max_pages=40):
     rows, scanned = [], 0
     for page in range(1, max_pages + 1):
         q = {
@@ -367,9 +422,21 @@ def from_gojobs(today, key, fetch=get, pause=0.5, days=30, max_pages=30):
     return rows, scanned
 
 
+def dedupe(rows):
+    """두 곳에 함께 올라온 같은 공고(기관·제목이 같음)는 앞에 온 잡알리오 것만 남김"""
+    seen, out = set(), []
+    for r in rows:
+        k = re.sub(r"\W", "", r["co"] + r["title"].replace(r["co"], ""))
+        if r["src"] == SRC_GOJOBS and k in seen:
+            continue
+        seen.add(k)
+        out.append(r)
+    return out
+
+
 def collect(today, known=None, fetch=get, pause=1.0):
     """공공 공고 → (공고 목록, 출처별 기록). 키가 있으면 API 먼저, 안 되면 잡알리오 화면."""
-    key = os.environ.get(KEY_ENV, "").strip()
+    key = api_key()
     rows, log = [], []
 
     def run(name, fn, via):
@@ -393,7 +460,10 @@ def collect(today, known=None, fetch=get, pause=1.0):
         elif failed:
             log[-1]["note"] = "API 실패 → 화면으로 받음: " + failed[0]["error"]
     if key:
-        run(SRC_GOJOBS, lambda: from_gojobs(today, key, fetch, min(pause, 0.5)), "api")
+        days = 30 if window(today, known, "gojobs:") == FULL_DAYS else DAILY_DAYS
+        run(SRC_GOJOBS, lambda: from_gojobs(today, key, fetch, min(pause, 0.5), days), "api")
+        rows = dedupe(rows)
+        log[-1]["n"] = sum(r["src"] == SRC_GOJOBS for r in rows) if log[-1]["ok"] else 0
     return rows, log
 
 

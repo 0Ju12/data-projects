@@ -188,3 +188,40 @@ def test_backfill_from_daily_snapshots():
         [snap("2026-12-01", post(1), post(2)), {}, snap("2026-12-02", post(2)), snap("2026-12-03", post(2), post(3))],
     )
     assert arc["jumpit:1"]["closed"] == "2026-12-01" and arc["jumpit:2"]["closed"] == "" and len(arc) == 3
+
+
+def test_key_with_a_line_break_is_cleaned_and_masked(monkeypatch, capsys):
+    monkeypatch.setenv(P.KEY_ENV, "abcdefgh+12/\nijklmnop34==\n")
+    monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
+    assert P.api_key() == "abcdefgh+12/ijklmnop34=="
+    for leak in ("abcdefgh+12/ijklmnop34==", "abcdefgh%2B12%2Fijklmnop34%3D%3D", "ijklmnop34==", "abcdefgh+12/"):
+        assert "***" in P.scrub(f"오류 {leak} 끝") and leak not in P.scrub(f"오류 {leak} 끝")
+    P.mask()
+    assert capsys.readouterr().out == ""  # GitHub 밖에서는 아무것도 찍지 않음
+    monkeypatch.setenv("GITHUB_ACTIONS", "true")
+    P.mask()
+    lines = capsys.readouterr().out.splitlines()
+    assert "::add-mask::abcdefgh+12/ijklmnop34==" in lines and all(x.startswith("::add-mask::") for x in lines)
+
+
+def test_real_postings_that_were_picked_wrongly():
+    """2026-12-28 에 키로 처음 받아 보고 잘못 고른 공고들"""
+    assert not P.wanted("국가데이터처 경인지방데이터청", "경인지방데이터청 한시임기제 운전9호 모집 공고")
+    assert not P.wanted(
+        "국가데이터처 동남지방데이터청", "[동남지방데이터청] 공무직근로자 (통계조사관) 신규 채용 최종합격자 공고"
+    )
+    assert not P.wanted("개인정보보호위원회", "개인정보보호위원회 일반임기제 6급 경력채용 공고")
+    assert not P.wanted("재정경제부", "재정경제부 공무직 근로자(연구원 나급) 채용공고문_디지털소통팀")
+    water = "[한국수자원공사] 청주산업용수관리단 단기계약근로자(산업용수 시설운영) 채용 공고"
+    assert not P.wanted("한국수자원공사", water, "전기.전자,정보통신", "", "비정규직")
+    assert P.wanted("국방기술진흥연구소", "2026년 하반기 채용형인턴 모집 공고", "연구,정보통신", "", "청년인턴(채용형)")
+    assert P.wanted("서울특별시 은평구", "서울특별시 은평구 시간선택제임기제공무원(AI빅데이터 분야) 채용 공고")
+    assert C.energy("대한석탄공사")
+
+
+def test_place_and_duplicates_across_sources():
+    assert P.place("서울,대전,경남") == "서울 외 2" and P.place("경기") == "경기" and P.place("") == ""
+    a = P.row("alio:1", P.SRC, "인증원", " 2026년 IT/전산분야 채용 ", "u", "충북", "정규직", None, None)
+    b = P.row("gojobs:2", P.SRC_GOJOBS, "인증원", "2026년 IT/전산분야 채용", "u", "", "", None, None)
+    c = P.row("gojobs:3", P.SRC_GOJOBS, "다른 곳", "2026년 IT/전산분야 채용", "u", "", "", None, None)
+    assert [r["id"] for r in P.dedupe([a, b, c])] == ["alio:1", "gojobs:3"] and a["title"][0] != " "
