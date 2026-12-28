@@ -507,6 +507,9 @@ def test_lineage_and_report(src, tmp_path):
     out = build_report(root)
     text = out.read_text(encoding="utf-8")
     assert "fct_demand_daily" in text and "아직 기록 없음" in text and "<svg" in text
+    summary = json.loads((out.parent / "summary.json").read_text(encoding="utf-8"))
+    assert summary["models"] == len(list((P.ROOT / "models").rglob("*.sql")))  # 스냅샷은 모델로 세지 않음
+    assert summary["dbt_tests"] > 100 and set(summary) == {"generated", "models", "dbt_tests", "roles"}
 
 
 def test_dag_file_is_valid_python_and_names_tasks():

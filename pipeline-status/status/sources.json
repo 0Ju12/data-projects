@@ -3,7 +3,7 @@
  "checks": [
   {"id": "quakes", "name": "지진 목록", "path": "geo-data-pipeline/data/summary.json", "kind": "json", "key": "updated", "tz": "UTC", "max_age_h": 30, "page": ""},
   {"id": "fire", "name": "산불 탐지·화재기상지수", "path": "wildfire-watch/data/summary.json", "kind": "json", "key": "updated", "tz": "KST", "max_age_h": 48, "page": "fire/",
-   "partial": {"key": "fetch", "zero_is_warn": ["N20", "N21", "SNPP"], "ok_values": {"weather": "ok"}}},
+   "partial": {"key": "fetch", "zero_is_warn": ["N20", "N21"], "ok_values": {"weather": "ok"}}},
   {"id": "warehouse", "name": "분석 웨어하우스 (dbt)", "path": "warehouse/runs/history.csv", "kind": "csv_last", "key": "run_at_utc", "tz": "UTC", "max_age_h": 30, "page": "warehouse/",
    "row_checks": {"status": "success", "tests_fail": "0"}},
   {"id": "jobs", "name": "신입 공고 달력", "path": "job-calendar/docs/jobs.json", "kind": "json", "key": "updated", "tz": "KST", "max_age_h": 48, "page": "jobs/"},

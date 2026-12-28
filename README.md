@@ -36,7 +36,7 @@ flowchart LR
 
 - [pipeline-status](pipeline-status/): 워크플로 실행 기록·숨은 단계 실패·산출물 신선도 상태판과 실패 알림 이슈 · [파이프라인 상태](https://0ju12.github.io/data-projects/status/). `continue-on-error` 단계는 API 에서도 성공으로 보여 `steps.*.outcome` 과 실패 주석으로 찾음.
 - [er-finder](er-finder/): 가까운 응급실 찾기 웹앱(PWA). 위치 → 차로 가장 빨리 닿는 응급실과 권역센터, 카카오맵 길찾기, 오프라인 동작 · [가까운 응급실](https://0ju12.github.io/data-projects/near/).
-- 신입 IT 공고를 매일 모아 마감일 달력으로 보는 개인 취업 도구는 [job-calendar](job-calendar/)에 있습니다 · [공고 달력](https://0ju12.github.io/data-projects/jobs/) (점핏·카카오·Greenhouse 공개 API, robots.txt 준수).
+- 신입 IT 공고와 에너지 분야(공공기관 포함) 공고를 매일 모아 마감일 달력으로 보는 개인 취업 도구는 [job-calendar](job-calendar/)에 있습니다 · [공고 달력](https://0ju12.github.io/data-projects/jobs/) (점핏·카카오·Greenhouse 공개 API와 공공기관 채용정보, robots.txt 준수).
 
 ## 분석·AI
 
@@ -80,7 +80,7 @@ pip install -r requirements.lock      # 또는 uv pip sync requirements.lock
 python -m pytest -q
 ```
 
-테스트 수: api-watch 34 · geo 11 · sensor 8 · power 19 · dart 17 · wildfire 11 · agent 25 · warehouse 42 · energy 5 · er-access 24 · crash 13 · public-data-mcp 12 · krgeo 8 · map-tiles 9 · pipeline-status 7 · er-finder 5 · job-calendar 7 · vector-search 4
+테스트 수: api-watch 34 · geo 11 · sensor 8 · power 26 · dart 17 · wildfire 11 · agent 25 · warehouse 42 · energy 5 · er-access 24 · crash 13 · public-data-mcp 12 · krgeo 8 · map-tiles 9 · pipeline-status 8 · er-finder 5 · job-calendar 20 · vector-search 4
 
 GitHub Actions: `tests`(폴더별 테스트 + Airflow DAG 1회 실행), `krgeo`(파이썬 3.10~3.13 + wheel), `pipeline status`(점검·알림 이슈), `geo daily update`(매일 수집 → 지진 대시보드·산불 위험 지도·분석 웨어하우스·전력 전환 대시보드를 갱신하고 전력 예측 탐색기·API 관제판과 함께 GitHub Pages로 배포), `dart build mart`(인증키가 있을 때 매월). `tests` 워크플로에는 `lint`(ruff·Prettier) 작업과 `numbers`(README 숫자를 결과 파일·실제 테스트 수와 대조, [scripts/check_numbers.py](scripts/check_numbers.py)) 작업도 있습니다.
 

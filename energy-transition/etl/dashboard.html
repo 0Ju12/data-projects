@@ -67,6 +67,7 @@ footer{padding:36px 0 60px;font-size:12.5px;color:var(--muted);line-height:1.7}
 @media (max-width:860px){.tiles{grid-template-columns:repeat(2,1fr)}.row{grid-template-columns:1fr}}
 @media (max-width:420px){.tile b{font-size:24px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (hover:none){.hov{display:none}}  /* 마우스가 없는 기기에서는 '마우스를 올리면' 안내를 숨김 */
 </style><script src="../sitebar.js" defer></script></head><body>
 <header class="hero"><div class="wrap">
   <p class="eyebrow">공개 데이터 분석 · Ember · Our World in Data</p>
@@ -86,7 +87,7 @@ footer{padding:36px 0 60px;font-size:12.5px;color:var(--muted);line-height:1.7}
   <p class="note">출처: Our World in Data, Energy dataset (Ember·Energy Institute 자료를 정리). '기타'는 수력·바이오·석유·기타 재생으로, 한국에서는 합쳐도 몇 % 수준입니다.</p></div></section>
 
 <section class="q" id="q2"><p class="qn">질문 2</p><h2>석탄 비중은 다른 나라와 비교해 얼마나 빨리 줄고 있나?</h2><p class="ans" id="a2"></p>
-  <div class="row"><div class="card"><div class="legend"><span><i class="ln" style="background:var(--s1)"></i>한국</span><span><i class="ln" style="background:var(--dim)"></i>다른 나라 (마우스를 올리면 강조)</span></div><div id="c2"></div></div>
+  <div class="row"><div class="card"><div class="legend"><span><i class="ln" style="background:var(--s1)"></i>한국</span><span><i class="ln" style="background:var(--dim)"></i>다른 나라<span class="hov"> (마우스를 올리면 강조)</span></span></div><div id="c2"></div></div>
   <div class="card"><h3 style="font-size:15px;margin:0 0 4px">2015년 → <span class="ly"></span>년 변화</h3><p class="lbl" style="margin:0 0 8px">석탄 비중 변화(%p)가 작은 나라부터. 저탄소 = 원자력 + 재생</p><div class="tbl" id="t2"></div></div></div></section>
 
 <section class="q" id="q3"><p class="qn">질문 3</p><h2>태양광은 언제, 얼마나 빠르게 늘었나?</h2><p class="ans" id="a3"></p>
@@ -95,7 +96,7 @@ footer{padding:36px 0 60px;font-size:12.5px;color:var(--muted);line-height:1.7}
   <details><summary>1%·5%·10%를 처음 넘은 해 (표)</summary><div class="tbl" id="t3"></div></details></div></section>
 
 <section class="q" id="q4"><p class="qn">질문 4</p><h2>태양광 비중은 계절에 따라 어떻게 달라지나?</h2><p class="ans" id="a4"></p>
-  <div class="row"><div class="card"><h3 style="font-size:15px;margin:0 0 4px">한국 태양광 비중 — 연 × 월</h3><p class="lbl" style="margin:0 0 8px">색이 진할수록 비중이 큼. 칸에 마우스를 올리면 값이 나옵니다.</p><div id="c4"></div><div id="ramp4"></div></div>
+  <div class="row"><div class="card"><h3 style="font-size:15px;margin:0 0 4px">한국 태양광 비중 — 연 × 월</h3><p class="lbl" style="margin:0 0 8px">색이 진할수록 비중이 큼.<span class="hov"> 칸에 마우스를 올리면 값이 나옵니다.</span></p><div id="c4"></div><div id="ramp4"></div></div>
   <div class="card"><h3 style="font-size:15px;margin:0 0 4px">달별 평균 (다 찬 최근 4개 연도)</h3><p class="lbl" style="margin:0 0 8px">같은 해 안에서 봄이 겨울의 약 두 배</p><div id="c4b"></div></div></div>
   <p class="note">같은 저장소의 <a href="../warehouse/">전력 수요·채용 공고 분석</a>에서, 평일 12~13시 수요가 새벽 최저보다 낮아진 날이 4월에 가장 많았습니다(22일 중 14일). 그때는 "봄 낮의 자가용 태양광과 맞는 모양이지만 확인하지 못했다"고 적었습니다. 이 그림은 전력망 태양광 발전도 같은 봄에 비중이 가장 크다는 것을 보여 줍니다. 다만 Ember 수치는 전력망에 잡히는 발전량이라, 계량기 뒤 자가용 발전을 직접 재지는 않습니다. 두 자료가 같은 방향을 가리킨다는 데까지만 말할 수 있습니다.</p></section>
 
