@@ -1,40 +1,36 @@
 name: power-key-check
-# 시험용 가지에서만 씀. 키를 넣은 뒤의 모든 실행 기록에 키나 그 일부가 찍혔는지 확인. 값은 출력하지 않음. main 에 병합하지 않음.
+# 시험용 가지에서만 씀. 오늘 자료를 자정 직전에 한 번 받아 시간별 값만 보여 줌(지난 날은 다시 받을 수 없음). main 에 병합하지 않음.
 on:
   push:
     branches: [claude/power-key-check]
 permissions:
   contents: read
-  actions: read
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 28
     steps:
-      - env:
+      - uses: actions/checkout@v4
+      - working-directory: power-demand
+        env:
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
-          GH_TOKEN: ${{ github.token }}
+          TZ: Asia/Seoul
         run: |
-          python3 - <<'PY'
-          import json, os, re, subprocess, sys
+          python3 -u - <<'PY'
+          import importlib.util, os, time
+          from datetime import datetime
           key = "".join(os.environ["DATA_GO_KR_KEY"].split())
-          print("::add-mask::" + key); sys.stdout.flush()
-          seen = {}
-          def api(p):
-              r = subprocess.run(["curl", "-sSfL", "-H", "Authorization: Bearer " + os.environ["GH_TOKEN"], "https://api.github.com/" + p], capture_output=True)
-              if r.returncode and p.endswith("/logs") and not seen.get(p): seen[p] = 1; print("  오류", r.stderr.decode()[:160].replace(key, "***"))
-              return r.stdout if r.returncode == 0 else None
-          R = "repos/0Ju12/data-projects/actions"
-          runs = json.loads(api(R + "/runs?per_page=100&created=%3E%3D2026-12-28T14:15:00Z"))["workflow_runs"]
-          pieces = {key[i:i + 10].lower() for i in range(len(key) - 9)}
-          print("살핀 실행", len(runs))
-          for r in runs:
-              hits, n, missing = 0, 0, 0
-              for j in json.loads(api(f"{R}/runs/{r['id']}/jobs?per_page=100"))["jobs"]:
-                  log = api(f"{R}/jobs/{j['id']}/logs")
-                  if log is None: missing += 1; continue
-                  t = log.decode("utf-8", "replace").lower(); n += len(t)
-                  hits += any(p in t for p in pieces)
-              arts = json.loads(api(f"{R}/runs/{r['id']}/artifacts"))["total_count"]
-              print(r["id"], r["name"][:30], r["head_branch"], r["status"], "| 글자", n, "| 못 읽은 작업", missing, "| 결과 파일", arts, "| 키 조각 발견:", bool(hits))
+          print("::add-mask::" + key)
+          spec = importlib.util.spec_from_file_location("collect", "powerfc/collect.py")
+          c = importlib.util.module_from_spec(spec); spec.loader.exec_module(c)
+          now = datetime.now()
+          target = now.replace(hour=23, minute=57, second=10, microsecond=0)
+          if now < target: time.sleep((target - now).total_seconds())
+          for i in range(3):
+              try:
+                  rows = c.fetch(key); break
+              except c.PortalError as e:
+                  print("실패", e); time.sleep(15)
+          print("받은 때", datetime.now())
+          for h, (mw, n) in sorted(c.to_hourly(rows).items()): print("CSV", h.strftime("%Y-%m-%d %H:%M") + "," + str(round(mw, 1)) + "," + str(n))
           PY
