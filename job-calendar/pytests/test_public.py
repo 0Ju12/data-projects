@@ -192,6 +192,7 @@ def test_backfill_from_daily_snapshots():
 
 def test_key_with_a_line_break_is_cleaned_and_masked(monkeypatch, capsys):
     monkeypatch.setenv(P.KEY_ENV, "abcdefgh+12/\nijklmnop34==\n")
+    monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
     assert P.api_key() == "abcdefgh+12/ijklmnop34=="
     for leak in ("abcdefgh+12/ijklmnop34==", "abcdefgh%2B12%2Fijklmnop34%3D%3D", "ijklmnop34==", "abcdefgh+12/"):
         assert "***" in P.scrub(f"오류 {leak} 끝") and leak not in P.scrub(f"오류 {leak} 끝")
