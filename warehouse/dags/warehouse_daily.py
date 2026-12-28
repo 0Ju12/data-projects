@@ -151,7 +151,7 @@ with DAG(
         }
         row.update({k: v for k, v in (built or {}).items() if k in P.RUN_FIELDS})
         if src:
-            row["sources_sha"] = "-".join(v["sha"][:6] for v in src.values())
+            row["sources_sha"] = "-".join(src[k]["sha"][:6] for k in P.SOURCES)
         if ok:
             row["exported_rows"] = exported["demand_rows"]
             row.update(P.table_counts(DB))
