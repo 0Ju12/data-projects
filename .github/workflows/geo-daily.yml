@@ -3,6 +3,7 @@ on:
   schedule: [{ cron: "17 21 * * *" }]   # 매일 06:17 KST
   workflow_dispatch:
 permissions: { contents: write, pages: write, id-token: write, actions: read }
+# 웨어하우스(warehouse/)는 이 워크플로가 끝나면 이어서 도는 airflow-daily.yml 이 맡음
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -19,19 +20,6 @@ jobs:
         continue-on-error: true
         working-directory: wildfire-watch
         run: python -m pytest -q && python -m firewatch.cli run
-      - name: 웨어하우스 — dbt 모델·테스트·변경 이력, 실행 기록 (실패해도 다른 갱신은 계속)
-        id: warehouse
-        continue-on-error: true
-        working-directory: warehouse
-        run: |
-          pip install -q -r requirements.txt
-          python -m wh.cli collect-jobs || echo "채용 공고 수집 실패 — 모아 둔 자료로 계속"
-          python -m wh.cli collect-market || echo "시세·환율 수집 실패 — 모아 둔 자료로 계속"
-          python -m wh.cli collect-packages || echo "패키지 내려받기 수 수집 실패 — 모아 둔 자료로 계속"
-          python -m wh.cli collect-disasters || echo "재해 경보 수집 실패 — 모아 둔 자료로 계속"
-          python -m wh.cli run --date "$(date -u +%F)" | grep -v '"error"' ; rc=${PIPESTATUS[0]}
-          python -m wh.cli report || true
-          exit $rc
       - name: 신입 IT 공고 달력 — 점핏·카카오·Greenhouse·공공기관(에너지·데이터) 공고 수집과 지난 공고 기록 (실패해도 다른 갱신은 계속, 실패한 출처는 이전 공고 유지)
         id: jobs
         continue-on-error: true
@@ -52,7 +40,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python ../scripts/check_numbers.py facts   # 매일 바뀌는 결과(b값·발전 비중)를 facts.json 에 반영 — 포트폴리오가 이 파일과 대조
-          git add ../facts.json data docs ../wildfire-watch/data ../wildfire-watch/docs/data.json ../wildfire-watch/README.md ../warehouse/runs ../warehouse/state ../warehouse/data ../warehouse/docs ../energy-transition/data ../energy-transition/docs ../job-calendar/data ../job-calendar/docs
+          git add ../facts.json data docs ../wildfire-watch/data ../wildfire-watch/docs/data.json ../wildfire-watch/README.md ../energy-transition/data ../energy-transition/docs ../job-calendar/data ../job-calendar/docs
           git diff --cached --quiet || git commit -m "geo: daily update $(date -u +%F)"
           git pull --rebase origin main   # 그 사이 다른 커밋이 올라왔어도 밀리지 않게
           git push

@@ -80,8 +80,8 @@ pip install -r requirements.lock      # 또는 uv pip sync requirements.lock
 python -m pytest -q
 ```
 
-테스트 수: api-watch 34 · geo 11 · sensor 8 · power 26 · dart 17 · wildfire 11 · agent 25 · warehouse 42 · energy 5 · er-access 24 · crash 13 · public-data-mcp 12 · krgeo 8 · map-tiles 9 · pipeline-status 8 · er-finder 5 · job-calendar 23 · vector-search 4
+테스트 수: api-watch 34 · geo 11 · sensor 8 · power 26 · dart 17 · wildfire 11 · agent 25 · warehouse 50 · energy 5 · er-access 24 · crash 13 · public-data-mcp 12 · krgeo 8 · map-tiles 9 · pipeline-status 8 · er-finder 5 · job-calendar 23 · vector-search 4
 
-GitHub Actions: `tests`(폴더별 테스트 + Airflow DAG 1회 실행), `krgeo`(파이썬 3.10~3.13 + wheel), `pipeline status`(점검·알림 이슈), `geo daily update`(매일 수집 → 지진 대시보드·산불 위험 지도·분석 웨어하우스·전력 전환 대시보드를 갱신하고 전력 예측 탐색기·API 관제판과 함께 GitHub Pages로 배포), `dart build mart`(인증키가 있을 때 매월). `tests` 워크플로에는 `lint`(ruff·Prettier) 작업과 `numbers`(README 숫자를 결과 파일·실제 테스트 수와 대조, [scripts/check_numbers.py](scripts/check_numbers.py)) 작업도 있습니다.
+GitHub Actions: `tests`(폴더별 테스트 + Airflow DAG 시험 실행), `airflow daily`(하루 한 번 Airflow를 열어 분석 웨어하우스의 그날 실행과 놓친 날을 돌림), `krgeo`(파이썬 3.10~3.13 + wheel), `pipeline status`(점검·알림 이슈), `geo daily update`(매일 수집 → 지진 대시보드·산불 위험 지도·전력 전환 대시보드를 갱신하고 전력 예측 탐색기·API 관제판과 함께 GitHub Pages로 배포), `dart build mart`(인증키가 있을 때 매월). `tests` 워크플로에는 `lint`(ruff·Prettier) 작업과 `numbers`(README 숫자를 결과 파일·실제 테스트 수와 대조, [scripts/check_numbers.py](scripts/check_numbers.py)) 작업도 있습니다.
 
 데이터 출처·라이선스는 각 폴더 README에 적었습니다 (USGS 공공 데이터, UCI CC BY 4.0, 공공데이터포털, Open-Meteo CC BY 4.0, OpenDART).

@@ -7,8 +7,8 @@
 
 - **대시보드**: <https://0ju12.github.io/data-projects/warehouse/>
   - 분석 요약 · 전력 분석 · 채용 공고 분석 · 데이터 품질 · 부가 자료
-  - 매일 06:17 KST 실행 뒤 다시 계산됩니다.
-- **도구**: dbt-core + DuckDB, Python(모형 적합·수집), Airflow 3(DAG), GitHub Actions(매일 실행), pytest
+  - 매일 한 번 Airflow가 새로 계산합니다. [날짜별 실행·재시도·실패 기록](https://0ju12.github.io/data-projects/warehouse/airflow/)
+- **도구**: dbt-core + DuckDB, Python(모형 적합·수집), Airflow 3(매일 실행·재시도·지난 날 다시 돌리기), GitHub Actions(하루 한 번 Airflow를 여는 곳), pytest
 
 ## 질문과 답
 
@@ -105,7 +105,7 @@ skills (seed) ──────────────────────
 | marts (table) | 날짜·기술 차원과 시간·일·공고 사실 표 |
 | analysis (table) | 질문 하나에 표 하나. 대시보드와 이 README의 숫자는 모두 여기서 나옴 |
 
-모델 44개(분석 표 12개), dbt 테스트 129개, pytest 42개.
+모델 44개(분석 표 12개), dbt 테스트 129개, pytest 50개.
 
 - **'24시'를 다음 날 0시로 넘기지 않습니다.** 원본의 `24시`는 그날 23:00~24:00 구간입니다. 끝나는 시각을 키로 쓰면 하루의 마지막 행이 다음 날로 넘어가 날짜별 집계가 한 시간씩 밀립니다. 그래서 시작 시각(`hour_start_kst`)을 키로 삼았고, "하루는 정확히 24행", "이웃 행 간격은 1시간" 테스트로 지킵니다.
 - **분석 표에도 테스트를 붙였습니다.** (계절, 날 종류)마다 24시각이 다 있는지, 날 종류별 일수 합이 1년 일수와 같은지(분류에서 빠지는 날이 없는지), 비율이 0~100 안인지 봅니다. 그래프가 조용히 비틀어지는 것을 막으려는 것입니다.
@@ -130,7 +130,25 @@ skills (seed) ──────────────────────
 - **전력 자료가 2025년 한 해뿐입니다.** 해마다의 변화나 같은 계절끼리의 비교는 못 합니다. 매일 실행은 실행 날짜의 월·일을 2025년으로 옮겨 재실행 안전성만 확인합니다.
 - **일사량 분석의 다음 단계**: 태양광 설비가 많은 지역(전남·전북·충남)의 일사량으로 바꿔 계수가 커지는지, 기울어진 면 일사량으로 겨울 계수가 줄어드는지 확인합니다. 전력거래소가 발표하는 계량되지 않는 태양광 추정치와도 대조할 계획입니다.
 - **채용 공고**: 사전에 Excel·통계 용어를 넣고(새 공고부터 적용), 몇 주 쌓인 뒤 직무별 순위가 유지되는지 봅니다. 국내 공고는 키 없이 받을 수 있는 피드를 찾지 못해 아직 넣지 못했습니다.
-- **Airflow는 `airflow dags test`로 끝까지 한 번 도는 것만 확인했습니다.** 매일 실행은 GitHub Actions가 같은 함수를 불러 합니다. 클라우드 웨어하우스로는 아직 옮기지 않았고, DuckDB 파일 하나로 돕니다.
+- **Airflow는 늘 켜 둔 서버가 아닙니다.** 하루 한 번 열어 밀린 실행을 끝내고 닫습니다. 그래서 정해진 분에 맞춰 돌아야 하는 일이나 하루 종일 기다리는 센서에는 맞지 않습니다. 클라우드 웨어하우스로는 아직 옮기지 않았고, DuckDB 파일 하나로 돕니다.
+
+## 매일 실행 (Airflow)
+
+`collect_* 4개 → check_sources → dbt_build → export_partition → record → report → finish`. 작업은 얇은 껍데기이고 실제 일은 `wh/pipeline.py`와 `wh/daily.py`의 함수가 합니다.
+
+[airflow-daily.yml](../.github/workflows/airflow-daily.yml)이 하루에 몇 번 "할 일이 있는지"만 보고, 있을 때만 Postgres와 Airflow(스케줄러·DAG 처리기·API 서버)를 엽니다. 끝나면 메타데이터 DB를 저장하고 닫은 뒤, 다음에 열 때 되살립니다([ops/open_airflow.py](ops/open_airflow.py)).
+
+| 상황 | 하는 일 |
+|---|---|
+| 놓친 날 | 스케줄러가 DB에서 마지막으로 돌린 날을 읽고 빠진 날을 차례로 돌림(`catchup`). 작업은 오늘이 아니라 실행 날짜의 구간을 받음 |
+| 출처가 잠깐 막힘 | 1·2·4분 간격으로 세 번 더 시도. 받은 것까지는 저장하고 나머지만 채움 |
+| 끝내 막힘 | 모아 둔 자료로 대시보드를 내고 GitHub 이슈로 알림. 그날 최대 세 번 다시 열어, 실패한 작업과 그 뒤만 다시 돌림. 모두 성공하면 이슈를 닫음 |
+| dbt 테스트에 걸림 | 다시 시도하지 않고 멈춤. 받은 자료·이력·대시보드를 어제 것으로 되돌리고 실행 기록만 남김 |
+| 도는 중에 서버가 꺼짐 | 저장된 DB는 전날 것이라, 다음에 열 때 그날부터 다시 돎. 결과는 날짜마다 커밋 하나라 반쯤 된 날이 남지 않음 |
+| 지난 날 다시 | `backfill`. 같은 자료면 그날 파티션의 내용 지문(`runs/airflow/days.csv`)이 같음 |
+
+'최근 공고 N건'만 주는 채용 피드는 지난 날 몫을 다시 받을 수 없어, 뒤늦게 돌리는 날에는 그 작업을 건너뜁니다.
+일부러 실패시켜 보는 훈련은 `drill` 실행으로 하고, 결과를 저장소에 남기지 않으며 기록에도 훈련이라고 적습니다.
 
 ## 실행
 
@@ -140,19 +158,19 @@ dbt build --profiles-dir .                        # 모델 + 분석 표 + 테스
 python -m wh.cli run --date 2026-11-13            # 원본 확인 → dbt build → 파티션 내보내기 → 실행 기록
 python -m wh.cli report                           # docs/index.html (분석 표 + 기온 모형 적합)
 python -m wh.cli collect-jobs                     # 채용 공고 피드 수집 (그 밖에 collect-market · collect-packages · collect-disasters)
-python -m pytest -q                               # 40개
+python -m pytest -q                               # 50 passed
 ```
 
-Airflow (dbt와 의존성이 부딪히지 않게 가상환경을 나눕니다):
+Airflow (dbt와 의존성이 부딪히지 않게 가상환경을 나눕니다. Postgres 16이 5432에 있어야 합니다):
 
 ```bash
-python -m venv .dbt && .dbt/bin/pip install dbt-duckdb
-pip install "apache-airflow>=3,<4" duckdb
-export AIRFLOW_HOME=$PWD/airflow_home AIRFLOW__CORE__DAGS_FOLDER=$PWD/dags AIRFLOW__CORE__LOAD_EXAMPLES=False DBT_BIN=$PWD/.dbt/bin/dbt
-airflow db migrate
-airflow dags test warehouse_daily 2026-11-13
+python -m venv .dbt && .dbt/bin/pip install -r requirements.lock
+pip install -r requirements-airflow.txt
+export AIRFLOW_HOME=$PWD/airflow_home DBT_BIN=$PWD/.dbt/bin/dbt
+python -m ops.open_airflow plan                                           # 열 일이 있는지
+python -m ops.open_airflow open --action run                              # 그날과 놓친 날
+python -m ops.open_airflow open --action backfill --from 2026-12-25 --to 2026-12-27
+python -m ops.open_airflow open --action drill --conf '{"collect_market": 2}'
 ```
-
-DAG `warehouse_daily`: `collect_* → check_sources → dbt_build → export_partition → record → report`. 작업은 얇은 껍데기이고 실제 일은 `wh/pipeline.py`의 함수가 하므로, 명령줄·테스트·Airflow가 같은 코드를 씁니다.
 
 데이터 출처: 전력거래소 시간별 전국 수요(공공데이터포털), Open-Meteo(CC BY 4.0), [Remote OK](https://remoteok.com) · [Arbeitnow](https://www.arbeitnow.com) 공개 피드(원문 링크 보존), USGS FDSN, GDACS, 업비트·코인베이스·Frankfurter, pypistats·npm.

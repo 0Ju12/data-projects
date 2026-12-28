@@ -57,6 +57,7 @@ jobs:
           mkdir -p _pages && tar -xf _prev/artifact.tar -C _pages
           test -f _pages/index.html
           rm -rf _pages/api-watch && cp -r api-watch/public _pages/api-watch
+          rm -rf _pages/warehouse && cp -r warehouse/docs _pages/warehouse   # geo daily 뒤에 Airflow 가 새로 만든 대시보드
           test -s _pages/api-watch/report.json
           test -s _pages/api-watch/index.html
           echo "ok=true" >> "$GITHUB_OUTPUT"

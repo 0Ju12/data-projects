@@ -1,0 +1,4 @@
+# 매일 여는 Airflow. dbt 와는 다른 가상환경(requirements.lock)에 둡니다
+--constraint https://raw.githubusercontent.com/apache/airflow/constraints-3.4.1/constraints-3.12.txt
+apache-airflow[postgres]==3.4.1
+duckdb

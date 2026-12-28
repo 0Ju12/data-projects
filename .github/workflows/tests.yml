@@ -74,10 +74,11 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: python -m venv .dbt && .dbt/bin/pip install -q "dbt-duckdb>=1.9,<2"
-      - run: pip install -q "apache-airflow>=3,<4" duckdb
+      - run: pip install -q -r requirements-airflow.txt
       - name: airflow dags test
         env:
           AIRFLOW__CORE__LOAD_EXAMPLES: "False"
+          AIRFLOW_RETRY_SECONDS: "5"
         run: |
           export AIRFLOW_HOME=$PWD/airflow_home AIRFLOW__CORE__DAGS_FOLDER=$PWD/dags DBT_BIN=$PWD/.dbt/bin/dbt
           airflow db migrate > /dev/null 2>&1
