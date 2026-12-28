@@ -89,19 +89,18 @@ def export(sql, dag_id: str, since: datetime, events: Path) -> list[dict]:
 def summary(runs: list[dict]) -> dict:
     """화면 위쪽 숫자. 훈련은 빼고 셉니다."""
     real = [r for r in runs if not r.get("drill")]
-    failed_tries = lambda r: sum(a["state"] == "failed" for t in r["tasks"].values() for a in t["tries"])
     ok = [r for r in real if r["state"] == "success"]
     return {
         "days": len({r["ds"] for r in real}),
         "ok": len(ok),
         "runs": len(real),
-        "clean": sum(failed_tries(r) == 0 for r in ok),
         "recovered": sum(
             any(
                 t["state"] == "success" and any(a["state"] == "failed" for a in t["tries"]) for t in r["tasks"].values()
             )
             for r in ok
         ),
+        "partial": sum(any(t["state"] == "failed" for t in r["tasks"].values()) for r in ok),
         "late": sum((r["start"] or "")[:10] > r["ds"] for r in real),
         "drills": len(runs) - len(real),
         "first": min((r["ds"] for r in real), default=None),

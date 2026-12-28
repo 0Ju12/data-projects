@@ -124,16 +124,16 @@ def test_first_day_never_reruns_everything():
     assert O.first_day(runs, False, today) == "2026-12-27"  # DB 를 잃으면 기록의 다음 날부터
 
 
-def test_summary_counts_recovered_and_late_without_drills():
+def test_summary_counts_recovered_partial_and_late_without_drills():
     s = R.summary(
         [
-            run("2026-12-25", a=["success"]),
+            run("2026-12-25", a=["success"], b=["failed", "failed"]),
             run("2026-12-26", a=["failed", "success"], start="2026-12-28T01:00:00Z"),
             run("2026-12-27", state="failed", a=["failed"]),
             run("2026-12-27", rtype="manual", a=["failed"]) | {"drill": True},
         ]
     )
-    assert (s["runs"], s["ok"], s["clean"], s["recovered"], s["late"], s["drills"]) == (3, 2, 1, 1, 1, 1)
+    assert (s["runs"], s["ok"], s["recovered"], s["partial"], s["late"], s["drills"]) == (3, 2, 1, 1, 1, 1)
 
 
 def test_alert_uses_one_issue_and_closes_it(monkeypatch, tmp_path):

@@ -37,6 +37,7 @@ jobs:
       AIRFLOW_ALERT_REPO: ""
       AIRFLOW_OPEN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
       GITHUB_TOKEN: ${{ github.token }}
+      PG_EXEC: docker exec -i ${{ job.services.postgres.id }}
     steps:
       - uses: actions/checkout@v4
         with: { ref: claude/airflow-daily-trial }
@@ -49,8 +50,8 @@ jobs:
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           mkdir -p airflow_home
-          id=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=airflow-db&per_page=20" --jq '[.artifacts[]|select(.expired|not)|select(.workflow_run.head_branch=="claude/airflow-daily-trial")][0].workflow_run.id // empty')
-          if [ -n "$id" ]; then gh run download "$id" -R "$GITHUB_REPOSITORY" -n airflow-db -D airflow_home; else echo "저장된 DB 없음"; fi
+          id=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=airflow-db-trial&per_page=20" --jq '[.artifacts[]|select(.expired|not)|select(.workflow_run.head_branch=="claude/airflow-daily-trial")][0].workflow_run.id // empty')
+          if [ -n "$id" ]; then gh run download "$id" -R "$GITHUB_REPOSITORY" -n airflow-db-trial -D airflow_home; else echo "저장된 DB 없음"; fi
       - name: Airflow 열기 → 돌리기 → 닫기
         env: { ACTION: "${{ needs.plan.outputs.action }}" }
         run: |
@@ -69,9 +70,9 @@ jobs:
           for i in 1 2 3; do git pull -q --rebase -X theirs origin claude/airflow-daily-trial && git push -q origin HEAD:claude/airflow-daily-trial && exit 0; git rebase --abort 2>/dev/null; sleep 10; done; exit 1
       - uses: actions/upload-artifact@v4   # 결과를 올린 뒤에만 저장. 순서가 바뀌면 DB 는 끝났다는데 결과가 없는 날이 생김
         if: ${{ !cancelled() && steps.push.outcome == 'success' }}
-        with: { name: airflow-db, path: warehouse/airflow_home/airflow.dump, retention-days: 90 }
+        with: { name: airflow-db-trial, path: warehouse/airflow_home/airflow.dump, retention-days: 90 }
       - if: ${{ !cancelled() }}
-        run: tar czf airflow_home/logs.tgz airflow_home/logs airflow_home/services exports
+        run: tar czf airflow_home/logs.tgz airflow_home/logs airflow_home/services exports || true
       - uses: actions/upload-artifact@v4   # 작업별 로그와 그날 파티션. 이슈의 '로그' 주소에서 받을 수 있음
         if: ${{ !cancelled() }}
         with: { name: airflow-logs, path: warehouse/airflow_home/logs.tgz, retention-days: 30 }
