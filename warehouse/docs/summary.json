@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 14:01:20",
+ "generated": "2026-12-28 14:57:34",
  "models": 44,
  "dbt_tests": 129,
  "roles": {
@@ -49,6 +49,35 @@
     "Vue": 0.5
    }
   },
+  "Data Analyst": {
+   "postings": 165,
+   "first_seen": "2026-11-13",
+   "last_seen": "2026-12-28",
+   "share_pct": {
+    "SQL": 45.5,
+    "Python": 37.0,
+    "Power BI": 20.6,
+    "Tableau": 19.4,
+    "AI / LLM": 11.5,
+    "dbt": 8.5,
+    "Databricks": 7.3,
+    "Azure": 6.7,
+    "BigQuery": 6.7,
+    "Machine Learning": 5.5,
+    "AWS": 4.8,
+    "GCP": 4.8,
+    "Snowflake": 4.8,
+    "Node.js": 3.0,
+    "Salesforce": 3.0,
+    "C#/.NET": 1.8,
+    "SAP": 1.8,
+    "Airflow": 1.2,
+    "Spark": 1.2,
+    "Java": 0.6,
+    "PostgreSQL": 0.6,
+    "Swift": 0.6
+   }
+  },
   "Data Scientist": {
    "postings": 165,
    "first_seen": "2026-11-13",
@@ -83,35 +112,6 @@
     "Rust": 0.6,
     "Salesforce": 0.6,
     "Scala": 0.6
-   }
-  },
-  "Data Analyst": {
-   "postings": 165,
-   "first_seen": "2026-11-13",
-   "last_seen": "2026-12-28",
-   "share_pct": {
-    "SQL": 45.5,
-    "Python": 37.0,
-    "Power BI": 20.6,
-    "Tableau": 19.4,
-    "AI / LLM": 11.5,
-    "dbt": 8.5,
-    "Databricks": 7.3,
-    "Azure": 6.7,
-    "BigQuery": 6.7,
-    "Machine Learning": 5.5,
-    "AWS": 4.8,
-    "GCP": 4.8,
-    "Snowflake": 4.8,
-    "Node.js": 3.0,
-    "Salesforce": 3.0,
-    "C#/.NET": 1.8,
-    "SAP": 1.8,
-    "Airflow": 1.2,
-    "Spark": 1.2,
-    "Java": 0.6,
-    "PostgreSQL": 0.6,
-    "Swift": 0.6
    }
   }
  }
