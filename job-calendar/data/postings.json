@@ -1,4 +1,404 @@
 {
+"alio:308000": {
+"id": "alio:308000",
+"src": "잡알리오",
+"co": "에너지경제연구원",
+"title": "[에너지경제연구원] 공공기관 청년인턴(장애인제한경쟁) 채용 공고(운영지원팀)",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308000",
+"roles": [
+"기타"
+],
+"stacks": [
+"청년인턴(체험형)"
+],
+"loc": "울산",
+"newbie": true,
+"start": "2026-12-10",
+"end": "2026-12-28",
+"tech": false,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"alio:308044": {
+"id": "alio:308044",
+"src": "잡알리오",
+"co": "한전KDN",
+"title": "한전KDN(주) 경남사업처 배전자동화 성능관리분야 비정규직 모집공고",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308044",
+"roles": [
+"기타"
+],
+"stacks": [
+"비정규직"
+],
+"loc": "경남",
+"newbie": true,
+"start": "2026-12-15",
+"end": "2026-12-29",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"alio:308045": {
+"id": "alio:308045",
+"src": "잡알리오",
+"co": "한전KDN",
+"title": "한전KDN(주) 경남사업처 분산에너지 구축공사분야 비정규직 모집공고",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308045",
+"roles": [
+"기타"
+],
+"stacks": [
+"비정규직"
+],
+"loc": "경남",
+"newbie": true,
+"start": "2026-12-15",
+"end": "2026-12-29",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"alio:308067": {
+"id": "alio:308067",
+"src": "잡알리오",
+"co": "한국가스공사",
+"title": "계약직 근로자(육아휴직 대체인력) 채용공고",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308067",
+"roles": [
+"기타"
+],
+"stacks": [
+"비정규직"
+],
+"loc": "경기",
+"newbie": false,
+"start": "2026-12-14",
+"end": "2026-12-28",
+"tech": false,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"alio:308076": {
+"id": "alio:308076",
+"src": "잡알리오",
+"co": "국립중앙의료원",
+"title": "무기계약직 전산행정(응급의료정보화팀) 채용 공고",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308076",
+"roles": [
+"기타"
+],
+"stacks": [
+"무기계약직"
+],
+"loc": "서울 외 15",
+"newbie": true,
+"start": "2026-12-14",
+"end": "2026-12-29",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"alio:308079": {
+"id": "alio:308079",
+"src": "잡알리오",
+"co": "한국서부발전(주)",
+"title": "한국서부발전(주) 평택발전본부 기술담당원 및 사무직원(4직급) [기간제근로자] 채용",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308079",
+"roles": [
+"기타"
+],
+"stacks": [
+"비정규직"
+],
+"loc": "경기",
+"newbie": true,
+"start": "2026-12-15",
+"end": "2026-12-30",
+"tech": false,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"alio:308125": {
+"id": "alio:308125",
+"src": "잡알리오",
+"co": "한국식품안전관리인증원",
+"title": "2026년 IT/전산분야 신규직원 채용 공고",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308125",
+"roles": [
+"기타"
+],
+"stacks": [
+"정규직"
+],
+"loc": "충북",
+"newbie": false,
+"start": "2026-12-16",
+"end": "2026-12-31",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"alio:308166": {
+"id": "alio:308166",
+"src": "잡알리오",
+"co": "한국에너지기술평가원",
+"title": "2026년도 제4차 신규직원 채용 공고",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308166",
+"roles": [
+"기타"
+],
+"stacks": [
+"비정규직"
+],
+"loc": "서울",
+"newbie": true,
+"start": "2026-12-18",
+"end": "2027-01-04",
+"tech": false,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"alio:308171": {
+"id": "alio:308171",
+"src": "잡알리오",
+"co": "한국전기안전공사",
+"title": "2026년 육아휴직대체인력 채용(경기중부지사 경영관리)",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308171",
+"roles": [
+"기타"
+],
+"stacks": [
+"비정규직"
+],
+"loc": "경기",
+"newbie": true,
+"start": "2026-12-17",
+"end": "2026-12-31",
+"tech": false,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"alio:308180": {
+"id": "alio:308180",
+"src": "잡알리오",
+"co": "한전KDN",
+"title": "한전KDN(주) 원전사업처 원·발전ICT분야 전문위원 채용공고",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308180",
+"roles": [
+"기타"
+],
+"stacks": [
+"비정규직"
+],
+"loc": "대전 외 1",
+"newbie": false,
+"start": "2026-12-23",
+"end": "2027-01-06",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"alio:308200": {
+"id": "alio:308200",
+"src": "잡알리오",
+"co": "한전KDN",
+"title": "한전KDN(주) 광주전남본부 순천지사 AMI분야 비정규직 모집공고",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308200",
+"roles": [
+"기타"
+],
+"stacks": [
+"비정규직"
+],
+"loc": "전남광주",
+"newbie": true,
+"start": "2026-12-18",
+"end": "2027-01-01",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"alio:308234": {
+"id": "alio:308234",
+"src": "잡알리오",
+"co": "한전원자력연료주식회사",
+"title": "2027년도 1분기 한전원자력연료 기간제근로자 직원 채용 공고",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308234",
+"roles": [
+"기타"
+],
+"stacks": [
+"비정규직"
+],
+"loc": "대전",
+"newbie": true,
+"start": "2026-12-21",
+"end": "2027-01-05",
+"tech": false,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"alio:308250": {
+"id": "alio:308250",
+"src": "잡알리오",
+"co": "한전KDN",
+"title": "한전KDN(주) 송·변전 분야 전문위원 채용 공고",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308250",
+"roles": [
+"기타"
+],
+"stacks": [
+"비정규직"
+],
+"loc": "전남광주",
+"newbie": false,
+"start": "2026-12-22",
+"end": "2027-01-07",
+"tech": false,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"alio:308285": {
+"id": "alio:308285",
+"src": "잡알리오",
+"co": "한국남부발전(주)",
+"title": "한국남부발전(주) 2026년 하반기 경력직 채용공고",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308285",
+"roles": [
+"기타"
+],
+"stacks": [
+"정규직"
+],
+"loc": "인천 외 6",
+"newbie": false,
+"start": "2026-12-23",
+"end": "2027-01-07",
+"tech": false,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"alio:308291": {
+"id": "alio:308291",
+"src": "잡알리오",
+"co": "한국남동발전(주)",
+"title": "2027년 한국남동발전(주) 신입사원 채용공고",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308291",
+"roles": [
+"기타"
+],
+"stacks": [
+"정규직"
+],
+"loc": "인천 외 4",
+"newbie": true,
+"start": "2026-12-22",
+"end": "2027-01-06",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"alio:308316": {
+"id": "alio:308316",
+"src": "잡알리오",
+"co": "한국원자력통제기술원",
+"title": "2027년도 한국원자력통제기술원 정규직 채용(연구직)",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308316",
+"roles": [
+"기타"
+],
+"stacks": [
+"정규직"
+],
+"loc": "대전",
+"newbie": true,
+"start": "2026-12-23",
+"end": "2027-01-06",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"alio:308334": {
+"id": "alio:308334",
+"src": "잡알리오",
+"co": "부산대학교병원",
+"title": "청년인턴(체험형_전산지원) 공개채용 모집 공고",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308334",
+"roles": [
+"기타"
+],
+"stacks": [
+"청년인턴(체험형)"
+],
+"loc": "경남",
+"newbie": true,
+"start": "2026-12-24",
+"end": "2027-01-07",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"alio:308404": {
+"id": "alio:308404",
+"src": "잡알리오",
+"co": "국토연구원",
+"title": "2026년 3급행정원(정보보안·개인정보보호) 공개채용",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308404",
+"roles": [
+"보안"
+],
+"stacks": [
+"정규직"
+],
+"loc": "세종",
+"newbie": false,
+"start": "2026-12-28",
+"end": "2027-01-11",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"alio:308408": {
+"id": "alio:308408",
+"src": "잡알리오",
+"co": "충북대학교병원",
+"title": "AX전략센터 임상교수요원 채용 공고",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308408",
+"roles": [
+"기타"
+],
+"stacks": [
+"정규직"
+],
+"loc": "충북",
+"newbie": true,
+"start": "2026-12-28",
+"end": "2027-01-11",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
+"alio:308425": {
+"id": "alio:308425",
+"src": "잡알리오",
+"co": "한전KDN",
+"title": "한전KDN(주) 보안관제 프로젝트 계약근로자 모집",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308425",
+"roles": [
+"보안"
+],
+"stacks": [
+"비정규직"
+],
+"loc": "충남",
+"newbie": true,
+"start": "2026-12-28",
+"end": "2027-01-15",
+"tech": true,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
 "gh:coupang:3937538": {
 "id": "gh:coupang:3937538",
 "src": "Greenhouse",
@@ -2737,6 +3137,25 @@
 "end": null,
 "tech": true,
 "first_seen": "2026-11-24",
+"last_seen": "2026-12-28"
+},
+"gh:coupang:8352094": {
+"id": "gh:coupang:8352094",
+"src": "Greenhouse",
+"co": "쿠팡",
+"title": "Staff Security Engineer(AI-Driven Vulnerability Discovery & Remediation)",
+"url": "https://www.coupang.jobs/en/jobs/?gh_jid=8352094",
+"roles": [
+"데이터·AI",
+"보안"
+],
+"stacks": [],
+"loc": "Seoul, South Korea",
+"newbie": false,
+"start": "2026-11-04",
+"end": null,
+"tech": true,
+"first_seen": "2026-12-28",
 "last_seen": "2026-12-28"
 },
 "gh:coupang:8354733": {
@@ -6218,6 +6637,24 @@
 "first_seen": "2026-12-22",
 "last_seen": "2026-12-28"
 },
+"gh:coupang:8508371": {
+"id": "gh:coupang:8508371",
+"src": "Greenhouse",
+"co": "쿠팡",
+"title": "[쿠팡] 이츠 B2B 퀵커머스 Account Manager ",
+"url": "https://www.coupang.jobs/en/jobs/?gh_jid=8508371",
+"roles": [
+"기타"
+],
+"stacks": [],
+"loc": "Seoul, South Korea",
+"newbie": false,
+"start": "2026-12-28",
+"end": null,
+"tech": false,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
 "gh:coupang:8508459": {
 "id": "gh:coupang:8508459",
 "src": "Greenhouse",
@@ -6416,6 +6853,24 @@
 "first_seen": "2026-12-25",
 "last_seen": "2026-12-28"
 },
+"gh:coupang:8511085": {
+"id": "gh:coupang:8511085",
+"src": "Greenhouse",
+"co": "쿠팡",
+"title": "Senior Procurement Specialist (Packaging Procurement)",
+"url": "https://www.coupang.jobs/en/jobs/?gh_jid=8511085",
+"roles": [
+"기타"
+],
+"stacks": [],
+"loc": "Seoul, South Korea",
+"newbie": false,
+"start": "2026-12-28",
+"end": null,
+"tech": false,
+"first_seen": "2026-12-28",
+"last_seen": "2026-12-28"
+},
 "gh:coupang:8512520": {
 "id": "gh:coupang:8512520",
 "src": "Greenhouse",
@@ -6432,6 +6887,24 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-12-25",
+"last_seen": "2026-12-28"
+},
+"gh:coupang:8516999": {
+"id": "gh:coupang:8516999",
+"src": "Greenhouse",
+"co": "쿠팡",
+"title": "[쿠팡풀필먼트서비스] 물류센터 시설관리(FM) 담당자 - (인천51센터)",
+"url": "https://www.coupang.jobs/en/jobs/?gh_jid=8516999",
+"roles": [
+"기타"
+],
+"stacks": [],
+"loc": "South Korea",
+"newbie": null,
+"start": "2026-12-27",
+"end": null,
+"tech": false,
+"first_seen": "2026-12-28",
 "last_seen": "2026-12-28"
 },
 "gh:daangn:4288939003": {
@@ -7104,6 +7577,24 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
+"last_seen": "2026-12-28"
+},
+"gh:daangn:8155959003": {
+"id": "gh:daangn:8155959003",
+"src": "Greenhouse",
+"co": "당근",
+"title": "Operations Manager (계약직) - 브랜딩",
+"url": "https://about.daangn.com?gh_jid=8155959003",
+"roles": [
+"기타"
+],
+"stacks": [],
+"loc": "SEOUL",
+"newbie": false,
+"start": "2026-12-28",
+"end": null,
+"tech": false,
+"first_seen": "2026-12-28",
 "last_seen": "2026-12-28"
 },
 "gh:daangn:8220771003": {
@@ -11728,6 +12219,33 @@
 "end": "2027-01-23",
 "tech": true,
 "first_seen": "2026-12-25",
+"last_seen": "2026-12-28"
+},
+"jumpit:55942752": {
+"id": "jumpit:55942752",
+"src": "점핏",
+"co": "골든플래닛",
+"title": "GMP 구축/운영 데이터 컨설턴트",
+"url": "https://jumpit.saramin.co.kr/position/55942752",
+"roles": [
+"데이터·AI"
+],
+"stacks": [
+"JavaScript",
+"MySQL",
+"Python",
+"React",
+"Swift",
+"TypeScript",
+"XML",
+"REST API"
+],
+"loc": "서울 강남구",
+"newbie": true,
+"start": null,
+"end": "2027-01-26",
+"tech": true,
+"first_seen": "2026-12-28",
 "last_seen": "2026-12-28"
 },
 "kakao:P-14276": {
