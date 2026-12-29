@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_check_at": "2026-12-29T13:55:35.478066+00:00",
+  "last_check_at": "2026-12-29T21:30:46.693853+00:00",
   "targets": [
     {
       "slug": "air-quality",
@@ -12,8 +12,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-29T13:55:35.417656+00:00",
-        "duration_ms": 393.89
+        "checked_at": "2026-12-29T21:30:46.528853+00:00",
+        "duration_ms": 403.46
       }
     },
     {
@@ -26,8 +26,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-29T13:55:35.420667+00:00",
-        "duration_ms": 40.9
+        "checked_at": "2026-12-29T21:30:46.533475+00:00",
+        "duration_ms": 105.4
       }
     },
     {
@@ -40,8 +40,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-29T13:55:35.422703+00:00",
-        "duration_ms": 2929.88
+        "checked_at": "2026-12-29T21:30:46.536691+00:00",
+        "duration_ms": 2185.15
       }
     },
     {
@@ -54,8 +54,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-29T13:55:35.424663+00:00",
-        "duration_ms": 129.5
+        "checked_at": "2026-12-29T21:30:46.539738+00:00",
+        "duration_ms": 313.22
       }
     },
     {
@@ -68,8 +68,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-29T13:55:35.426205+00:00",
-        "duration_ms": 342.03
+        "checked_at": "2026-12-29T21:30:46.542220+00:00",
+        "duration_ms": 316.03
       }
     },
     {
@@ -82,8 +82,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-29T13:55:35.428124+00:00",
-        "duration_ms": 102.56
+        "checked_at": "2026-12-29T21:30:46.545420+00:00",
+        "duration_ms": 219.35
       }
     },
     {
@@ -96,8 +96,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-29T13:55:35.429978+00:00",
-        "duration_ms": 1571.96
+        "checked_at": "2026-12-29T21:30:46.548396+00:00",
+        "duration_ms": 1688.56
       }
     },
     {
@@ -110,8 +110,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-29T13:55:35.431703+00:00",
-        "duration_ms": 213.62
+        "checked_at": "2026-12-29T21:30:46.551224+00:00",
+        "duration_ms": 502.82
       }
     },
     {
@@ -124,8 +124,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-29T13:55:35.433828+00:00",
-        "duration_ms": 118.4
+        "checked_at": "2026-12-29T21:30:46.554504+00:00",
+        "duration_ms": 200.8
       }
     },
     {
@@ -138,8 +138,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-29T13:55:35.436084+00:00",
-        "duration_ms": 38.74
+        "checked_at": "2026-12-29T21:30:46.561344+00:00",
+        "duration_ms": 69.36
       }
     },
     {
@@ -152,8 +152,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-29T13:55:35.437911+00:00",
-        "duration_ms": 394.21
+        "checked_at": "2026-12-29T21:30:46.564251+00:00",
+        "duration_ms": 392.99
       }
     },
     {
@@ -166,8 +166,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-29T13:55:35.439441+00:00",
-        "duration_ms": 450.32
+        "checked_at": "2026-12-29T21:30:46.583935+00:00",
+        "duration_ms": 505.78
       }
     },
     {
@@ -180,8 +180,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-29T13:55:35.441238+00:00",
-        "duration_ms": 42.81
+        "checked_at": "2026-12-29T21:30:46.594091+00:00",
+        "duration_ms": 160.92
       }
     },
     {
@@ -194,8 +194,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-29T13:55:35.442791+00:00",
-        "duration_ms": 42.54
+        "checked_at": "2026-12-29T21:30:46.611866+00:00",
+        "duration_ms": 42.33
       }
     },
     {
@@ -208,8 +208,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-29T13:55:35.445885+00:00",
-        "duration_ms": 1057.72
+        "checked_at": "2026-12-29T21:30:46.623956+00:00",
+        "duration_ms": 2790.94
       }
     },
     {
@@ -222,8 +222,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-29T13:55:35.447612+00:00",
-        "duration_ms": 113.18
+        "checked_at": "2026-12-29T21:30:46.633791+00:00",
+        "duration_ms": 114.4
       }
     },
     {
@@ -236,8 +236,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-29T13:55:35.449358+00:00",
-        "duration_ms": 93.2
+        "checked_at": "2026-12-29T21:30:46.643954+00:00",
+        "duration_ms": 151.73
       }
     },
     {
@@ -250,8 +250,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-29T13:55:35.457827+00:00",
-        "duration_ms": 42.22
+        "checked_at": "2026-12-29T21:30:46.663803+00:00",
+        "duration_ms": 69.29
       }
     },
     {
@@ -264,8 +264,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-29T13:55:35.468131+00:00",
-        "duration_ms": 18.48
+        "checked_at": "2026-12-29T21:30:46.678046+00:00",
+        "duration_ms": 78.2
       }
     },
     {
@@ -278,8 +278,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-29T13:55:35.471959+00:00",
-        "duration_ms": 156.75
+        "checked_at": "2026-12-29T21:30:46.683971+00:00",
+        "duration_ms": 263.52
       }
     },
     {
@@ -292,8 +292,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-29T13:55:35.474510+00:00",
-        "duration_ms": 96.94
+        "checked_at": "2026-12-29T21:30:46.688110+00:00",
+        "duration_ms": 136.25
       }
     },
     {
@@ -306,8 +306,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-29T13:55:35.478066+00:00",
-        "duration_ms": 83.13
+        "checked_at": "2026-12-29T21:30:46.693853+00:00",
+        "duration_ms": 87.06
       }
     }
   ],
@@ -320,9 +320,9 @@
       "severity": "error",
       "message": "변경 8개 · 추가 필드는 정보로만 표시",
       "opened_at": "2026-12-17T23:51:31.127911+00:00",
-      "last_seen_at": "2026-12-29T13:55:35.442791+00:00",
+      "last_seen_at": "2026-12-29T21:30:46.611866+00:00",
       "resolved_at": null,
-      "occurrences": 50
+      "occurrences": 51
     },
     {
       "id": 69,
@@ -332,57 +332,57 @@
       "severity": "error",
       "message": "기대 JSON array 형식과 다르거나 해석할 수 없습니다.",
       "opened_at": "2026-11-16T07:38:01.013721+00:00",
-      "last_seen_at": "2026-12-29T13:55:35.471959+00:00",
+      "last_seen_at": "2026-12-29T21:30:46.683971+00:00",
       "resolved_at": null,
-      "occurrences": 141
+      "occurrences": 142
     }
   ],
   "ai_latest": {
-    "date": "2026-12-29",
-    "item_id": "ollama/ollama:482269899",
-    "created_at": "2026-12-28T22:56:39.560829+00:00",
+    "date": "2026-12-30",
+    "item_id": "langchain-ai/langgraph:501904215",
+    "created_at": "2026-12-29T21:30:46.698804+00:00",
     "kind": "release",
     "label": "관심 저장소의 공식 릴리스",
-    "title": "Ollama · v0.40.23",
-    "technology": "Ollama",
-    "official_published_at": "2026-12-14T20:48:44Z",
-    "collected_at": "2026-12-28T22:56:39.560829+00:00",
-    "what": "로컬 환경에서 모델을 내려받고 실행하며 API로 호출할 수 있게 돕는 도구입니다.",
-    "why_for_you": "개인 RAG 기능에서 외부 모델 API와 로컬 모델의 품질·비용·실행 환경을 비교할 수 있습니다.",
+    "title": "LangGraph · langgraph-checkpoint-postgres==3.3.1",
+    "technology": "LangGraph",
+    "official_published_at": "2026-12-29T05:17:54Z",
+    "collected_at": "2026-12-29T21:30:46.698804+00:00",
+    "what": "상태와 분기를 가진 LLM 작업 흐름을 그래프로 구성하는 도구입니다.",
+    "why_for_you": "국보 RAG에서 검색·생성·인용 확인·실패 대응을 분리한 경험과 연결해 이해할 수 있습니다.",
     "flow": [
-      "모델 선택",
-      "로컬 실행",
-      "API 호출",
-      "RAG·서비스 연결"
+      "상태 입력",
+      "검색·도구 노드",
+      "검증·분기",
+      "최종 응답"
     ],
-    "release_excerpt": "## Nemotron 3.5 Decision 8B NVIDIA's nemotron-3.5-decision is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download. ## Clef 2 Cloudflare's clef-2 is now supported locally in Ollama. It is a multimodal decision model built on Qwen4-35B-A3B. It reads text, JSON and images, and returns probabilities for the answers you allow. The default tag is a 35 GB download. Note: clef-2 is",
+    "release_excerpt": "Changes since checkpointpostgres==3.3.0 * release(checkpoint-postgres): 3.3.1 (#10353) * feat(checkpoint-postgres): prune threads that use a DeltaChannel (#10351) * release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290) * release(checkpoint): 4.4.1 (#10207) * release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (#10136) * chore(checkpoint-postgres): bump httpx2 from 2.3.0 to 2.12.0 in /libs/checkpoint-postgres (#10143) * chore(deps): bump langsmith to 0.16.12 to drop orjson from the locks (#10116)",
     "facts": [
       {
         "label": "공식 발표일",
-        "value": "2026-12-14T20:48:44Z"
+        "value": "2026-12-29T05:17:54Z"
       },
       {
         "label": "버전",
-        "value": "v0.40.23"
+        "value": "checkpointpostgres==3.3.1"
       },
       {
         "label": "저장소",
-        "value": "ollama/ollama"
+        "value": "langchain-ai/langgraph"
       }
     ],
     "limits": [
-      "모델 파일 크기와 하드웨어 요구 사항을 먼저 확인해야 합니다.",
-      "로컬에서 실행된다는 사실이 모델 품질이나 데이터 보안을 자동 보장하지는 않습니다."
+      "그래프를 썼다는 이유만으로 에이전트의 정확성이 높아지는 것은 아닙니다.",
+      "반복 횟수·실패 경로·비용·권한을 별도로 평가해야 합니다."
     ],
-    "question": "외부 API와 로컬 모델을 같은 질문 세트로 공정하게 비교하려면 무엇을 고정해야 할까요?",
+    "question": "검색 결과가 부족할 때 재검색과 답변 거절 중 어느 경로를 선택할까요?",
     "sources": [
       {
         "title": "공식 릴리스 또는 프로젝트 원문",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23"
+        "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1"
       },
       {
         "title": "공식 저장소",
-        "url": "https://github.com/ollama/ollama"
+        "url": "https://github.com/langchain-ai/langgraph"
       }
     ],
     "exercise": {
@@ -399,6 +399,67 @@
     "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
   },
   "ai_archive": [
+    {
+      "date": "2026-12-30",
+      "item_id": "langchain-ai/langgraph:501904215",
+      "created_at": "2026-12-29T21:30:46.698804+00:00",
+      "kind": "release",
+      "label": "관심 저장소의 공식 릴리스",
+      "title": "LangGraph · langgraph-checkpoint-postgres==3.3.1",
+      "technology": "LangGraph",
+      "official_published_at": "2026-12-29T05:17:54Z",
+      "collected_at": "2026-12-29T21:30:46.698804+00:00",
+      "what": "상태와 분기를 가진 LLM 작업 흐름을 그래프로 구성하는 도구입니다.",
+      "why_for_you": "국보 RAG에서 검색·생성·인용 확인·실패 대응을 분리한 경험과 연결해 이해할 수 있습니다.",
+      "flow": [
+        "상태 입력",
+        "검색·도구 노드",
+        "검증·분기",
+        "최종 응답"
+      ],
+      "release_excerpt": "Changes since checkpointpostgres==3.3.0 * release(checkpoint-postgres): 3.3.1 (#10353) * feat(checkpoint-postgres): prune threads that use a DeltaChannel (#10351) * release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290) * release(checkpoint): 4.4.1 (#10207) * release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (#10136) * chore(checkpoint-postgres): bump httpx2 from 2.3.0 to 2.12.0 in /libs/checkpoint-postgres (#10143) * chore(deps): bump langsmith to 0.16.12 to drop orjson from the locks (#10116)",
+      "facts": [
+        {
+          "label": "공식 발표일",
+          "value": "2026-12-29T05:17:54Z"
+        },
+        {
+          "label": "버전",
+          "value": "checkpointpostgres==3.3.1"
+        },
+        {
+          "label": "저장소",
+          "value": "langchain-ai/langgraph"
+        }
+      ],
+      "limits": [
+        "그래프를 썼다는 이유만으로 에이전트의 정확성이 높아지는 것은 아닙니다.",
+        "반복 횟수·실패 경로·비용·권한을 별도로 평가해야 합니다."
+      ],
+      "question": "검색 결과가 부족할 때 재검색과 답변 거절 중 어느 경로를 선택할까요?",
+      "sources": [
+        {
+          "title": "공식 릴리스 또는 프로젝트 원문",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1"
+        },
+        {
+          "title": "공식 저장소",
+          "url": "https://github.com/langchain-ai/langgraph"
+        }
+      ],
+      "exercise": {
+        "title": "오늘의 10분 실습 · 모델 다운로드 없이 시작",
+        "steps": [
+          "공식 원문에서 지원 환경·호환성 변경 한 가지를 찾습니다.",
+          "내 프로젝트에 적용할 가설과 비교 기준을 한 문장씩 적습니다.",
+          "변경 전후에 같은 입력을 넣는 평가 항목 3개를 작성합니다."
+        ],
+        "output": "확인한 사실 1개 · 아직 확인하지 못한 점 1개 · 다음 실험 1개"
+      },
+      "composition": "공식 메타데이터 + 사전 작성한 한국어 기술 설명으로 자동 구성합니다. LLM이 릴리스를 검증하거나 모델 성능을 평가한 결과가 아닙니다.",
+      "fetch_errors": [],
+      "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
+    },
     {
       "date": "2026-12-29",
       "item_id": "ollama/ollama:482269899",
