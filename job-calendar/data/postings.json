@@ -625,6 +625,26 @@
 "first_seen": "2026-12-28",
 "last_seen": "2026-12-29"
 },
+"alio:308438": {
+"id": "alio:308438",
+"src": "잡알리오",
+"co": "동남권원자력의학원",
+"title": "[직원채용] 동남권원자력의학원 박사후 연수연구원(첨단방사선AI융합연구팀) 공개 채용",
+"url": "https://job.alio.go.kr/recruitview.do?idx=308438",
+"roles": [
+"데이터·AI"
+],
+"stacks": [
+"비정규직"
+],
+"loc": "부산",
+"newbie": true,
+"start": "2026-07-28",
+"end": "2027-01-11",
+"tech": true,
+"first_seen": "2026-12-29",
+"last_seen": "2026-12-29"
+},
 "gh:coupang:3937538": {
 "id": "gh:coupang:3937538",
 "src": "Greenhouse",
@@ -2317,6 +2337,24 @@
 "end": null,
 "tech": false,
 "first_seen": "2026-11-24",
+"last_seen": "2026-12-29"
+},
+"gh:coupang:8257933": {
+"id": "gh:coupang:8257933",
+"src": "Greenhouse",
+"co": "쿠팡",
+"title": "[쿠팡로지스틱스서비스] 물류 데이터 분석 담당자 (신입 가능)",
+"url": "https://www.coupang.jobs/en/jobs/?gh_jid=8257933",
+"roles": [
+"데이터·AI"
+],
+"stacks": [],
+"loc": "Seoul, South Korea",
+"newbie": true,
+"start": "2026-10-08",
+"end": null,
+"tech": true,
+"first_seen": "2026-12-29",
 "last_seen": "2026-12-29"
 },
 "gh:coupang:8258098": {
@@ -6881,6 +6919,24 @@
 "first_seen": "2026-12-28",
 "last_seen": "2026-12-29"
 },
+"gh:coupang:8508426": {
+"id": "gh:coupang:8508426",
+"src": "Greenhouse",
+"co": "쿠팡",
+"title": "[쿠팡로지스틱스서비스] 채용 담당자(Helper Recruiter) 모집 / 육아휴직 대체",
+"url": "https://www.coupang.jobs/en/jobs/?gh_jid=8508426",
+"roles": [
+"기타"
+],
+"stacks": [],
+"loc": "Seoul, South Korea",
+"newbie": null,
+"start": "2026-12-28",
+"end": null,
+"tech": false,
+"first_seen": "2026-12-29",
+"last_seen": "2026-12-29"
+},
 "gh:coupang:8508459": {
 "id": "gh:coupang:8508459",
 "src": "Greenhouse",
@@ -9960,6 +10016,24 @@
 "newbie": false,
 "start": "2026-12-28",
 "end": "2027-01-07",
+"tech": true,
+"first_seen": "2026-12-29",
+"last_seen": "2026-12-29"
+},
+"gojobs:403271": {
+"id": "gojobs:403271",
+"src": "나라일터",
+"co": "국가인공지능위원회",
+"title": "국가인공지능전략위원회 기간제 근로자(비서 및 행정업무 보조) 채용 공고",
+"url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403271",
+"roles": [
+"데이터·AI"
+],
+"stacks": [],
+"loc": "서울",
+"newbie": null,
+"start": "2026-12-29",
+"end": "2027-01-06",
 "tech": true,
 "first_seen": "2026-12-29",
 "last_seen": "2026-12-29"
