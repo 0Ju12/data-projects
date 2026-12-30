@@ -91,3 +91,5 @@ run_date,source,fetched,new,changed,pages,oldest_posted_utc,newest_posted_utc,ov
 2026-12-28,remoteok,100,4,0,1,2026-12-22T00:00:14Z,2026-12-27T00:00:09Z,yes
 2026-12-29,arbeitnow,300,64,0,1,2026-12-26T06:55:22Z,2026-12-29T01:45:33Z,yes
 2026-12-29,remoteok,100,0,0,1,2026-12-22T00:00:14Z,2026-12-27T00:00:09Z,yes
+2026-12-30,arbeitnow,300,250,0,1,2026-12-27T09:31:30Z,2026-12-30T00:55:28Z,yes
+2026-12-30,remoteok,100,9,1,1,2026-12-22T00:40:07Z,2026-12-28T19:40:15Z,yes
