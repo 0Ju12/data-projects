@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_check_at": "2026-12-30T17:58:58.671679+00:00",
+  "last_check_at": "2026-12-30T23:59:08.087719+00:00",
   "targets": [
     {
       "slug": "air-quality",
@@ -12,8 +12,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-30T17:58:58.576293+00:00",
-        "duration_ms": 724.63
+        "checked_at": "2026-12-30T23:59:08.015446+00:00",
+        "duration_ms": 627.92
       }
     },
     {
@@ -26,8 +26,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-30T17:58:58.579068+00:00",
-        "duration_ms": 45.28
+        "checked_at": "2026-12-30T23:59:08.018510+00:00",
+        "duration_ms": 141.8
       }
     },
     {
@@ -40,8 +40,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-30T17:58:58.580983+00:00",
-        "duration_ms": 2328.36
+        "checked_at": "2026-12-30T23:59:08.020706+00:00",
+        "duration_ms": 1544.62
       }
     },
     {
@@ -54,8 +54,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-30T17:58:58.582815+00:00",
-        "duration_ms": 376.62
+        "checked_at": "2026-12-30T23:59:08.022696+00:00",
+        "duration_ms": 225.37
       }
     },
     {
@@ -68,8 +68,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-30T17:58:58.584211+00:00",
-        "duration_ms": 462.17
+        "checked_at": "2026-12-30T23:59:08.024378+00:00",
+        "duration_ms": 492.05
       }
     },
     {
@@ -82,8 +82,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-30T17:58:58.585790+00:00",
-        "duration_ms": 250.4
+        "checked_at": "2026-12-30T23:59:08.026311+00:00",
+        "duration_ms": 52.78
       }
     },
     {
@@ -96,8 +96,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-30T17:58:58.587431+00:00",
-        "duration_ms": 2000.37
+        "checked_at": "2026-12-30T23:59:08.028271+00:00",
+        "duration_ms": 1582.83
       }
     },
     {
@@ -109,9 +109,9 @@
         "docs": "https://docs.github.com/en/rest/repos/repos#get-a-repository"
       },
       "last_run": {
-        "status": "warning",
-        "checked_at": "2026-12-30T17:58:58.589000+00:00",
-        "duration_ms": 48.9
+        "status": "healthy",
+        "checked_at": "2026-12-30T23:59:08.030139+00:00",
+        "duration_ms": 208.22
       }
     },
     {
@@ -124,8 +124,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-30T17:58:58.591250+00:00",
-        "duration_ms": 141.01
+        "checked_at": "2026-12-30T23:59:08.032952+00:00",
+        "duration_ms": 157.36
       }
     },
     {
@@ -138,8 +138,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-30T17:58:58.593429+00:00",
-        "duration_ms": 110.17
+        "checked_at": "2026-12-30T23:59:08.035676+00:00",
+        "duration_ms": 137.84
       }
     },
     {
@@ -152,8 +152,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-30T17:58:58.595181+00:00",
-        "duration_ms": 743.38
+        "checked_at": "2026-12-30T23:59:08.037630+00:00",
+        "duration_ms": 599.26
       }
     },
     {
@@ -166,8 +166,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-30T17:58:58.596958+00:00",
-        "duration_ms": 710.14
+        "checked_at": "2026-12-30T23:59:08.039314+00:00",
+        "duration_ms": 405.84
       }
     },
     {
@@ -180,8 +180,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-30T17:58:58.598281+00:00",
-        "duration_ms": 48.4
+        "checked_at": "2026-12-30T23:59:08.041537+00:00",
+        "duration_ms": 203.96
       }
     },
     {
@@ -194,8 +194,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-30T17:58:58.599807+00:00",
-        "duration_ms": 79.99
+        "checked_at": "2026-12-30T23:59:08.043238+00:00",
+        "duration_ms": 72.4
       }
     },
     {
@@ -208,8 +208,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-30T17:58:58.602519+00:00",
-        "duration_ms": 554.18
+        "checked_at": "2026-12-30T23:59:08.046632+00:00",
+        "duration_ms": 260.85
       }
     },
     {
@@ -222,8 +222,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-30T17:58:58.604133+00:00",
-        "duration_ms": 294.25
+        "checked_at": "2026-12-30T23:59:08.048518+00:00",
+        "duration_ms": 319.43
       }
     },
     {
@@ -236,8 +236,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-30T17:58:58.605619+00:00",
-        "duration_ms": 194.08
+        "checked_at": "2026-12-30T23:59:08.050398+00:00",
+        "duration_ms": 164.0
       }
     },
     {
@@ -250,8 +250,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-30T17:58:58.651747+00:00",
-        "duration_ms": 104.36
+        "checked_at": "2026-12-30T23:59:08.059382+00:00",
+        "duration_ms": 84.64
       }
     },
     {
@@ -264,8 +264,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-30T17:58:58.661791+00:00",
-        "duration_ms": 51.13
+        "checked_at": "2026-12-30T23:59:08.074736+00:00",
+        "duration_ms": 36.9
       }
     },
     {
@@ -278,8 +278,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-30T17:58:58.665550+00:00",
-        "duration_ms": 55.85
+        "checked_at": "2026-12-30T23:59:08.079847+00:00",
+        "duration_ms": 173.8
       }
     },
     {
@@ -292,8 +292,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-30T17:58:58.667816+00:00",
-        "duration_ms": 64.8
+        "checked_at": "2026-12-30T23:59:08.082684+00:00",
+        "duration_ms": 129.59
       }
     },
     {
@@ -306,47 +306,35 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-30T17:58:58.671679+00:00",
-        "duration_ms": 28.99
+        "checked_at": "2026-12-30T23:59:08.087719+00:00",
+        "duration_ms": 68.08
       }
     }
   ],
   "incidents": [
     {
-      "id": 72,
-      "target": "github-catalog",
-      "key": "availability",
-      "kind": "availability",
-      "severity": "warning",
-      "message": "HTTP 403",
-      "opened_at": "2026-12-30T17:58:58.589000+00:00",
-      "last_seen_at": "2026-12-30T17:58:58.589000+00:00",
-      "resolved_at": null,
-      "occurrences": 1
-    },
-    {
-      "id": 22,
+      "id": 23,
       "target": "npm-typescript",
       "key": "schema-drift",
       "kind": "schema",
       "severity": "error",
       "message": "변경 8개 · 추가 필드는 정보로만 표시",
       "opened_at": "2026-12-17T23:51:31.127911+00:00",
-      "last_seen_at": "2026-12-30T17:58:58.599807+00:00",
+      "last_seen_at": "2026-12-30T23:59:08.043238+00:00",
       "resolved_at": null,
-      "occurrences": 54
+      "occurrences": 55
     },
     {
-      "id": 71,
+      "id": 72,
       "target": "rest-countries",
       "key": "json",
       "kind": "format",
       "severity": "error",
       "message": "기대 JSON array 형식과 다르거나 해석할 수 없습니다.",
       "opened_at": "2026-11-16T07:38:01.013721+00:00",
-      "last_seen_at": "2026-12-30T17:58:58.665550+00:00",
+      "last_seen_at": "2026-12-30T23:59:08.079847+00:00",
       "resolved_at": null,
-      "occurrences": 145
+      "occurrences": 146
     }
   ],
   "ai_latest": {
