@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_check_at": "2026-12-31T07:15:49.831316+00:00",
+  "last_check_at": "2026-12-31T15:42:29.475018+00:00",
   "targets": [
     {
       "slug": "air-quality",
@@ -12,8 +12,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-31T07:15:49.579645+00:00",
-        "duration_ms": 476.39
+        "checked_at": "2026-12-31T15:42:29.402613+00:00",
+        "duration_ms": 632.46
       }
     },
     {
@@ -26,8 +26,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-31T07:15:49.583053+00:00",
-        "duration_ms": 71.79
+        "checked_at": "2026-12-31T15:42:29.405445+00:00",
+        "duration_ms": 150.39
       }
     },
     {
@@ -40,8 +40,8 @@
       },
       "last_run": {
         "status": "warning",
-        "checked_at": "2026-12-31T07:15:49.585475+00:00",
-        "duration_ms": 4025.86
+        "checked_at": "2026-12-31T15:42:29.411971+00:00",
+        "duration_ms": 3370.52
       }
     },
     {
@@ -54,8 +54,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-31T07:15:49.588712+00:00",
-        "duration_ms": 506.98
+        "checked_at": "2026-12-31T15:42:29.414679+00:00",
+        "duration_ms": 525.59
       }
     },
     {
@@ -68,8 +68,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-31T07:15:49.590453+00:00",
-        "duration_ms": 415.25
+        "checked_at": "2026-12-31T15:42:29.416186+00:00",
+        "duration_ms": 454.44
       }
     },
     {
@@ -82,8 +82,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-31T07:15:49.765565+00:00",
-        "duration_ms": 224.08
+        "checked_at": "2026-12-31T15:42:29.417975+00:00",
+        "duration_ms": 279.84
       }
     },
     {
@@ -96,8 +96,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-31T07:15:49.768250+00:00",
-        "duration_ms": 1848.35
+        "checked_at": "2026-12-31T15:42:29.419721+00:00",
+        "duration_ms": 2256.87
       }
     },
     {
@@ -110,8 +110,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-31T07:15:49.771479+00:00",
-        "duration_ms": 220.07
+        "checked_at": "2026-12-31T15:42:29.421343+00:00",
+        "duration_ms": 392.34
       }
     },
     {
@@ -124,8 +124,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-31T07:15:49.776080+00:00",
-        "duration_ms": 153.9
+        "checked_at": "2026-12-31T15:42:29.423289+00:00",
+        "duration_ms": 167.04
       }
     },
     {
@@ -138,8 +138,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-31T07:15:49.779385+00:00",
-        "duration_ms": 101.85
+        "checked_at": "2026-12-31T15:42:29.425516+00:00",
+        "duration_ms": 137.63
       }
     },
     {
@@ -152,8 +152,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-31T07:15:49.781521+00:00",
-        "duration_ms": 468.18
+        "checked_at": "2026-12-31T15:42:29.427259+00:00",
+        "duration_ms": 610.33
       }
     },
     {
@@ -166,8 +166,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-31T07:15:49.783346+00:00",
-        "duration_ms": 387.26
+        "checked_at": "2026-12-31T15:42:29.428758+00:00",
+        "duration_ms": 427.73
       }
     },
     {
@@ -180,8 +180,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-31T07:15:49.785311+00:00",
-        "duration_ms": 1011.62
+        "checked_at": "2026-12-31T15:42:29.430457+00:00",
+        "duration_ms": 203.87
       }
     },
     {
@@ -194,8 +194,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-31T07:15:49.787080+00:00",
-        "duration_ms": 36.39
+        "checked_at": "2026-12-31T15:42:29.431866+00:00",
+        "duration_ms": 55.35
       }
     },
     {
@@ -208,8 +208,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-31T07:15:49.790553+00:00",
-        "duration_ms": 522.26
+        "checked_at": "2026-12-31T15:42:29.434526+00:00",
+        "duration_ms": 519.16
       }
     },
     {
@@ -222,8 +222,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-31T07:15:49.792826+00:00",
-        "duration_ms": 236.95
+        "checked_at": "2026-12-31T15:42:29.436179+00:00",
+        "duration_ms": 297.54
       }
     },
     {
@@ -236,8 +236,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-31T07:15:49.794705+00:00",
-        "duration_ms": 215.8
+        "checked_at": "2026-12-31T15:42:29.437788+00:00",
+        "duration_ms": 175.06
       }
     },
     {
@@ -250,8 +250,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-31T07:15:49.807247+00:00",
-        "duration_ms": 83.12
+        "checked_at": "2026-12-31T15:42:29.457526+00:00",
+        "duration_ms": 116.61
       }
     },
     {
@@ -264,8 +264,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-31T07:15:49.816623+00:00",
-        "duration_ms": 134.83
+        "checked_at": "2026-12-31T15:42:29.464249+00:00",
+        "duration_ms": 17.09
       }
     },
     {
@@ -278,8 +278,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2026-12-31T07:15:49.821384+00:00",
-        "duration_ms": 178.41
+        "checked_at": "2026-12-31T15:42:29.467659+00:00",
+        "duration_ms": 241.83
       }
     },
     {
@@ -292,8 +292,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-31T07:15:49.824176+00:00",
-        "duration_ms": 105.24
+        "checked_at": "2026-12-31T15:42:29.469872+00:00",
+        "duration_ms": 63.07
       }
     },
     {
@@ -306,95 +306,95 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2026-12-31T07:15:49.831316+00:00",
-        "duration_ms": 152.21
+        "checked_at": "2026-12-31T15:42:29.475018+00:00",
+        "duration_ms": 141.55
       }
     }
   ],
   "incidents": [
     {
-      "id": 73,
+      "id": 1,
       "target": "crossref",
       "key": "latency",
       "kind": "latency",
       "severity": "warning",
-      "message": "4026 ms · 기준 3000 ms",
+      "message": "3371 ms · 기준 3000 ms",
       "opened_at": "2026-12-31T07:15:49.585475+00:00",
-      "last_seen_at": "2026-12-31T07:15:49.585475+00:00",
+      "last_seen_at": "2026-12-31T15:42:29.411971+00:00",
       "resolved_at": null,
-      "occurrences": 1
+      "occurrences": 2
     },
     {
-      "id": 23,
+      "id": 24,
       "target": "npm-typescript",
       "key": "schema-drift",
       "kind": "schema",
       "severity": "error",
       "message": "변경 8개 · 추가 필드는 정보로만 표시",
       "opened_at": "2026-12-17T23:51:31.127911+00:00",
-      "last_seen_at": "2026-12-31T07:15:49.787080+00:00",
+      "last_seen_at": "2026-12-31T15:42:29.431866+00:00",
       "resolved_at": null,
-      "occurrences": 56
+      "occurrences": 57
     },
     {
-      "id": 72,
+      "id": 73,
       "target": "rest-countries",
       "key": "json",
       "kind": "format",
       "severity": "error",
       "message": "기대 JSON array 형식과 다르거나 해석할 수 없습니다.",
       "opened_at": "2026-11-16T07:38:01.013721+00:00",
-      "last_seen_at": "2026-12-31T07:15:49.821384+00:00",
+      "last_seen_at": "2026-12-31T15:42:29.467659+00:00",
       "resolved_at": null,
-      "occurrences": 147
+      "occurrences": 148
     }
   ],
   "ai_latest": {
-    "date": "2026-12-31",
-    "item_id": "huggingface/transformers:472603638",
-    "created_at": "2026-12-30T17:58:58.673920+00:00",
+    "date": "2027-01-01",
+    "item_id": "ggml-org/llama.cpp:505465629",
+    "created_at": "2026-12-31T15:42:29.479389+00:00",
     "kind": "release",
     "label": "관심 저장소의 공식 릴리스",
-    "title": "Transformers · Release v5.27.0",
-    "technology": "Transformers",
-    "official_published_at": "2026-12-07T17:05:26Z",
-    "collected_at": "2026-12-30T17:58:58.673920+00:00",
-    "what": "여러 모델의 토크나이저·모델 로딩·추론 인터페이스를 제공하는 라이브러리입니다.",
-    "why_for_you": "POSPEAK의 모델 실험과 VQA 작업에서 모델·토크나이저·버전 호환성을 확인하는 데 연결할 수 있습니다.",
+    "title": "llama.cpp · v1.3.0",
+    "technology": "llama.cpp",
+    "official_published_at": "2026-12-31T14:33:09Z",
+    "collected_at": "2026-12-31T15:42:29.479389+00:00",
+    "what": "여러 하드웨어 환경에서 언어 모델 추론을 실행하는 C/C++ 기반 프로젝트입니다.",
+    "why_for_you": "양자화·모델 크기·실행 환경이 지연과 품질에 미치는 영향을 직접 비교하는 학습에 적합합니다.",
     "flow": [
-      "모델·토크나이저 선택",
-      "입력 전처리",
-      "모델 추론",
-      "출력·평가"
+      "모델 형식 확인",
+      "양자화 조건 선택",
+      "추론 실행",
+      "품질·자원 비교"
     ],
-    "release_excerpt": "# Release v5.27.0 ## New Model additions ### Cohere ASR v2 Cohere ASR v2 is a Conformer encoder-decoder speech recognition model from Cohere and the successor to Cohere ASR. It comes in two sizes, 2.15B parameters and a 0.45B \"nano\" version. It adds rotary position embeddings, QK normalization, SwiGLU feed-forward layers, RMSNorm, and grouped-query attention in the decoder. It transcribes 14 languages, with optional language detection, verbatim or clean transcript modes, long-audio chunking, and word-level timestam",
+    "release_excerpt": "## Overview llama.cpp v1.3.0 adds Aion Instruct, Quark, Mistral NemoChonk Nano/Flash, GLM-5.4, MiniCPM-o 5.5, Granite Docling V2, Glimmer 1.5 and HY4 Flash DFly2 support, expands MoE caching with a disk-backed host tier, warmup and automatic fitting, and adds BF16 activations, sparse-KV offload and persistent server prompt caching. It also introduces service-backed `llama serve`, shared-prefix/preemption scheduling, new multimodal and server APIs, a dedicated pre-tokenizer regex engine, broader Jinja/chat parser up",
     "facts": [
       {
         "label": "공식 발표일",
-        "value": "2026-12-07T17:05:26Z"
+        "value": "2026-12-31T14:33:09Z"
       },
       {
         "label": "버전",
-        "value": "v5.27.0"
+        "value": "v1.3.0"
       },
       {
         "label": "저장소",
-        "value": "huggingface/transformers"
+        "value": "ggml-org/llama.cpp"
       }
     ],
     "limits": [
-      "라이브러리 업데이트와 새 모델의 성능 개선은 같은 주장이 아닙니다.",
-      "지원 모델·설치 조건·라이선스는 해당 버전 문서에서 확인해야 합니다."
+      "양자화 비트 수만으로 품질이나 속도를 예측할 수 없습니다.",
+      "지원 하드웨어와 모델 형식은 릴리스 원문에서 확인해야 합니다."
     ],
-    "question": "라이브러리 버전을 바꿨을 때 동일 입력의 결과가 달라졌는지 어떻게 검증할까요?",
+    "question": "메모리 사용량을 줄였을 때 어떤 질문 유형에서 품질 회귀가 생겼는지 어떻게 찾을까요?",
     "sources": [
       {
         "title": "공식 릴리스 또는 프로젝트 원문",
-        "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0"
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0"
       },
       {
         "title": "공식 저장소",
-        "url": "https://github.com/huggingface/transformers"
+        "url": "https://github.com/ggml-org/llama.cpp"
       }
     ],
     "exercise": {
@@ -411,6 +411,67 @@
     "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
   },
   "ai_archive": [
+    {
+      "date": "2027-01-01",
+      "item_id": "ggml-org/llama.cpp:505465629",
+      "created_at": "2026-12-31T15:42:29.479389+00:00",
+      "kind": "release",
+      "label": "관심 저장소의 공식 릴리스",
+      "title": "llama.cpp · v1.3.0",
+      "technology": "llama.cpp",
+      "official_published_at": "2026-12-31T14:33:09Z",
+      "collected_at": "2026-12-31T15:42:29.479389+00:00",
+      "what": "여러 하드웨어 환경에서 언어 모델 추론을 실행하는 C/C++ 기반 프로젝트입니다.",
+      "why_for_you": "양자화·모델 크기·실행 환경이 지연과 품질에 미치는 영향을 직접 비교하는 학습에 적합합니다.",
+      "flow": [
+        "모델 형식 확인",
+        "양자화 조건 선택",
+        "추론 실행",
+        "품질·자원 비교"
+      ],
+      "release_excerpt": "## Overview llama.cpp v1.3.0 adds Aion Instruct, Quark, Mistral NemoChonk Nano/Flash, GLM-5.4, MiniCPM-o 5.5, Granite Docling V2, Glimmer 1.5 and HY4 Flash DFly2 support, expands MoE caching with a disk-backed host tier, warmup and automatic fitting, and adds BF16 activations, sparse-KV offload and persistent server prompt caching. It also introduces service-backed `llama serve`, shared-prefix/preemption scheduling, new multimodal and server APIs, a dedicated pre-tokenizer regex engine, broader Jinja/chat parser up",
+      "facts": [
+        {
+          "label": "공식 발표일",
+          "value": "2026-12-31T14:33:09Z"
+        },
+        {
+          "label": "버전",
+          "value": "v1.3.0"
+        },
+        {
+          "label": "저장소",
+          "value": "ggml-org/llama.cpp"
+        }
+      ],
+      "limits": [
+        "양자화 비트 수만으로 품질이나 속도를 예측할 수 없습니다.",
+        "지원 하드웨어와 모델 형식은 릴리스 원문에서 확인해야 합니다."
+      ],
+      "question": "메모리 사용량을 줄였을 때 어떤 질문 유형에서 품질 회귀가 생겼는지 어떻게 찾을까요?",
+      "sources": [
+        {
+          "title": "공식 릴리스 또는 프로젝트 원문",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0"
+        },
+        {
+          "title": "공식 저장소",
+          "url": "https://github.com/ggml-org/llama.cpp"
+        }
+      ],
+      "exercise": {
+        "title": "오늘의 10분 실습 · 모델 다운로드 없이 시작",
+        "steps": [
+          "공식 원문에서 지원 환경·호환성 변경 한 가지를 찾습니다.",
+          "내 프로젝트에 적용할 가설과 비교 기준을 한 문장씩 적습니다.",
+          "변경 전후에 같은 입력을 넣는 평가 항목 3개를 작성합니다."
+        ],
+        "output": "확인한 사실 1개 · 아직 확인하지 못한 점 1개 · 다음 실험 1개"
+      },
+      "composition": "공식 메타데이터 + 사전 작성한 한국어 기술 설명으로 자동 구성합니다. LLM이 릴리스를 검증하거나 모델 성능을 평가한 결과가 아닙니다.",
+      "fetch_errors": [],
+      "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
+    },
     {
       "date": "2026-12-31",
       "item_id": "huggingface/transformers:472603638",
