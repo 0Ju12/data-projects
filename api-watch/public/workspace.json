@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_check_at": "2027-01-01T10:10:33.109347+00:00",
+  "last_check_at": "2027-01-01T18:28:51.788096+00:00",
   "targets": [
     {
       "slug": "air-quality",
@@ -12,8 +12,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2027-01-01T10:10:33.021140+00:00",
-        "duration_ms": 438.65
+        "checked_at": "2027-01-01T18:28:51.707051+00:00",
+        "duration_ms": 511.48
       }
     },
     {
@@ -26,8 +26,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2027-01-01T10:10:33.024820+00:00",
-        "duration_ms": 115.49
+        "checked_at": "2027-01-01T18:28:51.710234+00:00",
+        "duration_ms": 65.98
       }
     },
     {
@@ -40,8 +40,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2027-01-01T10:10:33.027478+00:00",
-        "duration_ms": 904.56
+        "checked_at": "2027-01-01T18:28:51.712343+00:00",
+        "duration_ms": 1314.99
       }
     },
     {
@@ -54,8 +54,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2027-01-01T10:10:33.029817+00:00",
-        "duration_ms": 428.06
+        "checked_at": "2027-01-01T18:28:51.714411+00:00",
+        "duration_ms": 328.01
       }
     },
     {
@@ -68,8 +68,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2027-01-01T10:10:33.031751+00:00",
-        "duration_ms": 344.6
+        "checked_at": "2027-01-01T18:28:51.716059+00:00",
+        "duration_ms": 425.56
       }
     },
     {
@@ -82,8 +82,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2027-01-01T10:10:33.034087+00:00",
-        "duration_ms": 283.15
+        "checked_at": "2027-01-01T18:28:51.718003+00:00",
+        "duration_ms": 193.34
       }
     },
     {
@@ -96,8 +96,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2027-01-01T10:10:33.036309+00:00",
-        "duration_ms": 2622.8
+        "checked_at": "2027-01-01T18:28:51.719928+00:00",
+        "duration_ms": 1922.88
       }
     },
     {
@@ -110,8 +110,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2027-01-01T10:10:33.038450+00:00",
-        "duration_ms": 269.36
+        "checked_at": "2027-01-01T18:28:51.721747+00:00",
+        "duration_ms": 237.18
       }
     },
     {
@@ -124,8 +124,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2027-01-01T10:10:33.041176+00:00",
-        "duration_ms": 190.83
+        "checked_at": "2027-01-01T18:28:51.724080+00:00",
+        "duration_ms": 206.08
       }
     },
     {
@@ -138,8 +138,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2027-01-01T10:10:33.044572+00:00",
-        "duration_ms": 41.01
+        "checked_at": "2027-01-01T18:28:51.726756+00:00",
+        "duration_ms": 76.85
       }
     },
     {
@@ -152,8 +152,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2027-01-01T10:10:33.046846+00:00",
-        "duration_ms": 442.89
+        "checked_at": "2027-01-01T18:28:51.728703+00:00",
+        "duration_ms": 487.67
       }
     },
     {
@@ -166,8 +166,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2027-01-01T10:10:33.048830+00:00",
-        "duration_ms": 515.63
+        "checked_at": "2027-01-01T18:28:51.730467+00:00",
+        "duration_ms": 341.47
       }
     },
     {
@@ -180,8 +180,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2027-01-01T10:10:33.050953+00:00",
-        "duration_ms": 148.87
+        "checked_at": "2027-01-01T18:28:51.732348+00:00",
+        "duration_ms": 183.9
       }
     },
     {
@@ -194,8 +194,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2027-01-01T10:10:33.052948+00:00",
-        "duration_ms": 30.06
+        "checked_at": "2027-01-01T18:28:51.733977+00:00",
+        "duration_ms": 40.95
       }
     },
     {
@@ -208,8 +208,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2027-01-01T10:10:33.057020+00:00",
-        "duration_ms": 1527.33
+        "checked_at": "2027-01-01T18:28:51.737392+00:00",
+        "duration_ms": 2506.81
       }
     },
     {
@@ -222,8 +222,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2027-01-01T10:10:33.059590+00:00",
-        "duration_ms": 257.52
+        "checked_at": "2027-01-01T18:28:51.739228+00:00",
+        "duration_ms": 188.57
       }
     },
     {
@@ -236,8 +236,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2027-01-01T10:10:33.061861+00:00",
-        "duration_ms": 96.72
+        "checked_at": "2027-01-01T18:28:51.741121+00:00",
+        "duration_ms": 146.68
       }
     },
     {
@@ -250,8 +250,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2027-01-01T10:10:33.081119+00:00",
-        "duration_ms": 102.71
+        "checked_at": "2027-01-01T18:28:51.765436+00:00",
+        "duration_ms": 93.19
       }
     },
     {
@@ -264,8 +264,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2027-01-01T10:10:33.095476+00:00",
-        "duration_ms": 48.18
+        "checked_at": "2027-01-01T18:28:51.777034+00:00",
+        "duration_ms": 95.71
       }
     },
     {
@@ -278,8 +278,8 @@
       },
       "last_run": {
         "status": "critical",
-        "checked_at": "2027-01-01T10:10:33.101078+00:00",
-        "duration_ms": 172.84
+        "checked_at": "2027-01-01T18:28:51.781590+00:00",
+        "duration_ms": 179.54
       }
     },
     {
@@ -292,8 +292,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2027-01-01T10:10:33.104300+00:00",
-        "duration_ms": 124.06
+        "checked_at": "2027-01-01T18:28:51.784191+00:00",
+        "duration_ms": 153.27
       }
     },
     {
@@ -306,8 +306,8 @@
       },
       "last_run": {
         "status": "healthy",
-        "checked_at": "2027-01-01T10:10:33.109347+00:00",
-        "duration_ms": 124.96
+        "checked_at": "2027-01-01T18:28:51.788096+00:00",
+        "duration_ms": 169.99
       }
     }
   ],
@@ -320,9 +320,9 @@
       "severity": "error",
       "message": "변경 8개 · 추가 필드는 정보로만 표시",
       "opened_at": "2026-12-17T23:51:31.127911+00:00",
-      "last_seen_at": "2027-01-01T10:10:33.052948+00:00",
+      "last_seen_at": "2027-01-01T18:28:51.733977+00:00",
       "resolved_at": null,
-      "occurrences": 60
+      "occurrences": 61
     },
     {
       "id": 74,
@@ -332,57 +332,57 @@
       "severity": "error",
       "message": "기대 JSON array 형식과 다르거나 해석할 수 없습니다.",
       "opened_at": "2026-11-16T07:38:01.013721+00:00",
-      "last_seen_at": "2027-01-01T10:10:33.101078+00:00",
+      "last_seen_at": "2027-01-01T18:28:51.781590+00:00",
       "resolved_at": null,
-      "occurrences": 151
+      "occurrences": 152
     }
   ],
   "ai_latest": {
-    "date": "2027-01-01",
-    "item_id": "ggml-org/llama.cpp:505465629",
-    "created_at": "2026-12-31T15:42:29.479389+00:00",
+    "date": "2027-01-02",
+    "item_id": "huggingface/transformers:468586300",
+    "created_at": "2027-01-01T18:28:51.791018+00:00",
     "kind": "release",
     "label": "관심 저장소의 공식 릴리스",
-    "title": "llama.cpp · v1.3.0",
-    "technology": "llama.cpp",
-    "official_published_at": "2026-12-31T14:33:09Z",
-    "collected_at": "2026-12-31T15:42:29.479389+00:00",
-    "what": "여러 하드웨어 환경에서 언어 모델 추론을 실행하는 C/C++ 기반 프로젝트입니다.",
-    "why_for_you": "양자화·모델 크기·실행 환경이 지연과 품질에 미치는 영향을 직접 비교하는 학습에 적합합니다.",
+    "title": "Transformers · Release v5.26.0",
+    "technology": "Transformers",
+    "official_published_at": "2026-12-04T02:09:29Z",
+    "collected_at": "2027-01-01T18:28:51.791018+00:00",
+    "what": "여러 모델의 토크나이저·모델 로딩·추론 인터페이스를 제공하는 라이브러리입니다.",
+    "why_for_you": "POSPEAK의 모델 실험과 VQA 작업에서 모델·토크나이저·버전 호환성을 확인하는 데 연결할 수 있습니다.",
     "flow": [
-      "모델 형식 확인",
-      "양자화 조건 선택",
-      "추론 실행",
-      "품질·자원 비교"
+      "모델·토크나이저 선택",
+      "입력 전처리",
+      "모델 추론",
+      "출력·평가"
     ],
-    "release_excerpt": "## Overview llama.cpp v1.3.0 adds Aion Instruct, Quark, Mistral NemoChonk Nano/Flash, GLM-5.4, MiniCPM-o 5.5, Granite Docling V2, Glimmer 1.5 and HY4 Flash DFly2 support, expands MoE caching with a disk-backed host tier, warmup and automatic fitting, and adds BF16 activations, sparse-KV offload and persistent server prompt caching. It also introduces service-backed `llama serve`, shared-prefix/preemption scheduling, new multimodal and server APIs, a dedicated pre-tokenizer regex engine, broader Jinja/chat parser up",
+    "release_excerpt": "## New Model additions ### Qwen4 Qwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU feed-forward network. In Hugging Face Transformers, `Qwen4ForCausalLM` handles text generation, and `Qwen4ForConditionalGeneration` handles image and video inputs. The documentation shows usage with the `Qwen/Qwen4-27B` checkpoint. **Links:** Documentation * Add qwen4 (#51678) by @vasqu in #51678 ### Qwen4 MoE Qwen4 MoE uses the mixture-of-experts and per-layer e",
     "facts": [
       {
         "label": "공식 발표일",
-        "value": "2026-12-31T14:33:09Z"
+        "value": "2026-12-04T02:09:29Z"
       },
       {
         "label": "버전",
-        "value": "v1.3.0"
+        "value": "v5.26.0"
       },
       {
         "label": "저장소",
-        "value": "ggml-org/llama.cpp"
+        "value": "huggingface/transformers"
       }
     ],
     "limits": [
-      "양자화 비트 수만으로 품질이나 속도를 예측할 수 없습니다.",
-      "지원 하드웨어와 모델 형식은 릴리스 원문에서 확인해야 합니다."
+      "라이브러리 업데이트와 새 모델의 성능 개선은 같은 주장이 아닙니다.",
+      "지원 모델·설치 조건·라이선스는 해당 버전 문서에서 확인해야 합니다."
     ],
-    "question": "메모리 사용량을 줄였을 때 어떤 질문 유형에서 품질 회귀가 생겼는지 어떻게 찾을까요?",
+    "question": "라이브러리 버전을 바꿨을 때 동일 입력의 결과가 달라졌는지 어떻게 검증할까요?",
     "sources": [
       {
         "title": "공식 릴리스 또는 프로젝트 원문",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0"
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0"
       },
       {
         "title": "공식 저장소",
-        "url": "https://github.com/ggml-org/llama.cpp"
+        "url": "https://github.com/huggingface/transformers"
       }
     ],
     "exercise": {
@@ -399,6 +399,67 @@
     "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
   },
   "ai_archive": [
+    {
+      "date": "2027-01-02",
+      "item_id": "huggingface/transformers:468586300",
+      "created_at": "2027-01-01T18:28:51.791018+00:00",
+      "kind": "release",
+      "label": "관심 저장소의 공식 릴리스",
+      "title": "Transformers · Release v5.26.0",
+      "technology": "Transformers",
+      "official_published_at": "2026-12-04T02:09:29Z",
+      "collected_at": "2027-01-01T18:28:51.791018+00:00",
+      "what": "여러 모델의 토크나이저·모델 로딩·추론 인터페이스를 제공하는 라이브러리입니다.",
+      "why_for_you": "POSPEAK의 모델 실험과 VQA 작업에서 모델·토크나이저·버전 호환성을 확인하는 데 연결할 수 있습니다.",
+      "flow": [
+        "모델·토크나이저 선택",
+        "입력 전처리",
+        "모델 추론",
+        "출력·평가"
+      ],
+      "release_excerpt": "## New Model additions ### Qwen4 Qwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU feed-forward network. In Hugging Face Transformers, `Qwen4ForCausalLM` handles text generation, and `Qwen4ForConditionalGeneration` handles image and video inputs. The documentation shows usage with the `Qwen/Qwen4-27B` checkpoint. **Links:** Documentation * Add qwen4 (#51678) by @vasqu in #51678 ### Qwen4 MoE Qwen4 MoE uses the mixture-of-experts and per-layer e",
+      "facts": [
+        {
+          "label": "공식 발표일",
+          "value": "2026-12-04T02:09:29Z"
+        },
+        {
+          "label": "버전",
+          "value": "v5.26.0"
+        },
+        {
+          "label": "저장소",
+          "value": "huggingface/transformers"
+        }
+      ],
+      "limits": [
+        "라이브러리 업데이트와 새 모델의 성능 개선은 같은 주장이 아닙니다.",
+        "지원 모델·설치 조건·라이선스는 해당 버전 문서에서 확인해야 합니다."
+      ],
+      "question": "라이브러리 버전을 바꿨을 때 동일 입력의 결과가 달라졌는지 어떻게 검증할까요?",
+      "sources": [
+        {
+          "title": "공식 릴리스 또는 프로젝트 원문",
+          "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0"
+        },
+        {
+          "title": "공식 저장소",
+          "url": "https://github.com/huggingface/transformers"
+        }
+      ],
+      "exercise": {
+        "title": "오늘의 10분 실습 · 모델 다운로드 없이 시작",
+        "steps": [
+          "공식 원문에서 지원 환경·호환성 변경 한 가지를 찾습니다.",
+          "내 프로젝트에 적용할 가설과 비교 기준을 한 문장씩 적습니다.",
+          "변경 전후에 같은 입력을 넣는 평가 항목 3개를 작성합니다."
+        ],
+        "output": "확인한 사실 1개 · 아직 확인하지 못한 점 1개 · 다음 실험 1개"
+      },
+      "composition": "공식 메타데이터 + 사전 작성한 한국어 기술 설명으로 자동 구성합니다. LLM이 릴리스를 검증하거나 모델 성능을 평가한 결과가 아닙니다.",
+      "fetch_errors": [],
+      "notification": "대시보드에서 하루 1개 갱신 · 메시지·이메일 자동 발송 없음"
+    },
     {
       "date": "2027-01-01",
       "item_id": "ggml-org/llama.cpp:505465629",
